@@ -1,4 +1,4 @@
-# 芯构第十一款工具 · PinPlan 2.7.0
+# 芯构第十款工具 · PinPlan 2.7.0
 
 双击 [PinPlan.html](PinPlan.html) 离线运行。网页只读本机选择的文件，不会自动启动 EDA 或写回工程。更换工程前请导出 `planning.json`。如要复算命令行、生成测试 GDS 或使用 KLayout，请先完整解压离线包。
 

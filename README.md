@@ -1,10 +1,12 @@
-# PinPlan · 芯片 IO 管脚规划
+# 芯构第十款工具 · PinPlan 芯片 IO 管脚规划
 
 [![PinPlan 工具介绍和操作演示](cover.png)](https://chiparch.com.cn/pinplan-article.html#video)
 
 芯片上的信号要接到哪个封装脚？该用哪种 IO 单元，放在哪一边？PinPlan 把端口、IO 库、模块位置和封装约束放到一起，生成可以对比、调整和交接的管脚方案。
 
-[下载 2.7.0 离线版](https://github.com/ChipArch2026/PinPlan/releases/download/v2.7.0/PinPlan-2.7.0-offline-MIT.zip) · [芯构官网与国内下载](https://chiparch.com.cn/pinplan.html) · [图文指南](docs/guide.md) · [85 秒演示](https://chiparch.com.cn/pinplan-article.html#video) · [版本和校验表](https://github.com/ChipArch2026/PinPlan/releases/tag/v2.7.0)
+[下载 2.7.0 离线版](https://github.com/ChipArch2026/PinPlan/releases/download/v2.7.0-r1/PinPlan-2.7.0-offline-MIT.zip) · [芯构官网与国内下载](https://chiparch.com.cn/pinplan.html) · [图文指南](docs/guide.md) · [85 秒演示](https://chiparch.com.cn/pinplan-article.html#video) · [版本和校验表](https://github.com/ChipArch2026/PinPlan/releases/tag/v2.7.0-r1)
+
+当前软件版本为 **2.7.0**。发布包 `v2.7.0-r1` 统一了第十款工具的编号与配图，规划代码不变。
 
 ## 第一次使用
 
