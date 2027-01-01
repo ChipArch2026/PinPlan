@@ -1,0 +1,356 @@
+{
+  "schema": "pinplan-tt-demo/1",
+  "board": {
+    "url": "https://github.com/TinyTapeout/tt123-demo-pcb/blob/3d721a6b23f42c0d14f2ca83d343fb73494438dd/mpw-mb1.kicad_pcb",
+    "sha256": "db87553cff4ecde34092d47ab3b6414c3ed95a3a021fedc8be1d6714adfbd47d",
+    "revision": "2.2.6",
+    "date": "2024-02-14"
+  },
+  "project": {
+    "url": "https://foss-eda-tools.googlesource.com/third_party/shuttle/sky130/mpw-007/slot-001/+/1615059b1471bb101675f97c4811a0eec71e1aa5/",
+    "mpw7SitesSha256": "913fa3297b140e7181161f8df599734a6b642537cfa55bf04007027964e964a9"
+  },
+  "scope": "Logical comparison only. Candidate mating convention CON1.n to J7.An and CON2.n to J7.Bn on carrier QFN 2.2 / WLCSP A2. TT123 demo board 2.2.6. Does not verify fabricated boards, connector mechanics, physical continuity, firmware, voltage tolerance or a specific lot. Excludes later carrier pinouts.",
+  "summary": {
+    "carrierContactsCheckedPerBoard": 80,
+    "gpio": 38,
+    "userAliases": 30,
+    "supplyContacts": 7
+  },
+  "supply": {
+    "A2": [
+      "vddio",
+      "+3.3V"
+    ],
+    "A4": [
+      "vccd2",
+      "+1V8"
+    ],
+    "A6": [
+      "vdda1",
+      "+3.3V"
+    ],
+    "A8": [
+      "vccd1",
+      "+1V8"
+    ],
+    "A30": [
+      "vdda",
+      "+3.3V"
+    ],
+    "A32": [
+      "vdda2",
+      "+3.3V"
+    ],
+    "A34": [
+      "vccd",
+      "+1V8"
+    ]
+  },
+  "gpio": [
+    {
+      "gpio": 0,
+      "qfn": 31,
+      "wlcsp": "D7",
+      "j7": "A18",
+      "net": "mprj_io0",
+      "userPort": null
+    },
+    {
+      "gpio": 1,
+      "qfn": 32,
+      "wlcsp": "E9",
+      "j7": "A17",
+      "net": "mprj_io1_SDO",
+      "userPort": null
+    },
+    {
+      "gpio": 2,
+      "qfn": 33,
+      "wlcsp": "F9",
+      "j7": "A16",
+      "net": "mprj_io2_SDI",
+      "userPort": null
+    },
+    {
+      "gpio": 3,
+      "qfn": 34,
+      "wlcsp": "E8",
+      "j7": "A15",
+      "net": "mprj_io3_CSB",
+      "userPort": null
+    },
+    {
+      "gpio": 4,
+      "qfn": 35,
+      "wlcsp": "F8",
+      "j7": "A14",
+      "net": "mprj_io4_SCK",
+      "userPort": null
+    },
+    {
+      "gpio": 5,
+      "qfn": 36,
+      "wlcsp": "E7",
+      "j7": "A13",
+      "net": "mprj_io5_ser_rx",
+      "userPort": null
+    },
+    {
+      "gpio": 6,
+      "qfn": 37,
+      "wlcsp": "F7",
+      "j7": "A12",
+      "net": "mprj_io6_ser_tx",
+      "userPort": null
+    },
+    {
+      "gpio": 7,
+      "qfn": 41,
+      "wlcsp": "E5",
+      "j7": "A11",
+      "net": "mprj_io7",
+      "userPort": null
+    },
+    {
+      "gpio": 8,
+      "qfn": 42,
+      "wlcsp": "F5",
+      "j7": "B4",
+      "net": "scansel0",
+      "userPort": "driver_sel[0]"
+    },
+    {
+      "gpio": 9,
+      "qfn": 43,
+      "wlcsp": "E4",
+      "j7": "B3",
+      "net": "scansel1",
+      "userPort": "driver_sel[1]"
+    },
+    {
+      "gpio": 10,
+      "qfn": 44,
+      "wlcsp": "F4",
+      "j7": "B6",
+      "net": "slow_clk",
+      "userPort": "slow_clk"
+    },
+    {
+      "gpio": 11,
+      "qfn": 45,
+      "wlcsp": "E3",
+      "j7": "B5",
+      "net": "set_clk_div",
+      "userPort": "set_clk_div"
+    },
+    {
+      "gpio": 12,
+      "qfn": 46,
+      "wlcsp": "F3",
+      "j7": "B8",
+      "net": "sel0",
+      "userPort": "active_select[0]"
+    },
+    {
+      "gpio": 13,
+      "qfn": 48,
+      "wlcsp": "D3",
+      "j7": "B7",
+      "net": "sel1",
+      "userPort": "active_select[1]"
+    },
+    {
+      "gpio": 14,
+      "qfn": 50,
+      "wlcsp": "E2",
+      "j7": "B10",
+      "net": "sel2",
+      "userPort": "active_select[2]"
+    },
+    {
+      "gpio": 15,
+      "qfn": 51,
+      "wlcsp": "F1",
+      "j7": "B9",
+      "net": "sel3",
+      "userPort": "active_select[3]"
+    },
+    {
+      "gpio": 16,
+      "qfn": 53,
+      "wlcsp": "E1",
+      "j7": "B14",
+      "net": "sel4",
+      "userPort": "active_select[4]"
+    },
+    {
+      "gpio": 17,
+      "qfn": 54,
+      "wlcsp": "D2",
+      "j7": "B13",
+      "net": "sel5",
+      "userPort": "active_select[5]"
+    },
+    {
+      "gpio": 18,
+      "qfn": 55,
+      "wlcsp": "D1",
+      "j7": "B16",
+      "net": "sel6",
+      "userPort": "active_select[6]"
+    },
+    {
+      "gpio": 19,
+      "qfn": 57,
+      "wlcsp": "C1",
+      "j7": "B15",
+      "net": "sel7",
+      "userPort": "active_select[7]"
+    },
+    {
+      "gpio": 20,
+      "qfn": 58,
+      "wlcsp": "C2",
+      "j7": "B18",
+      "net": "sel8",
+      "userPort": "active_select[8]"
+    },
+    {
+      "gpio": 21,
+      "qfn": 59,
+      "wlcsp": "B1",
+      "j7": "B17",
+      "net": "in0",
+      "userPort": "inputs[0]"
+    },
+    {
+      "gpio": 22,
+      "qfn": 60,
+      "wlcsp": "B2",
+      "j7": "B20",
+      "net": "in1",
+      "userPort": "inputs[1]"
+    },
+    {
+      "gpio": 23,
+      "qfn": 61,
+      "wlcsp": "A1",
+      "j7": "B19",
+      "net": "in2",
+      "userPort": "inputs[2]"
+    },
+    {
+      "gpio": 24,
+      "qfn": 62,
+      "wlcsp": "C3",
+      "j7": "B24",
+      "net": "in3",
+      "userPort": "inputs[3]"
+    },
+    {
+      "gpio": 25,
+      "qfn": 2,
+      "wlcsp": "A3",
+      "j7": "B23",
+      "net": "in4",
+      "userPort": "inputs[4]"
+    },
+    {
+      "gpio": 26,
+      "qfn": 3,
+      "wlcsp": "B4",
+      "j7": "B26",
+      "net": "in5",
+      "userPort": "inputs[5]"
+    },
+    {
+      "gpio": 27,
+      "qfn": 4,
+      "wlcsp": "A4",
+      "j7": "B25",
+      "net": "in6",
+      "userPort": "inputs[6]"
+    },
+    {
+      "gpio": 28,
+      "qfn": 5,
+      "wlcsp": "B5",
+      "j7": "B28",
+      "net": "in7",
+      "userPort": "inputs[7]"
+    },
+    {
+      "gpio": 29,
+      "qfn": 6,
+      "wlcsp": "A5",
+      "j7": "B27",
+      "net": "out0",
+      "userPort": "outputs[0]"
+    },
+    {
+      "gpio": 30,
+      "qfn": 7,
+      "wlcsp": "B6",
+      "j7": "B30",
+      "net": "out1",
+      "userPort": "outputs[1]"
+    },
+    {
+      "gpio": 31,
+      "qfn": 8,
+      "wlcsp": "A6",
+      "j7": "B29",
+      "net": "out2",
+      "userPort": "outputs[2]"
+    },
+    {
+      "gpio": 32,
+      "qfn": 11,
+      "wlcsp": "A7",
+      "j7": "B34",
+      "net": "out3",
+      "userPort": "outputs[3]"
+    },
+    {
+      "gpio": 33,
+      "qfn": 12,
+      "wlcsp": "C8",
+      "j7": "B33",
+      "net": "out4",
+      "userPort": "outputs[4]"
+    },
+    {
+      "gpio": 34,
+      "qfn": 13,
+      "wlcsp": "B8",
+      "j7": "B36",
+      "net": "out5",
+      "userPort": "outputs[5]"
+    },
+    {
+      "gpio": 35,
+      "qfn": 14,
+      "wlcsp": "A8",
+      "j7": "B35",
+      "net": "out6",
+      "userPort": "outputs[6]"
+    },
+    {
+      "gpio": 36,
+      "qfn": 15,
+      "wlcsp": "B9",
+      "j7": "B38",
+      "net": "out7",
+      "userPort": "outputs[7]"
+    },
+    {
+      "gpio": 37,
+      "qfn": 16,
+      "wlcsp": "A9",
+      "j7": "B37",
+      "net": "ready",
+      "userPort": "ready"
+    }
+  ]
+}

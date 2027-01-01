@@ -1,0 +1,6 @@
+side,kind,from,to
+W,digital,,
+S,digital,,
+E,digital,,
+N,analog,0,410
+N,digital,510,

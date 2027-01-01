@@ -1,0 +1,4 @@
+net,kind,voltage,ports,load,limit,minPins,sides,slots
+VDD18,power,1.8,VDD18|VDD18_B,72,45,1,WS,15
+VDD33,power,3.3,VDD33|VDD33_B,56,35,1,EN,29
+VSS,ground,0,VSS1|VSS2|VSS3,128,50,2,SN,30

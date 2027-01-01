@@ -1,0 +1,20 @@
+# PinPlan synthetic macro outlines for testing only.
+# No foundry data, pin shapes or legal placement sites are provided.
+VERSION 5.8 ;
+MACRO DIO18
+  CLASS PAD INOUT ;
+  SIZE 98 BY 140 ;
+END DIO18
+MACRO DIO33
+  CLASS PAD INOUT ;
+  SIZE 102 BY 152 ;
+END DIO33
+MACRO CLK18
+  CLASS PAD INPUT ;
+  SIZE 103 BY 150 ;
+END CLK18
+MACRO IO_FILL
+  CLASS PAD SPACER ;
+  SIZE 22 BY 140 ;
+END IO_FILL
+END LIBRARY

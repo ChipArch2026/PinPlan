@@ -1,0 +1,18 @@
+.swToolbar .tolToggle{flex:0 0 auto;align-self:center}
+.swToolbar .tolToggle .mini{padding:4px 11px;white-space:nowrap}
+.swBody .spCaption{gap:7px 21px}
+.swBody .spRule{gap:6px 21px}
+.swBody .spGrid strong:nth-child(3){color:#076858}
+.swBody .spGrid b.error{background:#ffefeb}
+@media(max-width:1030px){
+ .swToolbar .tolToggle .mini{padding:4px 7px}.swBody .spCaption{gap:5px 9px}
+}
+@media(max-width:600px){
+ .swToolbar .tolToggle .mini{padding:3px 6px;font-size:12px}
+ .swToolbar .tolToggle{width:auto}.swBody .spRule{gap:5px 9px}.swBody .spRule b{font-size:13px}
+ .swBody .spLeft .dualArt{height:clamp(128px,40vw,235px)}
+}
+@media(max-width:460px){
+ .swToolbar .group .tolToggle{width:100%}.swToolbar .tolToggle .mini{flex:1}
+ .swToolbar .group .mini{font-size:12px}.swBody .spChooser .mini{max-width:100%}
+}

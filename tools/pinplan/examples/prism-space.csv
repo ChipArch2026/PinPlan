@@ -1,0 +1,5 @@
+id,kind,xMin,xMax,yMin,yMax,zMin,zMax,minGap,angle,points,source
+CAV,cavity,-1710,1710,-1710,1710,-60,,20,,,合成封装轮廓 Rev B
+LID,lid,,,,,,320,12,,,合成封装轮廓 Rev B
+R17,rotated,1350,1400,-1210,-1160,234,272,8,30,,合成封装轮廓 Rev B
+P17,prism,,,,,249,278,8,,1165 -1050|1190 -1050|1190 -1015|1215 -1015|1215 -985|1165 -985,合成封装轮廓 Rev B

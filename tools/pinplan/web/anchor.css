@@ -1,0 +1,14 @@
+.anLayout .dualName em{font-weight:400;color:#7a9291;font-style:normal}
+.anLayout .lpTools{justify-content:space-between}
+.anLayout .anLegend{font-size:12px;color:#446261}
+.anLayout .anLegend:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#087965;margin-right:6px}
+.anLayout #amScroll th,.anLayout #amScroll td{max-width:139px;overflow:hidden;text-overflow:ellipsis}
+.anLayout #amScroll .selected td:first-child{color:#006e61;font-weight:650}
+.anLayout #amFocus .dualName{flex-wrap:wrap}
+.anLayout #amFocus .dualName h2{min-width:0}
+.anLayout .reachLive>div>span{overflow-wrap:anywhere}
+#anHeights{overflow:auto;max-height:57vh}
+#anHeights table{min-width:640px}
+@media(max-width:930px){.anLayout #amScroll tr>:nth-child(5){display:none}}
+@media(max-width:680px){.anLayout #amScroll tr>:nth-child(3),.anLayout #amScroll tr>:nth-child(6){display:none}.anLayout #amScroll td,.anLayout #amScroll th{padding:5px}}
+@media(max-width:525px){.anLayout #amScroll tr>:nth-child(4){display:none}.anLayout #amScroll td,.anLayout #amScroll th{padding:4px 2px;max-width:56px}.anLayout #amScroll tr>:last-child{max-width:70px}.anLayout .lpTools{flex-wrap:wrap}.anLayout #amFocus .dualToolbar .mini:last-child:nth-child(5){grid-column:auto}}

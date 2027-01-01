@@ -1,0 +1,151 @@
+{
+  "schema": "pinplan-gds-probe/v1",
+  "source": "Original synthetic short fixture",
+  "top": "DEMO",
+  "dbu": 0.001,
+  "sha256": "d5e4b4dd1a6ecdbb053bad4a23a1db63f30ac1de374021ef0f1cb39361af2d14",
+  "fileSha256": "d5e4b4dd1a6ecdbb053bad4a23a1db63f30ac1de374021ef0f1cb39361af2d14",
+  "requestSha256": "15ce38e2ccf61be38328eb22657967c97fcba00641ec62108c11222220ce7338",
+  "engine": "KLayout 0.30.14",
+  "layers": [
+    {
+      "name": "L1",
+      "layer": 201,
+      "datatype": 2,
+      "shapes": 3
+    },
+    {
+      "name": "L2",
+      "layer": 202,
+      "datatype": 2,
+      "shapes": 2
+    }
+  ],
+  "vias": [
+    {
+      "name": "V12",
+      "layer": 203,
+      "datatype": 7,
+      "lower": "L1",
+      "upper": "L2",
+      "shapes": 2
+    }
+  ],
+  "points": [
+    {
+      "id": "A0",
+      "net": "A",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 1265,
+      "y": 560,
+      "component": 1
+    },
+    {
+      "id": "A1",
+      "net": "A",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 1200,
+      "y": 555,
+      "component": 1
+    },
+    {
+      "id": "A2",
+      "net": "A",
+      "terminal": "top",
+      "layer": "L2",
+      "x": 1010,
+      "y": 550,
+      "component": 1
+    },
+    {
+      "id": "B0",
+      "net": "B",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 3265,
+      "y": 560,
+      "component": 1
+    },
+    {
+      "id": "B1",
+      "net": "B",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 3200,
+      "y": 555,
+      "component": 1
+    },
+    {
+      "id": "B2",
+      "net": "B",
+      "terminal": "top",
+      "layer": "L2",
+      "x": 3010,
+      "y": 550,
+      "component": 1
+    }
+  ],
+  "nets": [
+    {
+      "net": "A",
+      "terminals": 2,
+      "points": 3,
+      "missing": 0,
+      "components": [
+        1
+      ],
+      "status": "connected"
+    },
+    {
+      "net": "B",
+      "terminals": 2,
+      "points": 3,
+      "missing": 0,
+      "components": [
+        1
+      ],
+      "status": "connected"
+    }
+  ],
+  "isolation": [
+    {
+      "a": "A",
+      "b": "B",
+      "components": [
+        1
+      ],
+      "status": "short"
+    }
+  ],
+  "components": [
+    {
+      "id": 1,
+      "bbox": [
+        950,
+        510,
+        3300,
+        610
+      ],
+      "points": 6
+    }
+  ],
+  "summary": {
+    "points": 6,
+    "missing": 0,
+    "nets": 2,
+    "connected": 2,
+    "open": 0,
+    "unknown": 0,
+    "isolated": 0,
+    "short": 1,
+    "unchecked": 0,
+    "components": 1
+  },
+  "notes": [
+    "仅观察选定顶层与声明的导体、过孔和坐标。未采样端子与未声明隔离对不在结论内。",
+    "坐标及分量外框为整数 DBU。分量编号仅在本报告内有效，按首次命中排序。未使用文字或网络标签进行短接。",
+    "观察范围内的导通不代表电流裕量、接触质量、工艺符合性或完整 LVS。"
+  ]
+}

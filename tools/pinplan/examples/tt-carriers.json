@@ -1,0 +1,336 @@
+{
+  "schema": "pinplan-tt-carriers/1",
+  "scope": "Public PCB net assignments only. No specific MPW7 lot, board assembly or routed continuity is inferred. Do not mix contact numbering between revisions. TT pin aliases do not identify MPW7 firmware modes.",
+  "carrierNote": "https://tinytapeout.com/specs/pcb-tt123/",
+  "sources": {
+    "qfn22": {
+      "url": "https://github.com/TinyTapeout/caravel-breakout-pcb/blob/5ab5dc4b9c6ddeee8db3d5dbac90968afc86f19b/breakout-qfn/caravel-breakout-qfn.kicad_pcb",
+      "sha256": "d0b208ff9c9c2b11713ea9a252a1a9047d3ab1f2231686b4877f552f83171e74",
+      "revision": "2.2",
+      "date": "2023-07-26"
+    },
+    "wlcspA2": {
+      "url": "https://github.com/TinyTapeout/caravel-breakout-pcb/blob/5ab5dc4b9c6ddeee8db3d5dbac90968afc86f19b/breakout-wlcsp/caravel-breakout-wlcsp.kicad_pcb",
+      "sha256": "27b49d60cf3d0d7aabf250bb25567746418cb866a608790a6856a88704e1ca35",
+      "revision": "A2",
+      "date": "2023-06-20"
+    },
+    "qfn32": {
+      "url": "https://github.com/TinyTapeout/caravel-breakout-pcb/blob/ce99f953e01f0b13abe1178d550cb43b9e6e8413/breakout-qfn/caravel-breakout-qfn.kicad_pcb",
+      "sha256": "e97c3148a78efdbfc8d180acdd07d4c32252565a5952b8c3511410ee234bb17e",
+      "revision": "3.2",
+      "date": "2024-03-22"
+    }
+  },
+  "summary": {
+    "qfnPinsMatched": 38,
+    "sameQfn22AndWlcspA2": 38,
+    "changedQfn22To32": 38
+  },
+  "gpio": [
+    {
+      "gpio": 0,
+      "qfn": 31,
+      "wlcsp": "D7",
+      "qfn22": "CON1.18",
+      "wlcspA2": "CON1.18",
+      "qfn32": "CON1.22"
+    },
+    {
+      "gpio": 1,
+      "qfn": 32,
+      "wlcsp": "E9",
+      "qfn22": "CON1.17",
+      "wlcspA2": "CON1.17",
+      "qfn32": "CON1.21"
+    },
+    {
+      "gpio": 2,
+      "qfn": 33,
+      "wlcsp": "F9",
+      "qfn22": "CON1.16",
+      "wlcspA2": "CON1.16",
+      "qfn32": "CON1.24"
+    },
+    {
+      "gpio": 3,
+      "qfn": 34,
+      "wlcsp": "E8",
+      "qfn22": "CON1.15",
+      "wlcspA2": "CON1.15",
+      "qfn32": "CON1.23"
+    },
+    {
+      "gpio": 4,
+      "qfn": 35,
+      "wlcsp": "F8",
+      "qfn22": "CON1.14",
+      "wlcspA2": "CON1.14",
+      "qfn32": "CON1.26"
+    },
+    {
+      "gpio": 5,
+      "qfn": 36,
+      "wlcsp": "E7",
+      "qfn22": "CON1.13",
+      "wlcspA2": "CON1.13",
+      "qfn32": "CON1.27"
+    },
+    {
+      "gpio": 6,
+      "qfn": 37,
+      "wlcsp": "F7",
+      "qfn22": "CON1.12",
+      "wlcspA2": "CON1.12",
+      "qfn32": "CON1.28"
+    },
+    {
+      "gpio": 7,
+      "qfn": 41,
+      "wlcsp": "E5",
+      "qfn22": "CON1.11",
+      "wlcspA2": "CON1.11",
+      "qfn32": "CON1.31"
+    },
+    {
+      "gpio": 8,
+      "qfn": 42,
+      "wlcsp": "F5",
+      "qfn22": "CON2.4",
+      "wlcspA2": "CON2.4",
+      "qfn32": "CON1.32"
+    },
+    {
+      "gpio": 9,
+      "qfn": 43,
+      "wlcsp": "E4",
+      "qfn22": "CON2.3",
+      "wlcspA2": "CON2.3",
+      "qfn32": "CON1.33"
+    },
+    {
+      "gpio": 10,
+      "qfn": 44,
+      "wlcsp": "F4",
+      "qfn22": "CON2.6",
+      "wlcspA2": "CON2.6",
+      "qfn32": "CON1.34"
+    },
+    {
+      "gpio": 11,
+      "qfn": 45,
+      "wlcsp": "E3",
+      "qfn22": "CON2.5",
+      "wlcspA2": "CON2.5",
+      "qfn32": "CON1.35"
+    },
+    {
+      "gpio": 12,
+      "qfn": 46,
+      "wlcsp": "F3",
+      "qfn22": "CON2.8",
+      "wlcspA2": "CON2.8",
+      "qfn32": "CON1.36"
+    },
+    {
+      "gpio": 13,
+      "qfn": 48,
+      "wlcsp": "D3",
+      "qfn22": "CON2.7",
+      "wlcspA2": "CON2.7",
+      "qfn32": "CON1.37"
+    },
+    {
+      "gpio": 14,
+      "qfn": 50,
+      "wlcsp": "E2",
+      "qfn22": "CON2.10",
+      "wlcspA2": "CON2.10",
+      "qfn32": "CON1.38"
+    },
+    {
+      "gpio": 15,
+      "qfn": 51,
+      "wlcsp": "F1",
+      "qfn22": "CON2.9",
+      "wlcspA2": "CON2.9",
+      "qfn32": "CON1.39"
+    },
+    {
+      "gpio": 16,
+      "qfn": 53,
+      "wlcsp": "E1",
+      "qfn22": "CON2.14",
+      "wlcspA2": "CON2.14",
+      "qfn32": "CON2.32"
+    },
+    {
+      "gpio": 17,
+      "qfn": 54,
+      "wlcsp": "D2",
+      "qfn22": "CON2.13",
+      "wlcspA2": "CON2.13",
+      "qfn32": "CON2.29"
+    },
+    {
+      "gpio": 18,
+      "qfn": 55,
+      "wlcsp": "D1",
+      "qfn22": "CON2.16",
+      "wlcspA2": "CON2.16",
+      "qfn32": "CON2.30"
+    },
+    {
+      "gpio": 19,
+      "qfn": 57,
+      "wlcsp": "C1",
+      "qfn22": "CON2.15",
+      "wlcspA2": "CON2.15",
+      "qfn32": "CON2.27"
+    },
+    {
+      "gpio": 20,
+      "qfn": 58,
+      "wlcsp": "C2",
+      "qfn22": "CON2.18",
+      "wlcspA2": "CON2.18",
+      "qfn32": "CON2.28"
+    },
+    {
+      "gpio": 21,
+      "qfn": 59,
+      "wlcsp": "B1",
+      "qfn22": "CON2.17",
+      "wlcspA2": "CON2.17",
+      "qfn32": "CON2.23"
+    },
+    {
+      "gpio": 22,
+      "qfn": 60,
+      "wlcsp": "B2",
+      "qfn22": "CON2.20",
+      "wlcspA2": "CON2.20",
+      "qfn32": "CON2.26"
+    },
+    {
+      "gpio": 23,
+      "qfn": 61,
+      "wlcsp": "A1",
+      "qfn22": "CON2.19",
+      "wlcspA2": "CON2.19",
+      "qfn32": "CON2.21"
+    },
+    {
+      "gpio": 24,
+      "qfn": 62,
+      "wlcsp": "C3",
+      "qfn22": "CON2.24",
+      "wlcspA2": "CON2.24",
+      "qfn32": "CON2.22"
+    },
+    {
+      "gpio": 25,
+      "qfn": 2,
+      "wlcsp": "A3",
+      "qfn22": "CON2.23",
+      "wlcspA2": "CON2.23",
+      "qfn32": "CON2.11"
+    },
+    {
+      "gpio": 26,
+      "qfn": 3,
+      "wlcsp": "B4",
+      "qfn22": "CON2.26",
+      "wlcspA2": "CON2.26",
+      "qfn32": "CON2.9"
+    },
+    {
+      "gpio": 27,
+      "qfn": 4,
+      "wlcsp": "A4",
+      "qfn22": "CON2.25",
+      "wlcspA2": "CON2.25",
+      "qfn32": "CON2.10"
+    },
+    {
+      "gpio": 28,
+      "qfn": 5,
+      "wlcsp": "B5",
+      "qfn22": "CON2.28",
+      "wlcspA2": "CON2.28",
+      "qfn32": "CON2.7"
+    },
+    {
+      "gpio": 29,
+      "qfn": 6,
+      "wlcsp": "A5",
+      "qfn22": "CON2.27",
+      "wlcspA2": "CON2.27",
+      "qfn32": "CON2.8"
+    },
+    {
+      "gpio": 30,
+      "qfn": 7,
+      "wlcsp": "B6",
+      "qfn22": "CON2.30",
+      "wlcspA2": "CON2.30",
+      "qfn32": "CON2.5"
+    },
+    {
+      "gpio": 31,
+      "qfn": 8,
+      "wlcsp": "A6",
+      "qfn22": "CON2.29",
+      "wlcspA2": "CON2.29",
+      "qfn32": "CON2.6"
+    },
+    {
+      "gpio": 32,
+      "qfn": 11,
+      "wlcsp": "A7",
+      "qfn22": "CON2.34",
+      "wlcspA2": "CON2.34",
+      "qfn32": "CON1.1"
+    },
+    {
+      "gpio": 33,
+      "qfn": 12,
+      "wlcsp": "C8",
+      "qfn22": "CON2.33",
+      "wlcspA2": "CON2.33",
+      "qfn32": "CON1.4"
+    },
+    {
+      "gpio": 34,
+      "qfn": 13,
+      "wlcsp": "B8",
+      "qfn22": "CON2.36",
+      "wlcspA2": "CON2.36",
+      "qfn32": "CON1.3"
+    },
+    {
+      "gpio": 35,
+      "qfn": 14,
+      "wlcsp": "A8",
+      "qfn22": "CON2.35",
+      "wlcspA2": "CON2.35",
+      "qfn32": "CON1.6"
+    },
+    {
+      "gpio": 36,
+      "qfn": 15,
+      "wlcsp": "B9",
+      "qfn22": "CON2.38",
+      "wlcspA2": "CON2.38",
+      "qfn32": "CON1.8"
+    },
+    {
+      "gpio": 37,
+      "qfn": 16,
+      "wlcsp": "A9",
+      "qfn22": "CON2.37",
+      "wlcspA2": "CON2.37",
+      "qfn32": "CON1.5"
+    }
+  ]
+}

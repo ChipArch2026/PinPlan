@@ -1,0 +1,1773 @@
+{
+  "name": "Caravel",
+  "widths": [
+    20,
+    10,
+    5,
+    1
+  ],
+  "gaps": [
+    {
+      "side": "W",
+      "from": "user2_corner",
+      "to": "mprj_pads.area2_io_pad[5]",
+      "width": 137,
+      "original": [
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[5]",
+      "to": "user2_vccd_lvclamp_pad",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "user2_vccd_lvclamp_pad",
+      "to": "mgmt_vddio_hvclamp_pad[1]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mgmt_vddio_hvclamp_pad[1]",
+      "to": "user2_vssa_hvclamp_pad",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "user2_vssa_hvclamp_pad",
+      "to": "mprj_pads.area2_io_pad[6]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[6]",
+      "to": "mprj_pads.area2_io_pad[7]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[7]",
+      "to": "mprj_pads.area2_io_pad[8]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[8]",
+      "to": "mprj_pads.area2_io_pad[9]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[9]",
+      "to": "mprj_pads.area2_io_pad[10]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[10]",
+      "to": "mprj_pads.area2_io_pad[11]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[11]",
+      "to": "mprj_pads.area2_io_pad[12]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[12]",
+      "to": "user2_vdda_hvclamp_pad",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "user2_vdda_hvclamp_pad",
+      "to": "user2_vssd_lvclamp_pad",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "user2_vssd_lvclamp_pad",
+      "to": "mprj_pads.area2_io_pad[13]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[13]",
+      "to": "mprj_pads.area2_io_pad[14]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[14]",
+      "to": "mprj_pads.area2_io_pad[15]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[15]",
+      "to": "mprj_pads.area2_io_pad[16]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[16]",
+      "to": "mprj_pads.area2_io_pad[17]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[17]",
+      "to": "mprj_pads.area2_io_pad[18]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mprj_pads.area2_io_pad[18]",
+      "to": "disconnect_vdda_2",
+      "width": 141,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ],
+      "locks": [
+        {
+          "index": 9,
+          "instance": "FILLER_SB2"
+        }
+      ]
+    },
+    {
+      "side": "W",
+      "from": "disconnect_vdda_2",
+      "to": "mgmt_vddio_hvclamp_pad[0]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mgmt_vddio_hvclamp_pad[0]",
+      "to": "mgmt_vccd_lvclamp_pad",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "W",
+      "from": "mgmt_vccd_lvclamp_pad",
+      "to": "mgmt_corner[0]",
+      "width": 136,
+      "original": [
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "S",
+      "from": "mgmt_corner[0]",
+      "to": "bus_tie_1",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_1",
+      "to": "bus_tie_2",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_2",
+      "to": "bus_tie_3",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_3",
+      "to": "bus_tie_4",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_4",
+      "to": "bus_tie_5",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_5",
+      "to": "bus_tie_6",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_6",
+      "to": "mgmt_vssa_hvclamp_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "mgmt_vssa_hvclamp_pad",
+      "to": "bus_tie_7",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_7",
+      "to": "bus_tie_8",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_8",
+      "to": "bus_tie_9",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_9",
+      "to": "bus_tie_10",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_10",
+      "to": "bus_tie_11",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_11",
+      "to": "bus_tie_12",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_12",
+      "to": "resetb_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "resetb_pad",
+      "to": "bus_tie_13",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_13",
+      "to": "bus_tie_14",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_14",
+      "to": "bus_tie_15",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_15",
+      "to": "bus_tie_16",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_16",
+      "to": "bus_tie_17",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_17",
+      "to": "bus_tie_18",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_18",
+      "to": "clock_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "clock_pad",
+      "to": "bus_tie_19",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_19",
+      "to": "bus_tie_20",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_20",
+      "to": "bus_tie_21",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_21",
+      "to": "bus_tie_22",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_22",
+      "to": "bus_tie_23",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_23",
+      "to": "bus_tie_24",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_24",
+      "to": "mgmt_vssd_lvclamp_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "mgmt_vssd_lvclamp_pad",
+      "to": "bus_tie_25",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_25",
+      "to": "bus_tie_26",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_26",
+      "to": "bus_tie_27",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_27",
+      "to": "bus_tie_28",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_28",
+      "to": "bus_tie_29",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_29",
+      "to": "bus_tie_30",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_30",
+      "to": "flash_csb_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "flash_csb_pad",
+      "to": "bus_tie_31",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_31",
+      "to": "bus_tie_32",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_32",
+      "to": "bus_tie_33",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_33",
+      "to": "bus_tie_34",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_34",
+      "to": "bus_tie_35",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_35",
+      "to": "bus_tie_36",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_36",
+      "to": "flash_clk_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "flash_clk_pad",
+      "to": "bus_tie_37",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_37",
+      "to": "bus_tie_38",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_38",
+      "to": "bus_tie_39",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_39",
+      "to": "bus_tie_40",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_40",
+      "to": "bus_tie_41",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_41",
+      "to": "bus_tie_42",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_42",
+      "to": "flash_io0_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "flash_io0_pad",
+      "to": "bus_tie_43",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_43",
+      "to": "bus_tie_44",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_44",
+      "to": "bus_tie_45",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_45",
+      "to": "bus_tie_46",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_46",
+      "to": "bus_tie_47",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_47",
+      "to": "bus_tie_48",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_48",
+      "to": "flash_io1_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "flash_io1_pad",
+      "to": "bus_tie_49",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_49",
+      "to": "bus_tie_50",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_50",
+      "to": "bus_tie_51",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_51",
+      "to": "bus_tie_52",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_52",
+      "to": "bus_tie_53",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_53",
+      "to": "bus_tie_54",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_54",
+      "to": "gpio_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "gpio_pad",
+      "to": "bus_tie_55",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_55",
+      "to": "bus_tie_56",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_56",
+      "to": "bus_tie_57",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_57",
+      "to": "bus_tie_58",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_58",
+      "to": "bus_tie_59",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_59",
+      "to": "bus_tie_60",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_60",
+      "to": "mgmt_vssio_hvclamp_pad[0]",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "mgmt_vssio_hvclamp_pad[0]",
+      "to": "bus_tie_61",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_61",
+      "to": "bus_tie_62",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_62",
+      "to": "bus_tie_63",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_63",
+      "to": "bus_tie_64",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_64",
+      "to": "bus_tie_65",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_65",
+      "to": "bus_tie_66",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_66",
+      "to": "mgmt_vdda_hvclamp_pad",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "mgmt_vdda_hvclamp_pad",
+      "to": "bus_tie_67",
+      "width": 37,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_67",
+      "to": "bus_tie_68",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_68",
+      "to": "bus_tie_69",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_69",
+      "to": "bus_tie_70",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_70",
+      "to": "bus_tie_71",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_71",
+      "to": "bus_tie_72",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "S",
+      "from": "bus_tie_72",
+      "to": "mgmt_corner[1]",
+      "width": 38,
+      "original": [
+        20,
+        10,
+        5,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mgmt_corner[1]",
+      "to": "disconnect_vdda_1",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "disconnect_vdda_1",
+      "to": "mprj_pads.area1_io_pad[0]",
+      "width": 150,
+      "original": [
+        5,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ],
+      "locks": [
+        {
+          "index": 0,
+          "instance": "FILLER_SB1"
+        }
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[0]",
+      "to": "mprj_pads.area1_io_pad[1]",
+      "width": 146,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[1]",
+      "to": "mprj_pads.area1_io_pad[2]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[2]",
+      "to": "mprj_pads.area1_io_pad[3]",
+      "width": 146,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[3]",
+      "to": "mprj_pads.area1_io_pad[4]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[4]",
+      "to": "mprj_pads.area1_io_pad[5]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[5]",
+      "to": "mprj_pads.area1_io_pad[6]",
+      "width": 146,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[6]",
+      "to": "user1_vssa_hvclamp_pad[1]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "user1_vssa_hvclamp_pad[1]",
+      "to": "user1_vssd_lvclamp_pad",
+      "width": 146,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "from": "user1_vssd_lvclamp_pad",
+      "to": "user1_vdda_hvclamp_pad[1]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "user1_vdda_hvclamp_pad[1]",
+      "to": "mprj_pads.area1_io_pad[7]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[7]",
+      "to": "mprj_pads.area1_io_pad[8]",
+      "width": 146,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[8]",
+      "to": "mprj_pads.area1_io_pad[9]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[9]",
+      "to": "mprj_pads.area1_io_pad[10]",
+      "width": 146,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[10]",
+      "to": "mprj_pads.area1_io_pad[11]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[11]",
+      "to": "mprj_pads.area1_io_pad[12]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[12]",
+      "to": "user1_vdda_hvclamp_pad[0]",
+      "width": 146,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "from": "user1_vdda_hvclamp_pad[0]",
+      "to": "mprj_pads.area1_io_pad[13]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[13]",
+      "to": "user1_vccd_lvclamp_pad",
+      "width": 146,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5,
+        1
+      ]
+    },
+    {
+      "side": "E",
+      "from": "user1_vccd_lvclamp_pad",
+      "to": "mprj_pads.area1_io_pad[14]",
+      "width": 145,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ]
+    },
+    {
+      "side": "E",
+      "from": "mprj_pads.area1_io_pad[14]",
+      "to": "user1_corner",
+      "width": 146,
+      "original": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5,
+        1
+      ]
+    },
+    {
+      "side": "N",
+      "from": "user1_corner",
+      "to": "mprj_pads.area1_io_pad[15]",
+      "width": 178,
+      "original": [
+        1,
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "mprj_pads.area1_io_pad[15]",
+      "to": "user1_vssa_hvclamp_pad[0]",
+      "width": 177,
+      "original": [
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "user1_vssa_hvclamp_pad[0]",
+      "to": "mprj_pads.area1_io_pad[16]",
+      "width": 177,
+      "original": [
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "mprj_pads.area1_io_pad[16]",
+      "to": "mprj_pads.area1_io_pad[17]",
+      "width": 177,
+      "original": [
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "mprj_pads.area1_io_pad[17]",
+      "to": "mprj_pads.area1_io_pad[18]",
+      "width": 365,
+      "original": [
+        5,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "mprj_pads.area1_io_pad[18]",
+      "to": "disconnect_vdda_0",
+      "width": 172,
+      "original": [
+        1,
+        1,
+        5,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        5
+      ],
+      "locks": [
+        {
+          "index": 11,
+          "instance": "FILLER_SB3"
+        }
+      ]
+    },
+    {
+      "side": "N",
+      "from": "disconnect_vdda_0",
+      "to": "mgmt_vssio_hvclamp_pad[1]",
+      "width": 0,
+      "original": []
+    },
+    {
+      "side": "N",
+      "from": "mgmt_vssio_hvclamp_pad[1]",
+      "to": "mprj_pads.area2_io_pad[0]",
+      "width": 177,
+      "original": [
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "mprj_pads.area2_io_pad[0]",
+      "to": "mprj_pads.area2_io_pad[1]",
+      "width": 178,
+      "original": [
+        1,
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "mprj_pads.area2_io_pad[1]",
+      "to": "mprj_pads.area2_io_pad[2]",
+      "width": 177,
+      "original": [
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "mprj_pads.area2_io_pad[2]",
+      "to": "mprj_pads.area2_io_pad[3]",
+      "width": 177,
+      "original": [
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "mprj_pads.area2_io_pad[3]",
+      "to": "mprj_pads.area2_io_pad[4]",
+      "width": 177,
+      "original": [
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "side": "N",
+      "from": "mprj_pads.area2_io_pad[4]",
+      "to": "user2_corner",
+      "width": 177,
+      "original": [
+        1,
+        1,
+        5,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    }
+  ]
+}

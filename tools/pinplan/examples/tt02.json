@@ -1,0 +1,1131 @@
+{
+  "name": "Tiny Tapeout 2",
+  "objective": "sum-peak-changes",
+  "ports": [
+    {
+      "name": "set_clk_div",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[11]",
+      "x": 2921.2,
+      "y": 2556.46,
+      "targets": [
+        {
+          "name": "set_clk_div",
+          "x": 148.53,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "active_select[0]",
+      "group": "E/met3/met2",
+      "locked": false,
+      "ball": "io_in[12]",
+      "x": 2921.2,
+      "y": 2821.66,
+      "targets": [
+        {
+          "name": "active_select[0]",
+          "x": 106.67,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "active_select[1]",
+      "group": "E/met3/met2",
+      "locked": false,
+      "ball": "io_in[13]",
+      "x": 2921.2,
+      "y": 3087.54,
+      "targets": [
+        {
+          "name": "active_select[1]",
+          "x": 319.19,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "active_select[2]",
+      "group": "E/met3/met2",
+      "locked": false,
+      "ball": "io_in[14]",
+      "x": 2921.2,
+      "y": 3353.42,
+      "targets": [
+        {
+          "name": "active_select[2]",
+          "x": 325.63,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "active_select[3]",
+      "group": "N/met2/met2",
+      "locked": false,
+      "ball": "io_in[15]",
+      "x": 2798.41,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "active_select[3]",
+          "x": 283.77,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "active_select[4]",
+      "group": "N/met2/met2",
+      "locked": false,
+      "ball": "io_in[16]",
+      "x": 2474.11,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "active_select[4]",
+          "x": 254.79,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "active_select[5]",
+      "group": "N/met2/met2",
+      "locked": false,
+      "ball": "io_in[17]",
+      "x": 2149.35,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "active_select[5]",
+          "x": 229.03,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "active_select[6]",
+      "group": "N/met2/met3",
+      "locked": false,
+      "ball": "io_in[18]",
+      "x": 1825.05,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "active_select[6]",
+          "x": 328.0,
+          "y": 137.74
+        }
+      ]
+    },
+    {
+      "name": "active_select[7]",
+      "group": "N/met2/met3",
+      "locked": false,
+      "ball": "io_in[19]",
+      "x": 1500.75,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "active_select[7]",
+          "x": 102.0,
+          "y": 185.34
+        }
+      ]
+    },
+    {
+      "name": "active_select[8]",
+      "group": "N/met2/met2",
+      "locked": false,
+      "ball": "io_in[20]",
+      "x": 1175.99,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "active_select[8]",
+          "x": 116.33,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "inputs[0]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[21]",
+      "x": 851.69,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "inputs[0]",
+          "x": 261.23,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "inputs[1]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[22]",
+      "x": 527.39,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "inputs[1]",
+          "x": 154.97,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "inputs[2]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[23]",
+      "x": 202.63,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "inputs[2]",
+          "x": 261.23,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "inputs[3]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[24]",
+      "x": -1.2,
+      "y": 3421.42,
+      "targets": [
+        {
+          "name": "inputs[3]",
+          "x": 293.43,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "inputs[4]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[25]",
+      "x": -1.2,
+      "y": 3160.3,
+      "targets": [
+        {
+          "name": "inputs[4]",
+          "x": 122.77,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "inputs[5]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[26]",
+      "x": -1.2,
+      "y": 2899.86,
+      "targets": [
+        {
+          "name": "inputs[5]",
+          "x": 164.63,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "inputs[6]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[27]",
+      "x": -1.2,
+      "y": 2639.42,
+      "targets": [
+        {
+          "name": "inputs[6]",
+          "x": 102.0,
+          "y": 124.14
+        }
+      ]
+    },
+    {
+      "name": "inputs[7]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[28]",
+      "x": -1.2,
+      "y": 2378.3,
+      "targets": [
+        {
+          "name": "inputs[7]",
+          "x": 309.53,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "driver_sel[0]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[8]",
+      "x": 2921.2,
+      "y": 1759.5,
+      "targets": [
+        {
+          "name": "driver_sel[0]",
+          "x": 235.47,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "driver_sel[1]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_in[9]",
+      "x": 2921.2,
+      "y": 2024.7,
+      "targets": [
+        {
+          "name": "driver_sel[1]",
+          "x": 100.23,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[0]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[0]",
+      "x": 2921.2,
+      "y": 165.58,
+      "targets": [
+        {
+          "name": "oeb[0]",
+          "x": 164.63,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[10]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[10]",
+      "x": 2921.2,
+      "y": 2423.18,
+      "targets": [
+        {
+          "name": "oeb[10]",
+          "x": 203.27,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[11]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[11]",
+      "x": 2921.2,
+      "y": 2689.06,
+      "targets": [
+        {
+          "name": "oeb[11]",
+          "x": 328.0,
+          "y": 161.54
+        }
+      ]
+    },
+    {
+      "name": "oeb[12]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[12]",
+      "x": 2921.2,
+      "y": 2954.94,
+      "targets": [
+        {
+          "name": "oeb[12]",
+          "x": 328.0,
+          "y": 178.54
+        }
+      ]
+    },
+    {
+      "name": "oeb[13]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[13]",
+      "x": 2921.2,
+      "y": 3220.14,
+      "targets": [
+        {
+          "name": "oeb[13]",
+          "x": 245.13,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[14]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[14]",
+      "x": 2921.2,
+      "y": 3486.02,
+      "targets": [
+        {
+          "name": "oeb[14]",
+          "x": 286.99,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[15]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[15]",
+      "x": 2636.03,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "oeb[15]",
+          "x": 116.33,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[16]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[16]",
+      "x": 2311.73,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "oeb[16]",
+          "x": 138.87,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[17]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[17]",
+      "x": 1987.43,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "oeb[17]",
+          "x": 154.97,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[18]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[18]",
+      "x": 1662.67,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "oeb[18]",
+          "x": 319.19,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[19]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[19]",
+      "x": 1338.37,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "oeb[19]",
+          "x": 328.0,
+          "y": 154.74
+        }
+      ]
+    },
+    {
+      "name": "oeb[1]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[1]",
+      "x": 2921.2,
+      "y": 364.82,
+      "targets": [
+        {
+          "name": "oeb[1]",
+          "x": 180.73,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[20]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[20]",
+      "x": 1014.07,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "oeb[20]",
+          "x": 309.53,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[21]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[21]",
+      "x": 689.31,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "oeb[21]",
+          "x": 138.87,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[22]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[22]",
+      "x": 365.01,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "oeb[22]",
+          "x": 219.37,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[23]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[23]",
+      "x": 40.71,
+      "y": 3521.2,
+      "targets": [
+        {
+          "name": "oeb[23]",
+          "x": 299.87,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[24]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[24]",
+      "x": -1.2,
+      "y": 3290.86,
+      "targets": [
+        {
+          "name": "oeb[24]",
+          "x": 132.43,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[25]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[25]",
+      "x": -1.2,
+      "y": 3030.42,
+      "targets": [
+        {
+          "name": "oeb[25]",
+          "x": 196.83,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[26]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[26]",
+      "x": -1.2,
+      "y": 2769.3,
+      "targets": [
+        {
+          "name": "oeb[26]",
+          "x": 171.07,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[27]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[27]",
+      "x": -1.2,
+      "y": 2508.86,
+      "targets": [
+        {
+          "name": "oeb[27]",
+          "x": 251.57,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[28]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[28]",
+      "x": -1.2,
+      "y": 2247.74,
+      "targets": [
+        {
+          "name": "oeb[28]",
+          "x": 229.03,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[29]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[29]",
+      "x": -1.2,
+      "y": 1987.3,
+      "targets": [
+        {
+          "name": "oeb[29]",
+          "x": 293.43,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[2]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[2]",
+      "x": 2921.2,
+      "y": 564.06,
+      "targets": [
+        {
+          "name": "oeb[2]",
+          "x": 328.0,
+          "y": 103.74
+        }
+      ]
+    },
+    {
+      "name": "oeb[30]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[30]",
+      "x": -1.2,
+      "y": 1726.86,
+      "targets": [
+        {
+          "name": "oeb[30]",
+          "x": 102.0,
+          "y": 134.34
+        }
+      ]
+    },
+    {
+      "name": "oeb[31]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[31]",
+      "x": -1.2,
+      "y": 1465.74,
+      "targets": [
+        {
+          "name": "oeb[31]",
+          "x": 102.0,
+          "y": 107.14
+        }
+      ]
+    },
+    {
+      "name": "oeb[32]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[32]",
+      "x": -1.2,
+      "y": 1205.3,
+      "targets": [
+        {
+          "name": "oeb[32]",
+          "x": 212.93,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[33]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[33]",
+      "x": -1.2,
+      "y": 944.18,
+      "targets": [
+        {
+          "name": "oeb[33]",
+          "x": 245.13,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[34]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[34]",
+      "x": -1.2,
+      "y": 683.74,
+      "targets": [
+        {
+          "name": "oeb[34]",
+          "x": 102.0,
+          "y": 117.34
+        }
+      ]
+    },
+    {
+      "name": "oeb[35]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[35]",
+      "x": -1.2,
+      "y": 423.3,
+      "targets": [
+        {
+          "name": "oeb[35]",
+          "x": 100.23,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[36]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[36]",
+      "x": -1.2,
+      "y": 227.46,
+      "targets": [
+        {
+          "name": "oeb[36]",
+          "x": 102.0,
+          "y": 192.14
+        }
+      ]
+    },
+    {
+      "name": "oeb[37]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[37]",
+      "x": -1.2,
+      "y": 32.3,
+      "targets": [
+        {
+          "name": "oeb[37]",
+          "x": 238.69,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[3]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[3]",
+      "x": 2921.2,
+      "y": 763.3,
+      "targets": [
+        {
+          "name": "oeb[3]",
+          "x": 277.33,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[4]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[4]",
+      "x": 2921.2,
+      "y": 962.54,
+      "targets": [
+        {
+          "name": "oeb[4]",
+          "x": 325.63,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[5]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[5]",
+      "x": 2921.2,
+      "y": 1161.78,
+      "targets": [
+        {
+          "name": "oeb[5]",
+          "x": 196.83,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[6]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[6]",
+      "x": 2921.2,
+      "y": 1361.02,
+      "targets": [
+        {
+          "name": "oeb[6]",
+          "x": 122.77,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[7]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[7]",
+      "x": 2921.2,
+      "y": 1626.22,
+      "targets": [
+        {
+          "name": "oeb[7]",
+          "x": 106.67,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "oeb[8]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[8]",
+      "x": 2921.2,
+      "y": 1892.1,
+      "targets": [
+        {
+          "name": "oeb[8]",
+          "x": 328.0,
+          "y": 195.54
+        }
+      ]
+    },
+    {
+      "name": "oeb[9]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_oeb[9]",
+      "x": 2921.2,
+      "y": 2157.98,
+      "targets": [
+        {
+          "name": "oeb[9]",
+          "x": 102.0,
+          "y": 168.34
+        }
+      ]
+    },
+    {
+      "name": "slow_clk",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[10]",
+      "x": 2921.2,
+      "y": 2357.22,
+      "targets": [
+        {
+          "name": "slow_clk",
+          "x": 328.0,
+          "y": 110.54
+        }
+      ]
+    },
+    {
+      "name": "outputs[0]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[29]",
+      "x": -1.2,
+      "y": 2052.58,
+      "targets": [
+        {
+          "name": "outputs[0]",
+          "x": 171.07,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "outputs[1]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[30]",
+      "x": -1.2,
+      "y": 1792.14,
+      "targets": [
+        {
+          "name": "outputs[1]",
+          "x": 328.0,
+          "y": 188.74
+        }
+      ]
+    },
+    {
+      "name": "outputs[2]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[31]",
+      "x": -1.2,
+      "y": 1531.02,
+      "targets": [
+        {
+          "name": "outputs[2]",
+          "x": 277.33,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "outputs[3]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[32]",
+      "x": -1.2,
+      "y": 1270.58,
+      "targets": [
+        {
+          "name": "outputs[3]",
+          "x": 187.17,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "outputs[4]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[33]",
+      "x": -1.2,
+      "y": 1009.46,
+      "targets": [
+        {
+          "name": "outputs[4]",
+          "x": 328.0,
+          "y": 120.74
+        }
+      ]
+    },
+    {
+      "name": "outputs[5]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[34]",
+      "x": -1.2,
+      "y": 749.02,
+      "targets": [
+        {
+          "name": "outputs[5]",
+          "x": 132.43,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "outputs[6]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[35]",
+      "x": -1.2,
+      "y": 487.9,
+      "targets": [
+        {
+          "name": "outputs[6]",
+          "x": 148.53,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "outputs[7]",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[36]",
+      "x": -1.2,
+      "y": 292.74,
+      "targets": [
+        {
+          "name": "outputs[7]",
+          "x": 102.0,
+          "y": 175.14
+        }
+      ]
+    },
+    {
+      "name": "ready",
+      "group": "fixed",
+      "locked": true,
+      "ball": "io_out[37]",
+      "x": -1.2,
+      "y": 96.9,
+      "targets": [
+        {
+          "name": "ready",
+          "x": 328.0,
+          "y": 127.54
+        }
+      ]
+    },
+    {
+      "name": "la_scan_clk_in",
+      "group": "fixed",
+      "locked": true,
+      "ball": "la_data_in[0]",
+      "x": 629.51,
+      "y": -1.2,
+      "targets": [
+        {
+          "name": "la_scan_clk_in",
+          "x": 328.0,
+          "y": 144.54
+        }
+      ]
+    },
+    {
+      "name": "la_scan_data_in",
+      "group": "fixed",
+      "locked": true,
+      "ball": "la_data_in[1]",
+      "x": 646.99,
+      "y": -1.2,
+      "targets": [
+        {
+          "name": "la_scan_data_in",
+          "x": 102.0,
+          "y": 141.14
+        }
+      ]
+    },
+    {
+      "name": "la_scan_select",
+      "group": "fixed",
+      "locked": true,
+      "ball": "la_data_in[2]",
+      "x": 664.93,
+      "y": -1.2,
+      "targets": [
+        {
+          "name": "la_scan_select",
+          "x": 270.89,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "la_scan_latch_en",
+      "group": "fixed",
+      "locked": true,
+      "ball": "la_data_in[3]",
+      "x": 682.41,
+      "y": -1.2,
+      "targets": [
+        {
+          "name": "la_scan_latch_en",
+          "x": 219.37,
+          "y": 198.0
+        }
+      ]
+    },
+    {
+      "name": "la_scan_data_out",
+      "group": "fixed",
+      "locked": true,
+      "ball": "la_data_out[0]",
+      "x": 635.03,
+      "y": -1.2,
+      "targets": [
+        {
+          "name": "la_scan_data_out",
+          "x": 328.0,
+          "y": 171.74
+        }
+      ]
+    },
+    {
+      "name": "clk",
+      "group": "fixed",
+      "locked": true,
+      "ball": "wb_clk_i",
+      "x": 2.99,
+      "y": -1.2,
+      "targets": [
+        {
+          "name": "clk",
+          "x": 267.67,
+          "y": 102.0
+        }
+      ]
+    },
+    {
+      "name": "reset",
+      "group": "fixed",
+      "locked": true,
+      "ball": "wb_rst_i",
+      "x": 8.51,
+      "y": -1.2,
+      "targets": [
+        {
+          "name": "reset",
+          "x": 187.17,
+          "y": 102.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+lib,cell,window,dx,dy,width,height,layer,purpose
+PP_DEMO,ANA33,W1,5,18,60,68,M3,drawing
+PP_DEMO,CLK18,W1,-4,25,52,64,M3,drawing
+PP_DEMO,DIO18,W1,7,21,52,64,M3,drawing
+PP_DEMO,DIO33,W1,-6,19,52,64,M3,drawing
+PP_DEMO,GND0,W1,-23,20,32,54,M3,drawing
+PP_DEMO,GND0,W2,23,20,32,54,M3,drawing
+PP_DEMO,SUP18,W1,-23,20,32,54,M3,drawing
+PP_DEMO,SUP18,W2,23,20,32,54,M3,drawing
+PP_DEMO,SUP33,W1,-23,20,32,54,M3,drawing
+PP_DEMO,SUP33,W2,23,20,32,54,M3,drawing

@@ -1,0 +1,2085 @@
+{
+  "binding": {
+    "schema": "pinplan-binding/1",
+    "project": "Bridge_Binding32",
+    "source": "PP_DEMO 合成转接板 · B 版",
+    "scope": "all",
+    "rows": [
+      {
+        "port": "reset_n",
+        "pins": [
+          "1"
+        ]
+      },
+      {
+        "port": "test_en",
+        "pins": [
+          "2"
+        ]
+      },
+      {
+        "port": "irq",
+        "pins": [
+          "3"
+        ]
+      },
+      {
+        "port": "din[0]",
+        "pins": [
+          "5"
+        ]
+      },
+      {
+        "port": "din[1]",
+        "pins": [
+          "6"
+        ]
+      },
+      {
+        "port": "din[2]",
+        "pins": [
+          "7"
+        ]
+      },
+      {
+        "port": "din[3]",
+        "pins": [
+          "8"
+        ]
+      },
+      {
+        "port": "din[4]",
+        "pins": [
+          "9"
+        ]
+      },
+      {
+        "port": "din[5]",
+        "pins": [
+          "10"
+        ]
+      },
+      {
+        "port": "din[6]",
+        "pins": [
+          "11"
+        ]
+      },
+      {
+        "port": "din[7]",
+        "pins": [
+          "12"
+        ]
+      },
+      {
+        "port": "dout[0]",
+        "pins": [
+          "22",
+          "23",
+          "24",
+          "25"
+        ]
+      },
+      {
+        "port": "dout[1]",
+        "pins": [
+          "22",
+          "23",
+          "24",
+          "25"
+        ]
+      },
+      {
+        "port": "dout[2]",
+        "pins": [
+          "22",
+          "23",
+          "24",
+          "25"
+        ],
+        "maxDistanceUm": 490
+      },
+      {
+        "port": "dout[3]",
+        "pins": [
+          "22",
+          "23",
+          "24",
+          "25"
+        ]
+      },
+      {
+        "port": "dout[4]",
+        "pins": [
+          "18",
+          "19",
+          "20",
+          "21"
+        ]
+      },
+      {
+        "port": "dout[5]",
+        "pins": [
+          "18",
+          "19",
+          "20",
+          "21"
+        ]
+      },
+      {
+        "port": "dout[6]",
+        "pins": [
+          "18",
+          "19",
+          "20",
+          "21"
+        ]
+      },
+      {
+        "port": "dout[7]",
+        "pins": [
+          "18",
+          "19",
+          "20",
+          "21"
+        ]
+      },
+      {
+        "port": "ain_p",
+        "pins": [
+          "27"
+        ]
+      },
+      {
+        "port": "ain_n",
+        "pins": [
+          "28"
+        ]
+      },
+      {
+        "port": "VDD18",
+        "pins": [
+          "4"
+        ]
+      },
+      {
+        "port": "VDD33",
+        "pins": [
+          "17"
+        ]
+      },
+      {
+        "port": "VSS1",
+        "pins": [
+          "13"
+        ]
+      },
+      {
+        "port": "VSS2",
+        "pins": [
+          "26"
+        ]
+      },
+      {
+        "port": "VDD18_B",
+        "pins": [
+          "15"
+        ]
+      },
+      {
+        "port": "VDD33_B",
+        "pins": [
+          "29"
+        ]
+      },
+      {
+        "port": "VSS3",
+        "pins": [
+          "30"
+        ]
+      }
+    ]
+  },
+  "project": {
+    "name": "Bridge_Binding32",
+    "ports": [
+      {
+        "name": "reset_n",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "UP",
+        "pair": "",
+        "polarity": "",
+        "pin": "1",
+        "locked": false
+      },
+      {
+        "name": "test_en",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "DOWN",
+        "pair": "",
+        "polarity": "",
+        "pin": "2",
+        "locked": false
+      },
+      {
+        "name": "irq",
+        "direction": "output",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "4",
+        "slew": "SLOW",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "3",
+        "locked": false
+      },
+      {
+        "name": "din[0]",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "5",
+        "locked": false
+      },
+      {
+        "name": "din[1]",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "6",
+        "locked": false
+      },
+      {
+        "name": "din[2]",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "7",
+        "locked": false
+      },
+      {
+        "name": "din[3]",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "8",
+        "locked": false
+      },
+      {
+        "name": "din[4]",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "9",
+        "locked": false
+      },
+      {
+        "name": "din[5]",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "10",
+        "locked": false
+      },
+      {
+        "name": "din[6]",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "11",
+        "locked": false
+      },
+      {
+        "name": "din[7]",
+        "direction": "input",
+        "kind": "io",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "12",
+        "locked": false
+      },
+      {
+        "name": "dout[0]",
+        "direction": "output",
+        "kind": "io",
+        "voltage": "3.3",
+        "standard": "LVCMOS33",
+        "drive": "8",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "24",
+        "locked": false
+      },
+      {
+        "name": "dout[1]",
+        "direction": "output",
+        "kind": "io",
+        "voltage": "3.3",
+        "standard": "LVCMOS33",
+        "drive": "8",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "23",
+        "locked": false
+      },
+      {
+        "name": "dout[2]",
+        "direction": "output",
+        "kind": "io",
+        "voltage": "3.3",
+        "standard": "LVCMOS33",
+        "drive": "8",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "22",
+        "locked": false
+      },
+      {
+        "name": "dout[3]",
+        "direction": "output",
+        "kind": "io",
+        "voltage": "3.3",
+        "standard": "LVCMOS33",
+        "drive": "8",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "25",
+        "locked": false
+      },
+      {
+        "name": "dout[4]",
+        "direction": "output",
+        "kind": "io",
+        "voltage": "3.3",
+        "standard": "LVCMOS33",
+        "drive": "8",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "18",
+        "locked": false
+      },
+      {
+        "name": "dout[5]",
+        "direction": "output",
+        "kind": "io",
+        "voltage": "3.3",
+        "standard": "LVCMOS33",
+        "drive": "8",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "19",
+        "locked": false
+      },
+      {
+        "name": "dout[6]",
+        "direction": "output",
+        "kind": "io",
+        "voltage": "3.3",
+        "standard": "LVCMOS33",
+        "drive": "8",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "20",
+        "locked": false
+      },
+      {
+        "name": "dout[7]",
+        "direction": "output",
+        "kind": "io",
+        "voltage": "3.3",
+        "standard": "LVCMOS33",
+        "drive": "8",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "21",
+        "locked": false
+      },
+      {
+        "name": "clk_in",
+        "direction": "input",
+        "kind": "clock",
+        "voltage": "1.8",
+        "standard": "LVCMOS18",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "14",
+        "locked": true
+      },
+      {
+        "name": "ain_p",
+        "direction": "input",
+        "kind": "analog",
+        "voltage": "3.3",
+        "standard": "",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "AIN",
+        "polarity": "P",
+        "pin": "27",
+        "locked": false
+      },
+      {
+        "name": "ain_n",
+        "direction": "input",
+        "kind": "analog",
+        "voltage": "3.3",
+        "standard": "",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "AIN",
+        "polarity": "N",
+        "pin": "28",
+        "locked": false
+      },
+      {
+        "name": "VDD18",
+        "direction": "",
+        "kind": "power",
+        "voltage": "1.8",
+        "standard": "",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "4",
+        "locked": true
+      },
+      {
+        "name": "VDD33",
+        "direction": "",
+        "kind": "power",
+        "voltage": "3.3",
+        "standard": "",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "17",
+        "locked": true
+      },
+      {
+        "name": "VSS1",
+        "direction": "",
+        "kind": "ground",
+        "voltage": "0",
+        "standard": "",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "13",
+        "locked": true
+      },
+      {
+        "name": "VSS2",
+        "direction": "",
+        "kind": "ground",
+        "voltage": "0",
+        "standard": "",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "26",
+        "locked": true
+      },
+      {
+        "name": "VDD18_B",
+        "direction": "",
+        "kind": "power",
+        "voltage": "1.8",
+        "standard": "",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "15",
+        "locked": false
+      },
+      {
+        "name": "VDD33_B",
+        "direction": "",
+        "kind": "power",
+        "voltage": "3.3",
+        "standard": "",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "29",
+        "locked": false
+      },
+      {
+        "name": "VSS3",
+        "direction": "",
+        "kind": "ground",
+        "voltage": "0",
+        "standard": "",
+        "drive": "",
+        "slew": "",
+        "pull": "",
+        "pair": "",
+        "polarity": "",
+        "pin": "30",
+        "locked": false
+      }
+    ],
+    "pins": [
+      {
+        "pin": "1",
+        "pad": "PAD_1",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "2",
+        "pad": "PAD_2",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "3",
+        "pad": "PAD_3",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "4",
+        "pad": "PAD_4",
+        "bank": "",
+        "voltage": "1.8",
+        "kind": "power",
+        "direction": "",
+        "standards": "",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": ""
+      },
+      {
+        "pin": "5",
+        "pad": "PAD_5",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "6",
+        "pad": "PAD_6",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "7",
+        "pad": "PAD_7",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "8",
+        "pad": "PAD_8",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "9",
+        "pad": "PAD_9",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "10",
+        "pad": "PAD_10",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "11",
+        "pad": "PAD_11",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "12",
+        "pad": "PAD_12",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "13",
+        "pad": "PAD_13",
+        "bank": "",
+        "voltage": "0",
+        "kind": "ground",
+        "direction": "",
+        "standards": "",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": ""
+      },
+      {
+        "pin": "14",
+        "pad": "PAD_14",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "clock",
+        "direction": "input",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": ""
+      },
+      {
+        "pin": "15",
+        "pad": "PAD_15",
+        "bank": "",
+        "voltage": "1.8",
+        "kind": "power",
+        "direction": "",
+        "standards": "",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": ""
+      },
+      {
+        "pin": "16",
+        "pad": "PAD_16",
+        "bank": "0",
+        "voltage": "1.8",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS18",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "17",
+        "pad": "PAD_17",
+        "bank": "",
+        "voltage": "3.3",
+        "kind": "power",
+        "direction": "",
+        "standards": "",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": ""
+      },
+      {
+        "pin": "18",
+        "pad": "PAD_18",
+        "bank": "1",
+        "voltage": "3.3",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS33",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "19",
+        "pad": "PAD_19",
+        "bank": "1",
+        "voltage": "3.3",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS33",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "20",
+        "pad": "PAD_20",
+        "bank": "1",
+        "voltage": "3.3",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS33",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "21",
+        "pad": "PAD_21",
+        "bank": "1",
+        "voltage": "3.3",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS33",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "22",
+        "pad": "PAD_22",
+        "bank": "1",
+        "voltage": "3.3",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS33",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "23",
+        "pad": "PAD_23",
+        "bank": "1",
+        "voltage": "3.3",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS33",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "24",
+        "pad": "PAD_24",
+        "bank": "1",
+        "voltage": "3.3",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS33",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "25",
+        "pad": "PAD_25",
+        "bank": "1",
+        "voltage": "3.3",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS33",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "26",
+        "pad": "PAD_26",
+        "bank": "",
+        "voltage": "0",
+        "kind": "ground",
+        "direction": "",
+        "standards": "",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": ""
+      },
+      {
+        "pin": "27",
+        "pad": "PAD_27",
+        "bank": "",
+        "voltage": "3.3",
+        "kind": "analog",
+        "direction": "input",
+        "standards": "",
+        "pair": "AIN",
+        "polarity": "P",
+        "maxDrive": ""
+      },
+      {
+        "pin": "28",
+        "pad": "PAD_28",
+        "bank": "",
+        "voltage": "3.3",
+        "kind": "analog",
+        "direction": "input",
+        "standards": "",
+        "pair": "AIN",
+        "polarity": "N",
+        "maxDrive": ""
+      },
+      {
+        "pin": "29",
+        "pad": "PAD_29",
+        "bank": "",
+        "voltage": "3.3",
+        "kind": "power",
+        "direction": "",
+        "standards": "",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": ""
+      },
+      {
+        "pin": "30",
+        "pad": "PAD_30",
+        "bank": "",
+        "voltage": "0",
+        "kind": "ground",
+        "direction": "",
+        "standards": "",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": ""
+      },
+      {
+        "pin": "31",
+        "pad": "PAD_31",
+        "bank": "1",
+        "voltage": "3.3",
+        "kind": "io",
+        "direction": "inout",
+        "standards": "LVCMOS33",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": "12"
+      },
+      {
+        "pin": "32",
+        "pad": "PAD_32",
+        "bank": "",
+        "voltage": "",
+        "kind": "reserved",
+        "direction": "",
+        "standards": "",
+        "pair": "",
+        "polarity": "",
+        "maxDrive": ""
+      }
+    ],
+    "policy": {
+      "rails": [
+        {
+          "net": "VDD18",
+          "kind": "power",
+          "voltage": "1.8",
+          "ports": [
+            "VDD18",
+            "VDD18_B"
+          ],
+          "load": 72,
+          "limit": 45,
+          "minPins": 1,
+          "sides": "WS",
+          "slots": [
+            "15"
+          ]
+        },
+        {
+          "net": "VDD33",
+          "kind": "power",
+          "voltage": "3.3",
+          "ports": [
+            "VDD33",
+            "VDD33_B"
+          ],
+          "load": 56,
+          "limit": 35,
+          "minPins": 1,
+          "sides": "EN",
+          "slots": [
+            "29"
+          ]
+        },
+        {
+          "net": "VSS",
+          "kind": "ground",
+          "voltage": "0",
+          "ports": [
+            "VSS1",
+            "VSS2",
+            "VSS3"
+          ],
+          "load": 128,
+          "limit": 50,
+          "minPins": 2,
+          "sides": "SN",
+          "slots": [
+            "30"
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "side": "W",
+          "kind": "digital",
+          "from": null,
+          "to": null
+        },
+        {
+          "side": "S",
+          "kind": "digital",
+          "from": null,
+          "to": null
+        },
+        {
+          "side": "E",
+          "kind": "digital",
+          "from": null,
+          "to": null
+        },
+        {
+          "side": "N",
+          "kind": "analog",
+          "from": 0,
+          "to": 410
+        },
+        {
+          "side": "N",
+          "kind": "digital",
+          "from": 510,
+          "to": null
+        }
+      ],
+      "paths": [
+        {
+          "port": "reset_n",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "test_en",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "irq",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "din[0]",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "din[1]",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "din[2]",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "din[3]",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "din[4]",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "din[5]",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "din[6]",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "din[7]",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "dout[0]",
+          "clamp": "CL_D33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        },
+        {
+          "port": "dout[1]",
+          "clamp": "CL_D33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        },
+        {
+          "port": "dout[2]",
+          "clamp": "CL_D33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        },
+        {
+          "port": "dout[3]",
+          "clamp": "CL_D33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        },
+        {
+          "port": "dout[4]",
+          "clamp": "CL_D33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        },
+        {
+          "port": "dout[5]",
+          "clamp": "CL_D33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        },
+        {
+          "port": "dout[6]",
+          "clamp": "CL_D33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        },
+        {
+          "port": "dout[7]",
+          "clamp": "CL_D33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        },
+        {
+          "port": "clk_in",
+          "clamp": "CL_D18",
+          "supply": "VDD18",
+          "ground": "VSS"
+        },
+        {
+          "port": "ain_p",
+          "clamp": "CL_A33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        },
+        {
+          "port": "ain_n",
+          "clamp": "CL_A33",
+          "supply": "VDD33",
+          "ground": "VSS"
+        }
+      ]
+    },
+    "asic": {
+      "dieWidth": 2000,
+      "dieHeight": 2000,
+      "inset": 110,
+      "packageWidth": 4000,
+      "packageHeight": 4000,
+      "leadInset": 350,
+      "minPitch": 150,
+      "minGap": 24,
+      "maxLength": 1160,
+      "maxAngle": 47,
+      "isolation": 300,
+      "cells": [
+        {
+          "cell": "DIO18",
+          "kind": "io",
+          "direction": "inout",
+          "voltage": "1.8",
+          "standards": "LVCMOS18",
+          "maxDrive": "12",
+          "width": 105,
+          "depth": 155
+        },
+        {
+          "cell": "SUP18",
+          "kind": "power",
+          "direction": "",
+          "voltage": "1.8",
+          "standards": "",
+          "maxDrive": "",
+          "width": 105,
+          "depth": 155
+        },
+        {
+          "cell": "GND0",
+          "kind": "ground",
+          "direction": "",
+          "voltage": "0",
+          "standards": "",
+          "maxDrive": "",
+          "width": 105,
+          "depth": 155
+        },
+        {
+          "cell": "CLK18",
+          "kind": "clock",
+          "direction": "input",
+          "voltage": "1.8",
+          "standards": "LVCMOS18",
+          "maxDrive": "",
+          "width": 105,
+          "depth": 155
+        },
+        {
+          "cell": "SUP33",
+          "kind": "power",
+          "direction": "",
+          "voltage": "3.3",
+          "standards": "",
+          "maxDrive": "",
+          "width": 105,
+          "depth": 155
+        },
+        {
+          "cell": "DIO33",
+          "kind": "io",
+          "direction": "inout",
+          "voltage": "3.3",
+          "standards": "LVCMOS33",
+          "maxDrive": "12",
+          "width": 105,
+          "depth": 155
+        },
+        {
+          "cell": "ANA33",
+          "kind": "analog",
+          "direction": "input",
+          "voltage": "3.3",
+          "standards": "",
+          "maxDrive": "",
+          "width": 105,
+          "depth": 155
+        }
+      ],
+      "pads": [
+        {
+          "pad": "PAD_1",
+          "cell": "DIO18",
+          "x": -890,
+          "y": 714,
+          "side": "W",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_2",
+          "cell": "DIO18",
+          "x": -890,
+          "y": 510,
+          "side": "W",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_3",
+          "cell": "DIO18",
+          "x": -890,
+          "y": 306,
+          "side": "W",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_4",
+          "cell": "SUP18",
+          "x": -890,
+          "y": 102,
+          "side": "W",
+          "locked": true,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_5",
+          "cell": "DIO18",
+          "x": -890,
+          "y": -102,
+          "side": "W",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_6",
+          "cell": "DIO18",
+          "x": -890,
+          "y": -306,
+          "side": "W",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_7",
+          "cell": "DIO18",
+          "x": -890,
+          "y": -510,
+          "side": "W",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_8",
+          "cell": "DIO18",
+          "x": -890,
+          "y": -714,
+          "side": "W",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_9",
+          "cell": "DIO18",
+          "x": -714,
+          "y": -890,
+          "side": "S",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_10",
+          "cell": "DIO18",
+          "x": -510,
+          "y": -890,
+          "side": "S",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_11",
+          "cell": "DIO18",
+          "x": -306,
+          "y": -890,
+          "side": "S",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_12",
+          "cell": "DIO18",
+          "x": -102,
+          "y": -890,
+          "side": "S",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_13",
+          "cell": "GND0",
+          "x": 102,
+          "y": -890,
+          "side": "S",
+          "locked": true,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_14",
+          "cell": "CLK18",
+          "x": 306,
+          "y": -890,
+          "side": "S",
+          "locked": true,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_17",
+          "cell": "SUP33",
+          "x": 890,
+          "y": -714,
+          "side": "E",
+          "locked": true,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_18",
+          "cell": "DIO33",
+          "x": 890,
+          "y": -510,
+          "side": "E",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_19",
+          "cell": "DIO33",
+          "x": 890,
+          "y": -306,
+          "side": "E",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_20",
+          "cell": "DIO33",
+          "x": 890,
+          "y": -102,
+          "side": "E",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_21",
+          "cell": "DIO33",
+          "x": 890,
+          "y": 102,
+          "side": "E",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_22",
+          "cell": "DIO33",
+          "x": 890,
+          "y": 306,
+          "side": "E",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_23",
+          "cell": "DIO33",
+          "x": 890,
+          "y": 510,
+          "side": "E",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_24",
+          "cell": "DIO33",
+          "x": 890,
+          "y": 714,
+          "side": "E",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_25",
+          "cell": "DIO33",
+          "x": 714,
+          "y": 890,
+          "side": "N",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_26",
+          "cell": "GND0",
+          "x": 510,
+          "y": 890,
+          "side": "N",
+          "locked": true,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_27",
+          "cell": "ANA33",
+          "x": 306,
+          "y": 890,
+          "side": "N",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_28",
+          "cell": "ANA33",
+          "x": 102,
+          "y": 890,
+          "side": "N",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_15",
+          "cell": "SUP18",
+          "x": 510,
+          "y": -890,
+          "side": "S",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_29",
+          "cell": "SUP33",
+          "x": -102,
+          "y": 890,
+          "side": "N",
+          "locked": false,
+          "source": "demo"
+        },
+        {
+          "pad": "PAD_30",
+          "cell": "GND0",
+          "x": -306,
+          "y": 890,
+          "side": "N",
+          "locked": false,
+          "source": "demo"
+        }
+      ],
+      "leads": [
+        {
+          "pin": "1",
+          "x": -1650,
+          "y": 1443.75,
+          "source": "demo"
+        },
+        {
+          "pin": "2",
+          "x": -1650,
+          "y": 1031.25,
+          "source": "demo"
+        },
+        {
+          "pin": "3",
+          "x": -1650,
+          "y": 618.75,
+          "source": "demo"
+        },
+        {
+          "pin": "4",
+          "x": -1650,
+          "y": 206.25,
+          "source": "demo"
+        },
+        {
+          "pin": "5",
+          "x": -1650,
+          "y": -206.25,
+          "source": "demo"
+        },
+        {
+          "pin": "6",
+          "x": -1650,
+          "y": -618.75,
+          "source": "demo"
+        },
+        {
+          "pin": "7",
+          "x": -1650,
+          "y": -1031.25,
+          "source": "demo"
+        },
+        {
+          "pin": "8",
+          "x": -1650,
+          "y": -1443.75,
+          "source": "demo"
+        },
+        {
+          "pin": "9",
+          "x": -1443.75,
+          "y": -1650,
+          "source": "demo"
+        },
+        {
+          "pin": "10",
+          "x": -1031.25,
+          "y": -1650,
+          "source": "demo"
+        },
+        {
+          "pin": "11",
+          "x": -618.75,
+          "y": -1650,
+          "source": "demo"
+        },
+        {
+          "pin": "12",
+          "x": -206.25,
+          "y": -1650,
+          "source": "demo"
+        },
+        {
+          "pin": "13",
+          "x": 206.25,
+          "y": -1650,
+          "source": "demo"
+        },
+        {
+          "pin": "14",
+          "x": 618.75,
+          "y": -1650,
+          "source": "demo"
+        },
+        {
+          "pin": "15",
+          "x": 1031.25,
+          "y": -1650,
+          "source": "demo"
+        },
+        {
+          "pin": "16",
+          "x": 1443.75,
+          "y": -1650,
+          "source": "demo"
+        },
+        {
+          "pin": "17",
+          "x": 1650,
+          "y": -1443.75,
+          "source": "demo"
+        },
+        {
+          "pin": "18",
+          "x": 1650,
+          "y": -1031.25,
+          "source": "demo"
+        },
+        {
+          "pin": "19",
+          "x": 1650,
+          "y": -618.75,
+          "source": "demo"
+        },
+        {
+          "pin": "20",
+          "x": 1650,
+          "y": -206.25,
+          "source": "demo"
+        },
+        {
+          "pin": "21",
+          "x": 1650,
+          "y": 206.25,
+          "source": "demo"
+        },
+        {
+          "pin": "22",
+          "x": 1650,
+          "y": 618.75,
+          "source": "demo"
+        },
+        {
+          "pin": "23",
+          "x": 1650,
+          "y": 1031.25,
+          "source": "demo"
+        },
+        {
+          "pin": "24",
+          "x": 1650,
+          "y": 1443.75,
+          "source": "demo"
+        },
+        {
+          "pin": "25",
+          "x": 1443.75,
+          "y": 1650,
+          "source": "demo"
+        },
+        {
+          "pin": "26",
+          "x": 1031.25,
+          "y": 1650,
+          "source": "demo"
+        },
+        {
+          "pin": "27",
+          "x": 618.75,
+          "y": 1650,
+          "source": "demo"
+        },
+        {
+          "pin": "28",
+          "x": 206.25,
+          "y": 1650,
+          "source": "demo"
+        },
+        {
+          "pin": "29",
+          "x": -206.25,
+          "y": 1650,
+          "source": "demo"
+        },
+        {
+          "pin": "30",
+          "x": -618.75,
+          "y": 1650,
+          "source": "demo"
+        },
+        {
+          "pin": "31",
+          "x": -1031.25,
+          "y": 1650,
+          "source": "demo"
+        },
+        {
+          "pin": "32",
+          "x": -1443.75,
+          "y": 1650,
+          "source": "demo"
+        }
+      ]
+    }
+  },
+  "modules": [
+    {
+      "name": "CTRL",
+      "x": -340,
+      "y": -630
+    },
+    {
+      "name": "RX",
+      "x": -580,
+      "y": 420
+    },
+    {
+      "name": "BUF",
+      "x": -600,
+      "y": -190
+    },
+    {
+      "name": "TX",
+      "x": 510,
+      "y": 400
+    },
+    {
+      "name": "DSP",
+      "x": 510,
+      "y": -520
+    },
+    {
+      "name": "AFE",
+      "x": 230,
+      "y": 625
+    },
+    {
+      "name": "CORE",
+      "x": 0,
+      "y": -25
+    }
+  ],
+  "links": [
+    {
+      "port": "reset_n",
+      "module": "CTRL",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "test_en",
+      "module": "CTRL",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "irq",
+      "module": "CTRL",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "din[0]",
+      "module": "RX",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "din[1]",
+      "module": "RX",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "din[2]",
+      "module": "RX",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "din[3]",
+      "module": "RX",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "din[4]",
+      "module": "BUF",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "din[5]",
+      "module": "BUF",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "din[6]",
+      "module": "BUF",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "din[7]",
+      "module": "BUF",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "dout[0]",
+      "module": "TX",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "dout[1]",
+      "module": "TX",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "dout[2]",
+      "module": "TX",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "dout[3]",
+      "module": "TX",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "dout[4]",
+      "module": "DSP",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "dout[5]",
+      "module": "DSP",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "dout[6]",
+      "module": "DSP",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "dout[7]",
+      "module": "DSP",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "clk_in",
+      "module": "CORE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "ain_p",
+      "module": "AFE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "ain_n",
+      "module": "AFE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "VDD18",
+      "module": "CORE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "VDD33",
+      "module": "CORE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "VSS1",
+      "module": "CORE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "VSS2",
+      "module": "CORE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "VDD18_B",
+      "module": "CORE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "VDD33_B",
+      "module": "CORE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    },
+    {
+      "port": "VSS3",
+      "module": "CORE",
+      "weight": 1,
+      "side": "",
+      "cell": ""
+    }
+  ],
+  "masters": [
+    {
+      "cell": "DIO18",
+      "lib": "PP_DEMO",
+      "master": "DIO18",
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "cell": "SUP18",
+      "lib": "PP_DEMO",
+      "master": "SUP18",
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "cell": "GND0",
+      "lib": "PP_DEMO",
+      "master": "GND0",
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "cell": "CLK18",
+      "lib": "PP_DEMO",
+      "master": "CLK18",
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "cell": "SUP33",
+      "lib": "PP_DEMO",
+      "master": "SUP33",
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "cell": "DIO33",
+      "lib": "PP_DEMO",
+      "master": "DIO33",
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "cell": "ANA33",
+      "lib": "PP_DEMO",
+      "master": "ANA33",
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    }
+  ],
+  "oa": "",
+  "lef": "",
+  "noise": {
+    "fast": [
+      "dout[0]",
+      "dout[1]",
+      "dout[2]",
+      "dout[3]",
+      "dout[4]",
+      "dout[5]",
+      "dout[6]",
+      "dout[7]"
+    ],
+    "isolation": 300,
+    "returnLimit": 1500
+  },
+  "generateLeads": false
+}

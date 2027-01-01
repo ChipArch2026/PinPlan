@@ -1,0 +1,37 @@
+[
+  {
+    "cell": "sky130_fd_io__top_gpiov2",
+    "width": 80,
+    "depth": 200
+  },
+  {
+    "cell": "sky130_fd_io__top_gpio_ovtv2",
+    "width": 140,
+    "depth": 200
+  },
+  {
+    "cell": "sky130_fd_io__top_ground_hvc_wpad",
+    "width": 75,
+    "depth": 200
+  },
+  {
+    "cell": "sky130_fd_io__top_ground_lvc_wpad",
+    "width": 75,
+    "depth": 198
+  },
+  {
+    "cell": "sky130_fd_io__top_power_hvc_wpad",
+    "width": 75,
+    "depth": 200
+  },
+  {
+    "cell": "sky130_fd_io__top_power_lvc_wpad",
+    "width": 75,
+    "depth": 198
+  },
+  {
+    "cell": "sky130_fd_io__top_xres4v2",
+    "width": 75,
+    "depth": 200
+  }
+]

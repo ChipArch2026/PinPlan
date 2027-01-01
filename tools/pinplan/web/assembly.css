@@ -1,0 +1,41 @@
+.amMini svg{width:100%;height:auto;display:block;max-height:215px}
+#amFocus .dualName h2{flex-shrink:1}
+#amScene{height:clamp(207px,26vh,320px);grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+#amScene svg{width:100%;height:100%;min-height:0}
+.amLayout .lpTools small{color:#425c62}
+#amPeer{max-width:164px;font-weight:600;margin-left:4px}
+#amFocus .spChooser label{min-width:0}
+#amFocus .spChooser>.pill{margin-left:0}
+#amFocus .amNote,#amFocus .amLimits,#amCount,#amPages{display:flex;align-items:center;gap:7px 12px;flex-wrap:wrap}
+#amFocus .amNote{padding:10px 0;border-block:1px solid var(--line);line-height:1.75;color:#294a4d}
+#amFocus .amNote div{flex:1 1 190px}
+#amFocus .amLimits{color:#586f71;justify-content:space-between;font-size:12px}
+#amFocus .amLimits b{color:#1f494a;font-size:14px}
+#amFocus .spCaption{font-size:12px}
+#amProof .note{overflow-wrap:anywhere}
+#amScroll{height:clamp(216px,26vh,324px);overflow:auto;scrollbar-width:thin;scrollbar-color:#bdcecb transparent}
+#amScroll td,#amScroll th{height:36px;text-align:right;font-variant-numeric:tabular-nums;max-width:142px}
+#amScroll tr>:nth-child(-n+2){text-align:left}
+#amScroll td:nth-child(3),#amScroll td:nth-child(6){border-left:1px solid #e6eceb}
+#amScroll tr:focus-visible{outline-offset:-2px}
+#amPages{min-height:40px;padding-block:4px;font-size:12px;color:#516c71}
+@media(max-width:1190px){#amScroll td,#amScroll th{font-size:12px;padding-inline:5px}#amPeer{max-width:136px}}
+@media(max-width:880px){#amScene{height:clamp(134px,42vw,245px)}#amPages>span:nth-child(2){order:3;flex:1 1 100%}}
+@media(max-width:740px){#amScroll tr>:nth-child(5){display:none}#amScroll th{white-space:normal;line-height:1.3}}
+@media(max-width:600px){
+ #amScroll tr>:nth-child(6){display:none}
+ #amPages{font-size:11px;gap:4px 6px}
+ #amPages .mini{font-size:11px;padding:3px}
+ #amPeer{max-width:135px;font-size:12px;padding-left:4px;margin-left:2px}
+ #amFocus .amLimits{font-size:11px;gap:4px 8px}#amFocus .amLimits b{font-size:12px}
+ #amFocus .dualToolbar .group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;width:100%}
+ #amFocus .dualToolbar .mini{justify-content:center;min-height:31px}
+ #amFocus .dualToolbar .mini:last-child:nth-child(5){grid-column:span 2}
+}
+@media(max-width:490px){
+ #amScroll tr>:nth-child(3){display:none}
+ #amScroll td,#amScroll th{font-size:11px;padding-inline:3px}
+ #amScroll .pill{padding:2px 4px;font-size:11px}#amScroll .id .dot{display:none}
+ #amFocus .amNote{gap:4px}#amFocus .amNote div{flex-basis:100%}
+ #amProof table th,#amProof table td{font-size:11px;padding:5px 3px;white-space:normal}
+}

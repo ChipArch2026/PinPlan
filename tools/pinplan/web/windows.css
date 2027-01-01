@@ -1,0 +1,41 @@
+.winLayout .bondFront{overflow:hidden}
+#winFocus{display:flex;flex-direction:column;flex:1;min-height:0;overflow:auto;background:#f7fbfa}
+.winHead,.winLegend,.winToggle{display:flex;align-items:center;gap:12px}
+.winHead{padding:14px 18px 4px;justify-content:space-between}
+.winHead b{font-size:16px}.winHead small{font:500 13px var(--mono);color:#4b6a6d}
+.winIllustration{flex:1;position:relative;min-height:130px}
+.winIllustration svg{position:absolute;inset:0;width:100%;height:100%}
+.winLegend{justify-content:center;gap:20px;flex-wrap:wrap;font-size:12px;padding:8px 8px 14px;color:#516c6f}
+.winLegend span:nth-child(2){color:#9e4b14}
+.winValues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);background:#fff}
+.winValues div{display:flex;flex-direction:column;gap:4px;padding:10px 0 11px 16px}
+.winValues div:nth-child(n+4){border-top:1px solid #e8efee}
+.winValues div:nth-child(3n+2){background:#eff9f6}
+.winValues div:nth-child(3n+2) b,.winMirror{color:var(--green)}
+.winValues b{font:600 15px/1.35 var(--mono);overflow-wrap:anywhere}
+.winEstimate{padding:0 12px;line-height:1.55}.winLayout .bondMetrics .unknown b{color:#985905}
+.winToggle{margin:12px 0 2px;font-size:14px;font-weight:600;line-height:1.6;gap:8px}
+.winToggle input{width:16px;height:16px;flex-shrink:0;accent-color:var(--green)}
+.emptyWin{margin:auto;display:flex;flex-direction:column;align-items:center;gap:14px;max-width:380px;padding:24px;text-align:center;overflow-wrap:anywhere}
+.emptyWin p{font-size:14px;color:var(--sub);line-height:1.7}
+.oaBack>.bar .tabs{gap:14px}.oaBack>.bar .tabs button{padding-inline:0}
+@media(min-width:881px) and (max-width:1180px){
+ .oaBack>.bar .tabs{gap:10px}.oaBack>.bar .tabs button{font-size:13px}
+ .winValues div{padding:9px}.winValues b{font-size:13px}.winHead{padding:11px 12px 0}.winHead small{font-size:12px}
+ .winLayout .bondFront .bar{padding:8px 10px}.winLayout .bondFront .bar h2{font-size:15px}
+}
+@media(min-width:881px) and (max-width:1010px){
+ .oaBack>.bar .tabs{gap:8px}.oaBack>.bar .tabs button{font-size:12px}
+ .winLayout .bondFront .bar .mini{font-size:12px}.winLayout .bondFront .bar .mini svg{display:none}
+}
+@media(max-width:880px){.winLayout .bondFront{height:540px}}
+@media(max-width:650px){
+ .winLayout .bondFront{height:475px}.winValues b{font-size:13px}.winValues div{padding:9px 5px 9px 10px}
+ .winValues small{font-size:11px}.winLegend{gap:12px;padding:6px 6px 12px;font-size:11px}.winHead{padding:12px 12px 4px}
+ .winHead b{font-size:14px}.winHead small{font-size:12px}.winLayout .bondFront .mini{padding:5px 7px;font-size:12px}
+ .winLayout .bondFront .mini svg{display:none}
+ .oaBack>.bar .tabs{gap:9px}.oaBack>.bar .tabs button{font-size:13px}
+}
+@media(max-width:515px){.winLayout .bondFront{height:445px}.winLayout #oaGrid th,.winLayout #oaGrid td{padding-inline:4px;font-size:11px}}
+@media(max-width:390px){.winValues b{font-size:12px}.winValues div{padding:8px 5px}.winLayout .bondFront{height:420px}.winLayout .bondFront h2 .tag{display:none}.winLayout .bondFront .bar{padding-inline:9px}.winLayout #oaGrid td,.winLayout #oaGrid th{padding-inline:3px}.winHead small{font-size:11px}}
+@media(max-width:350px){.winLayout #oaGrid tr>:last-child{display:none}.winLayout .bondFront{height:399px}.winLayout .bondFront .mini{padding-inline:5px}.winLegend{gap:7px}.winValues b{font-size:11px}}

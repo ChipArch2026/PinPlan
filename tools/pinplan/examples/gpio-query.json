@@ -1,0 +1,7 @@
+{
+  "schema": "pinplan-gpio-query/1",
+  "corner": "tt_tt_025C_1v80_3v30",
+  "arc": "tx0",
+  "slewNs": 0.25,
+  "loadPf": 5
+}

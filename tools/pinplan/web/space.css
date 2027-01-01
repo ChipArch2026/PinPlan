@@ -1,0 +1,52 @@
+dialog:has(#csGeometry),dialog:has(#csText){scroll-padding-block:62px 84px}
+.csLayout #csScene.csOrbit{cursor:grab;touch-action:none;user-select:none}.csLayout #csScene.csOrbit:active{cursor:grabbing}
+#csScene.csOrbit svg{pointer-events:none}
+.csFormGeometry{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+.csFormGeometry>div,.csFormGeometry input,.csFormGeometry textarea,.csKindRow select{min-width:0;width:100%}
+.csFormGeometry .fields,.csKindRow.fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+#csShape{height:180px;padding:4px;text-align:center;overflow-wrap:anywhere;line-height:1.55;font-size:13px;color:var(--sub)}
+#cs-points{min-height:84px;white-space:pre-wrap;overflow-wrap:anywhere}
+#csShape svg{display:block;width:100%;height:auto;max-height:174px}
+#csGeometry small{line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:700px){.csFormGeometry{grid-template-columns:minmax(0,1fr)}#csShape{height:140px}#csShape svg{max-height:130px}}
+#csScene{height:clamp(207px,26vh,320px);grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+#csPeer{max-width:185px;font-weight:600;margin-left:5px}
+.csLayout .spCaption span:nth-child(3) i{background:#d9913b}
+.csLayout .spChooser label{min-width:0}
+.csLayout .spChooser>.pill{margin-left:0}
+.csLayout .spFoot span{min-width:0;max-width:100%}
+#csScroll{height:252px;overflow:auto;scrollbar-width:thin;scrollbar-color:#bdcecb transparent}
+#csScroll td,#csScroll th{height:36px;text-align:right;font-variant-numeric:tabular-nums;max-width:142px}
+#csScroll tr>:nth-child(-n+2){text-align:left}
+#csScroll td:nth-child(3),#csScroll td:nth-child(6){border-left:1px solid #e6eceb}
+#csScroll tr:focus-visible{outline-offset:-2px}
+#csPages{min-height:40px;padding-block:4px;font-size:12px;color:#516c71;gap:5px 12px;flex-wrap:wrap}
+#csCount{display:flex;gap:6px;align-items:center}#csReceipt{display:block;overflow-wrap:anywhere}
+@media(min-height:1080px){#csScroll{height:324px}}
+@media(max-height:820px){#csScroll{height:216px}}
+@media(max-width:1190px){#csScroll td,#csScroll th{font-size:12px;padding-inline:5px}#csPeer{max-width:147px}}
+@media(max-width:1030px){#csScroll:not(.asDetails) tr>:nth-child(2){display:none}}
+@media(max-width:880px){
+ #csScene{height:clamp(133px,41vw,248px)}
+ #csScroll:not(.asDetails) tr>:nth-child(4),#csScroll.asDetails tr>:nth-child(5){display:none}
+}
+@media(max-width:730px){
+ #csScroll:not(.asDetails) tr>:nth-child(5),#csScroll.asDetails tr>:nth-child(4){display:none}
+ #csScroll th{white-space:normal;line-height:1.3}#csPages .group>span{display:none}
+}
+@media(max-width:600px){
+ #csScroll tr>:nth-child(3){display:none}
+ #csPages{font-size:11px;gap:4px 6px}#csPages .mini{font-size:11px;padding:3px}
+ #csPeer{max-width:148px;font-size:12px;padding-left:4px;margin-left:2px}
+}
+@media(max-width:500px){
+ .csLayout .dualToolbar .group{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;width:100%}
+ .csLayout .dualToolbar .mini{justify-content:center;min-height:31px}
+ .csLayout .dualToolbar .mini:last-child:nth-child(5){grid-column:span 2}
+}
+@media(max-width:460px){
+ #csScroll.asDetails tr>:nth-child(7){display:none}
+ #csScroll td,#csScroll th{font-size:11px;padding-inline:3px}
+ #csScroll .pill{padding:2px 4px;font-size:11px}#csScroll .id .dot{display:none}
+ #csPeer{max-width:133px}
+}

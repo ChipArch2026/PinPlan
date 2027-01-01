@@ -1,0 +1,3780 @@
+{
+  "name": "Bridge_SweepMissing32",
+  "ports": [
+    {
+      "name": "reset_n",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "UP",
+      "pair": "",
+      "polarity": "",
+      "pin": "1",
+      "locked": false
+    },
+    {
+      "name": "test_en",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "DOWN",
+      "pair": "",
+      "polarity": "",
+      "pin": "2",
+      "locked": false
+    },
+    {
+      "name": "irq",
+      "direction": "output",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "4",
+      "slew": "SLOW",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "3",
+      "locked": false
+    },
+    {
+      "name": "din[0]",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "5",
+      "locked": false
+    },
+    {
+      "name": "din[1]",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "6",
+      "locked": false
+    },
+    {
+      "name": "din[2]",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "7",
+      "locked": false
+    },
+    {
+      "name": "din[3]",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "8",
+      "locked": false
+    },
+    {
+      "name": "din[4]",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "9",
+      "locked": false
+    },
+    {
+      "name": "din[5]",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "10",
+      "locked": false
+    },
+    {
+      "name": "din[6]",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "11",
+      "locked": false
+    },
+    {
+      "name": "din[7]",
+      "direction": "input",
+      "kind": "io",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "12",
+      "locked": false
+    },
+    {
+      "name": "dout[0]",
+      "direction": "output",
+      "kind": "io",
+      "voltage": "3.3",
+      "standard": "LVCMOS33",
+      "drive": "8",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "18",
+      "locked": false
+    },
+    {
+      "name": "dout[1]",
+      "direction": "output",
+      "kind": "io",
+      "voltage": "3.3",
+      "standard": "LVCMOS33",
+      "drive": "8",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "19",
+      "locked": false
+    },
+    {
+      "name": "dout[2]",
+      "direction": "output",
+      "kind": "io",
+      "voltage": "3.3",
+      "standard": "LVCMOS33",
+      "drive": "8",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "20",
+      "locked": false
+    },
+    {
+      "name": "dout[3]",
+      "direction": "output",
+      "kind": "io",
+      "voltage": "3.3",
+      "standard": "LVCMOS33",
+      "drive": "8",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "21",
+      "locked": false
+    },
+    {
+      "name": "dout[4]",
+      "direction": "output",
+      "kind": "io",
+      "voltage": "3.3",
+      "standard": "LVCMOS33",
+      "drive": "8",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "22",
+      "locked": false
+    },
+    {
+      "name": "dout[5]",
+      "direction": "output",
+      "kind": "io",
+      "voltage": "3.3",
+      "standard": "LVCMOS33",
+      "drive": "8",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "23",
+      "locked": false
+    },
+    {
+      "name": "dout[6]",
+      "direction": "output",
+      "kind": "io",
+      "voltage": "3.3",
+      "standard": "LVCMOS33",
+      "drive": "8",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "24",
+      "locked": false
+    },
+    {
+      "name": "dout[7]",
+      "direction": "output",
+      "kind": "io",
+      "voltage": "3.3",
+      "standard": "LVCMOS33",
+      "drive": "8",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "25",
+      "locked": false
+    },
+    {
+      "name": "clk_in",
+      "direction": "input",
+      "kind": "clock",
+      "voltage": "1.8",
+      "standard": "LVCMOS18",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "14",
+      "locked": true
+    },
+    {
+      "name": "ain_p",
+      "direction": "input",
+      "kind": "analog",
+      "voltage": "3.3",
+      "standard": "",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "27",
+      "locked": false
+    },
+    {
+      "name": "ain_n",
+      "direction": "input",
+      "kind": "analog",
+      "voltage": "3.3",
+      "standard": "",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "28",
+      "locked": false
+    },
+    {
+      "name": "VDD18",
+      "direction": "",
+      "kind": "power",
+      "voltage": "1.8",
+      "standard": "",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "4",
+      "locked": true
+    },
+    {
+      "name": "VDD33",
+      "direction": "",
+      "kind": "power",
+      "voltage": "3.3",
+      "standard": "",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "17",
+      "locked": true
+    },
+    {
+      "name": "VSS1",
+      "direction": "",
+      "kind": "ground",
+      "voltage": "0",
+      "standard": "",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "13",
+      "locked": true
+    },
+    {
+      "name": "VSS2",
+      "direction": "",
+      "kind": "ground",
+      "voltage": "0",
+      "standard": "",
+      "drive": "",
+      "slew": "",
+      "pull": "",
+      "pair": "",
+      "polarity": "",
+      "pin": "26",
+      "locked": true
+    }
+  ],
+  "pins": [
+    {
+      "pin": "1",
+      "pad": "PAD_1",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "2",
+      "pad": "PAD_2",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "3",
+      "pad": "PAD_3",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "4",
+      "pad": "PAD_4",
+      "bank": "",
+      "voltage": "1.8",
+      "kind": "power",
+      "direction": "",
+      "standards": "",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": ""
+    },
+    {
+      "pin": "5",
+      "pad": "PAD_5",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "6",
+      "pad": "PAD_6",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "7",
+      "pad": "PAD_7",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "8",
+      "pad": "PAD_8",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "9",
+      "pad": "PAD_9",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "10",
+      "pad": "PAD_10",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "11",
+      "pad": "PAD_11",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "12",
+      "pad": "PAD_12",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "13",
+      "pad": "PAD_13",
+      "bank": "",
+      "voltage": "0",
+      "kind": "ground",
+      "direction": "",
+      "standards": "",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": ""
+    },
+    {
+      "pin": "14",
+      "pad": "PAD_14",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "clock",
+      "direction": "input",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": ""
+    },
+    {
+      "pin": "15",
+      "pad": "PAD_15",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "16",
+      "pad": "PAD_16",
+      "bank": "0",
+      "voltage": "1.8",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS18",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "17",
+      "pad": "PAD_17",
+      "bank": "",
+      "voltage": "3.3",
+      "kind": "power",
+      "direction": "",
+      "standards": "",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": ""
+    },
+    {
+      "pin": "18",
+      "pad": "PAD_18",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "19",
+      "pad": "PAD_19",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "20",
+      "pad": "PAD_20",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "21",
+      "pad": "PAD_21",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "22",
+      "pad": "PAD_22",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "23",
+      "pad": "PAD_23",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "24",
+      "pad": "PAD_24",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "25",
+      "pad": "PAD_25",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "26",
+      "pad": "PAD_26",
+      "bank": "",
+      "voltage": "0",
+      "kind": "ground",
+      "direction": "",
+      "standards": "",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": ""
+    },
+    {
+      "pin": "27",
+      "pad": "PAD_27",
+      "bank": "",
+      "voltage": "3.3",
+      "kind": "analog",
+      "direction": "input",
+      "standards": "",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": ""
+    },
+    {
+      "pin": "28",
+      "pad": "PAD_28",
+      "bank": "",
+      "voltage": "3.3",
+      "kind": "analog",
+      "direction": "input",
+      "standards": "",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": ""
+    },
+    {
+      "pin": "29",
+      "pad": "PAD_29",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "30",
+      "pad": "PAD_30",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "31",
+      "pad": "PAD_31",
+      "bank": "1",
+      "voltage": "3.3",
+      "kind": "io",
+      "direction": "inout",
+      "standards": "LVCMOS33",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": "12"
+    },
+    {
+      "pin": "32",
+      "pad": "PAD_32",
+      "bank": "",
+      "voltage": "",
+      "kind": "reserved",
+      "direction": "",
+      "standards": "",
+      "pair": "",
+      "polarity": "",
+      "maxDrive": ""
+    }
+  ],
+  "oa": {
+    "lib": "PP_DEMO",
+    "cell": "Bridge32",
+    "schematic": true,
+    "layout": true,
+    "terms": [
+      {
+        "view": "schematic",
+        "name": "reset_n",
+        "direction": "input",
+        "net": "reset_n"
+      },
+      {
+        "view": "schematic",
+        "name": "test_en",
+        "direction": "input",
+        "net": "test_en"
+      },
+      {
+        "view": "schematic",
+        "name": "irq",
+        "direction": "output",
+        "net": "irq"
+      },
+      {
+        "view": "schematic",
+        "name": "din<0>",
+        "direction": "input",
+        "net": "din<0>"
+      },
+      {
+        "view": "schematic",
+        "name": "din<1>",
+        "direction": "input",
+        "net": "din<1>"
+      },
+      {
+        "view": "schematic",
+        "name": "din<2>",
+        "direction": "input",
+        "net": "din<2>"
+      },
+      {
+        "view": "schematic",
+        "name": "din<3>",
+        "direction": "input",
+        "net": "din<3>"
+      },
+      {
+        "view": "schematic",
+        "name": "din<4>",
+        "direction": "input",
+        "net": "din<4>"
+      },
+      {
+        "view": "schematic",
+        "name": "din<5>",
+        "direction": "input",
+        "net": "din<5>"
+      },
+      {
+        "view": "schematic",
+        "name": "din<6>",
+        "direction": "input",
+        "net": "din<6>"
+      },
+      {
+        "view": "schematic",
+        "name": "din<7>",
+        "direction": "input",
+        "net": "din<7>"
+      },
+      {
+        "view": "schematic",
+        "name": "dout<0>",
+        "direction": "output",
+        "net": "dout<0>"
+      },
+      {
+        "view": "schematic",
+        "name": "dout<1>",
+        "direction": "output",
+        "net": "dout<1>"
+      },
+      {
+        "view": "schematic",
+        "name": "dout<2>",
+        "direction": "output",
+        "net": "dout<2>"
+      },
+      {
+        "view": "schematic",
+        "name": "dout<3>",
+        "direction": "output",
+        "net": "dout<3>"
+      },
+      {
+        "view": "schematic",
+        "name": "dout<4>",
+        "direction": "output",
+        "net": "dout<4>"
+      },
+      {
+        "view": "schematic",
+        "name": "dout<5>",
+        "direction": "output",
+        "net": "dout<5>"
+      },
+      {
+        "view": "schematic",
+        "name": "dout<6>",
+        "direction": "output",
+        "net": "dout<6>"
+      },
+      {
+        "view": "schematic",
+        "name": "dout<7>",
+        "direction": "output",
+        "net": "dout<7>"
+      },
+      {
+        "view": "schematic",
+        "name": "clk_in",
+        "direction": "input",
+        "net": "clk_in"
+      },
+      {
+        "view": "schematic",
+        "name": "ain_p",
+        "direction": "input",
+        "net": "ain_p"
+      },
+      {
+        "view": "schematic",
+        "name": "ain_n",
+        "direction": "input",
+        "net": "ain_n"
+      },
+      {
+        "view": "schematic",
+        "name": "VDD18",
+        "direction": "inout",
+        "net": "VDD18"
+      },
+      {
+        "view": "schematic",
+        "name": "VDD33",
+        "direction": "inout",
+        "net": "VDD33"
+      },
+      {
+        "view": "schematic",
+        "name": "VSS1",
+        "direction": "inout",
+        "net": "VSS1"
+      },
+      {
+        "view": "schematic",
+        "name": "VSS2",
+        "direction": "inout",
+        "net": "VSS2"
+      },
+      {
+        "view": "layout",
+        "name": "reset_n",
+        "direction": "input",
+        "net": "reset_n"
+      },
+      {
+        "view": "layout",
+        "name": "test_en",
+        "direction": "input",
+        "net": "test_en"
+      },
+      {
+        "view": "layout",
+        "name": "irq",
+        "direction": "output",
+        "net": "irq"
+      },
+      {
+        "view": "layout",
+        "name": "din<0>",
+        "direction": "input",
+        "net": "din<0>"
+      },
+      {
+        "view": "layout",
+        "name": "din<1>",
+        "direction": "input",
+        "net": "din<1>"
+      },
+      {
+        "view": "layout",
+        "name": "din<2>",
+        "direction": "input",
+        "net": "din<2>"
+      },
+      {
+        "view": "layout",
+        "name": "din<3>",
+        "direction": "input",
+        "net": "din<3>"
+      },
+      {
+        "view": "layout",
+        "name": "din<4>",
+        "direction": "input",
+        "net": "din<4>"
+      },
+      {
+        "view": "layout",
+        "name": "din<5>",
+        "direction": "input",
+        "net": "din<5>"
+      },
+      {
+        "view": "layout",
+        "name": "din<6>",
+        "direction": "input",
+        "net": "din<6>"
+      },
+      {
+        "view": "layout",
+        "name": "din<7>",
+        "direction": "input",
+        "net": "din<7>"
+      },
+      {
+        "view": "layout",
+        "name": "dout<0>",
+        "direction": "output",
+        "net": "dout<0>"
+      },
+      {
+        "view": "layout",
+        "name": "dout<1>",
+        "direction": "output",
+        "net": "dout<1>"
+      },
+      {
+        "view": "layout",
+        "name": "dout<2>",
+        "direction": "output",
+        "net": "dout<2>"
+      },
+      {
+        "view": "layout",
+        "name": "dout<3>",
+        "direction": "output",
+        "net": "dout<3>"
+      },
+      {
+        "view": "layout",
+        "name": "dout<4>",
+        "direction": "output",
+        "net": "dout<4>"
+      },
+      {
+        "view": "layout",
+        "name": "dout<5>",
+        "direction": "output",
+        "net": "dout<5>"
+      },
+      {
+        "view": "layout",
+        "name": "dout<6>",
+        "direction": "output",
+        "net": "dout<6>"
+      },
+      {
+        "view": "layout",
+        "name": "dout<7>",
+        "direction": "output",
+        "net": "dout<7>"
+      },
+      {
+        "view": "layout",
+        "name": "clk_in",
+        "direction": "input",
+        "net": "clk_in"
+      },
+      {
+        "view": "layout",
+        "name": "ain_p",
+        "direction": "input",
+        "net": "ain_p"
+      },
+      {
+        "view": "layout",
+        "name": "ain_n",
+        "direction": "input",
+        "net": "ain_n"
+      },
+      {
+        "view": "layout",
+        "name": "VDD18",
+        "direction": "inout",
+        "net": "VDD18"
+      },
+      {
+        "view": "layout",
+        "name": "VDD33",
+        "direction": "inout",
+        "net": "VDD33"
+      },
+      {
+        "view": "layout",
+        "name": "VSS1",
+        "direction": "inout",
+        "net": "VSS1"
+      },
+      {
+        "view": "layout",
+        "name": "VSS2",
+        "direction": "inout",
+        "net": "VSS2"
+      }
+    ],
+    "instances": [
+      {
+        "name": "X_PAD_12",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "R180",
+        "x1": 845.5,
+        "y1": 32.5,
+        "x2": 950.5,
+        "y2": 187.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "din<7>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_11",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "R180",
+        "x1": 641.5,
+        "y1": 32.5,
+        "x2": 746.5,
+        "y2": 187.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "din<6>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_10",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "MX",
+        "x1": 437.5,
+        "y1": 32.5,
+        "x2": 542.5,
+        "y2": 187.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "din<5>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_9",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "R180",
+        "x1": 233.5,
+        "y1": 32.5,
+        "x2": 338.5,
+        "y2": 187.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "din<4>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_8",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "R90",
+        "x1": 32.5,
+        "y1": 233.5,
+        "x2": 187.5,
+        "y2": 338.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "din<3>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_7",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "R90",
+        "x1": 32.5,
+        "y1": 437.5,
+        "x2": 187.5,
+        "y2": 542.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "din<2>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_6",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "R90",
+        "x1": 32.5,
+        "y1": 641.5,
+        "x2": 187.5,
+        "y2": 746.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "din<1>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_5",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "MYR90",
+        "x1": 32.5,
+        "y1": 845.5,
+        "x2": 187.5,
+        "y2": 950.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "din<0>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_3",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "R90",
+        "x1": 32.5,
+        "y1": 1253.5,
+        "x2": 187.5,
+        "y2": 1358.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "irq"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_2",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "R90",
+        "x1": 32.5,
+        "y1": 1457.5,
+        "x2": 187.5,
+        "y2": 1562.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "test_en"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_1",
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "orient": "R90",
+        "x1": 32.5,
+        "y1": 1661.5,
+        "x2": 187.5,
+        "y2": 1766.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "reset_n"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_25",
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "orient": "R0",
+        "x1": 1661.5,
+        "y1": 1812.5,
+        "x2": 1766.5,
+        "y2": 1967.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "dout<7>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_24",
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "orient": "R270",
+        "x1": 1812.5,
+        "y1": 1661.5,
+        "x2": 1967.5,
+        "y2": 1766.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "dout<6>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_23",
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "orient": "R270",
+        "x1": 1812.5,
+        "y1": 1457.5,
+        "x2": 1967.5,
+        "y2": 1562.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "dout<5>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_22",
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "orient": "R270",
+        "x1": 1812.5,
+        "y1": 1253.5,
+        "x2": 1967.5,
+        "y2": 1358.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "dout<4>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_21",
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "orient": "R270",
+        "x1": 1812.5,
+        "y1": 1049.5,
+        "x2": 1967.5,
+        "y2": 1154.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "dout<3>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_20",
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "orient": "MXR90",
+        "x1": 1812.5,
+        "y1": 845.5,
+        "x2": 1967.5,
+        "y2": 950.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "dout<2>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_19",
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "orient": "R270",
+        "x1": 1812.5,
+        "y1": 641.5,
+        "x2": 1967.5,
+        "y2": 746.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "dout<1>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_18",
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "orient": "R270",
+        "x1": 1812.5,
+        "y1": 437.5,
+        "x2": 1967.5,
+        "y2": 542.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "dout<0>"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_14",
+        "lib": "PP_DEMO",
+        "cell": "CLK18",
+        "orient": "R180",
+        "x1": 1253.5,
+        "y1": 32.5,
+        "x2": 1358.5,
+        "y2": 187.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "clk_in"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_28",
+        "lib": "PP_DEMO",
+        "cell": "ANA33",
+        "orient": "R0",
+        "x1": 1049.5,
+        "y1": 1812.5,
+        "x2": 1154.5,
+        "y2": 1967.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "ain_n"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_27",
+        "lib": "PP_DEMO",
+        "cell": "ANA33",
+        "orient": "MY",
+        "x1": 1253.5,
+        "y1": 1812.5,
+        "x2": 1358.5,
+        "y2": 1967.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "ain_p"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_4",
+        "lib": "PP_DEMO",
+        "cell": "SUP18",
+        "orient": "R90",
+        "x1": 32.5,
+        "y1": 1049.5,
+        "x2": 187.5,
+        "y2": 1154.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "VDD18"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_17",
+        "lib": "PP_DEMO",
+        "cell": "SUP33",
+        "orient": "R270",
+        "x1": 1812.5,
+        "y1": 233.5,
+        "x2": 1967.5,
+        "y2": 338.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "VDD33"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_26",
+        "lib": "PP_DEMO",
+        "cell": "GND0",
+        "orient": "R0",
+        "x1": 1457.5,
+        "y1": 1812.5,
+        "x2": 1562.5,
+        "y2": 1967.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "VSS2"
+          }
+        ]
+      },
+      {
+        "name": "X_PAD_13",
+        "lib": "PP_DEMO",
+        "cell": "GND0",
+        "orient": "R180",
+        "x1": 1049.5,
+        "y1": 32.5,
+        "x2": 1154.5,
+        "y2": 187.5,
+        "links": [
+          {
+            "terminal": "PAD",
+            "net": "VSS1"
+          }
+        ]
+      }
+    ],
+    "originX": 1000,
+    "originY": 1000,
+    "tolerance": 1,
+    "masters": [
+      {
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "ioCell": "DIO18",
+        "padTerm": "PAD"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "SUP18",
+        "ioCell": "SUP18",
+        "padTerm": "PAD"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "GND0",
+        "ioCell": "GND0",
+        "padTerm": "PAD"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "CLK18",
+        "ioCell": "CLK18",
+        "padTerm": "PAD"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "SUP33",
+        "ioCell": "SUP33",
+        "padTerm": "PAD"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "ioCell": "DIO33",
+        "padTerm": "PAD"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "ANA33",
+        "ioCell": "ANA33",
+        "padTerm": "PAD"
+      }
+    ],
+    "bindings": [
+      {
+        "instance": "X_PAD_1",
+        "pad": "PAD_1",
+        "side": "W",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_2",
+        "pad": "PAD_2",
+        "side": "W",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_3",
+        "pad": "PAD_3",
+        "side": "W",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_4",
+        "pad": "PAD_4",
+        "side": "W",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_5",
+        "pad": "PAD_5",
+        "side": "W",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_6",
+        "pad": "PAD_6",
+        "side": "W",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_7",
+        "pad": "PAD_7",
+        "side": "W",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_8",
+        "pad": "PAD_8",
+        "side": "W",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_9",
+        "pad": "PAD_9",
+        "side": "S",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_10",
+        "pad": "PAD_10",
+        "side": "S",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_11",
+        "pad": "PAD_11",
+        "side": "S",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_12",
+        "pad": "PAD_12",
+        "side": "S",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_13",
+        "pad": "PAD_13",
+        "side": "S",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_14",
+        "pad": "PAD_14",
+        "side": "S",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_17",
+        "pad": "PAD_17",
+        "side": "E",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_18",
+        "pad": "PAD_18",
+        "side": "E",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_19",
+        "pad": "PAD_19",
+        "side": "E",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_20",
+        "pad": "PAD_20",
+        "side": "E",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_21",
+        "pad": "PAD_21",
+        "side": "E",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_22",
+        "pad": "PAD_22",
+        "side": "E",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_23",
+        "pad": "PAD_23",
+        "side": "E",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_24",
+        "pad": "PAD_24",
+        "side": "E",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_25",
+        "pad": "PAD_25",
+        "side": "N",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_26",
+        "pad": "PAD_26",
+        "side": "N",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_27",
+        "pad": "PAD_27",
+        "side": "N",
+        "locked": true
+      },
+      {
+        "instance": "X_PAD_28",
+        "pad": "PAD_28",
+        "side": "N",
+        "locked": true
+      }
+    ],
+    "openings": [
+      {
+        "lib": "PP_DEMO",
+        "cell": "ANA33",
+        "window": "W1",
+        "dx": 5,
+        "dy": 18,
+        "width": 60,
+        "height": 68,
+        "layer": "M3",
+        "purpose": "drawing"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "CLK18",
+        "window": "W1",
+        "dx": -4,
+        "dy": 25,
+        "width": 52,
+        "height": 64,
+        "layer": "M3",
+        "purpose": "drawing"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "DIO18",
+        "window": "W1",
+        "dx": 7,
+        "dy": 21,
+        "width": 52,
+        "height": 64,
+        "layer": "M3",
+        "purpose": "drawing"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "DIO33",
+        "window": "W1",
+        "dx": -6,
+        "dy": 19,
+        "width": 52,
+        "height": 64,
+        "layer": "M3",
+        "purpose": "drawing"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "GND0",
+        "window": "W1",
+        "dx": -23,
+        "dy": 20,
+        "width": 32,
+        "height": 54,
+        "layer": "M3",
+        "purpose": "drawing"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "GND0",
+        "window": "W2",
+        "dx": 23,
+        "dy": 20,
+        "width": 32,
+        "height": 54,
+        "layer": "M3",
+        "purpose": "drawing"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "SUP18",
+        "window": "W1",
+        "dx": -23,
+        "dy": 20,
+        "width": 32,
+        "height": 54,
+        "layer": "M3",
+        "purpose": "drawing"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "SUP18",
+        "window": "W2",
+        "dx": 23,
+        "dy": 20,
+        "width": 32,
+        "height": 54,
+        "layer": "M3",
+        "purpose": "drawing"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "SUP33",
+        "window": "W1",
+        "dx": -23,
+        "dy": 20,
+        "width": 32,
+        "height": 54,
+        "layer": "M3",
+        "purpose": "drawing"
+      },
+      {
+        "lib": "PP_DEMO",
+        "cell": "SUP33",
+        "window": "W2",
+        "dx": 23,
+        "dy": 20,
+        "width": 32,
+        "height": 54,
+        "layer": "M3",
+        "purpose": "drawing"
+      }
+    ],
+    "wires": [
+      {
+        "wire": "B01",
+        "pad": "PAD_1",
+        "window": "W1",
+        "pin": "1",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B02",
+        "pad": "PAD_2",
+        "window": "W1",
+        "pin": "2",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B03",
+        "pad": "PAD_3",
+        "window": "W1",
+        "pin": "3",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B04A",
+        "pad": "PAD_4",
+        "window": "W1",
+        "pin": "4",
+        "dx": 0,
+        "dy": -23
+      },
+      {
+        "wire": "B04B",
+        "pad": "PAD_4",
+        "window": "W2",
+        "pin": "4",
+        "dx": 0,
+        "dy": 23
+      },
+      {
+        "wire": "B05",
+        "pad": "PAD_5",
+        "window": "W1",
+        "pin": "5",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B06",
+        "pad": "PAD_6",
+        "window": "W1",
+        "pin": "6",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B07",
+        "pad": "PAD_7",
+        "window": "W1",
+        "pin": "7",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B08",
+        "pad": "PAD_8",
+        "window": "W1",
+        "pin": "8",
+        "dx": 0,
+        "dy": 12.75
+      },
+      {
+        "wire": "B09",
+        "pad": "PAD_9",
+        "window": "W1",
+        "pin": "9",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B10",
+        "pad": "PAD_10",
+        "window": "W1",
+        "pin": "10",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B11",
+        "pad": "PAD_11",
+        "window": "W1",
+        "pin": "11",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B12",
+        "pad": "PAD_12",
+        "window": "W1",
+        "pin": "12",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B13A",
+        "pad": "PAD_13",
+        "window": "W1",
+        "pin": "13",
+        "dx": 23,
+        "dy": 0
+      },
+      {
+        "wire": "B13B",
+        "pad": "PAD_13",
+        "window": "W2",
+        "pin": "13",
+        "dx": -23,
+        "dy": 0
+      },
+      {
+        "wire": "B14",
+        "pad": "PAD_14",
+        "window": "W1",
+        "pin": "14",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B17A",
+        "pad": "PAD_17",
+        "window": "W1",
+        "pin": "17",
+        "dx": 0,
+        "dy": 23.75
+      },
+      {
+        "wire": "B17B",
+        "pad": "PAD_17",
+        "window": "W2",
+        "pin": "17",
+        "dx": 0,
+        "dy": -23
+      },
+      {
+        "wire": "B18",
+        "pad": "PAD_18",
+        "window": "W1",
+        "pin": "18",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B19",
+        "pad": "PAD_19",
+        "window": "W1",
+        "pin": "19",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B20",
+        "pad": "PAD_20",
+        "window": "W1",
+        "pin": "20",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B21",
+        "pad": "PAD_21",
+        "window": "W1",
+        "pin": "21",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B22",
+        "pad": "PAD_22",
+        "window": "W1",
+        "pin": "22",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B23",
+        "pad": "PAD_23",
+        "window": "W1",
+        "pin": "23",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B24",
+        "pad": "PAD_24",
+        "window": "W1",
+        "pin": "24",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B25",
+        "pad": "PAD_25",
+        "window": "W1",
+        "pin": "25",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B26A",
+        "pad": "PAD_26",
+        "window": "W1",
+        "pin": "26",
+        "dx": -23.75,
+        "dy": 0
+      },
+      {
+        "wire": "B26B",
+        "pad": "PAD_26",
+        "window": "W2",
+        "pin": "26",
+        "dx": 23,
+        "dy": 0
+      },
+      {
+        "wire": "B27",
+        "pad": "PAD_27",
+        "window": "W1",
+        "pin": "27",
+        "dx": 0,
+        "dy": 0
+      },
+      {
+        "wire": "B28",
+        "pad": "PAD_28",
+        "window": "W1",
+        "pin": "28",
+        "dx": 0,
+        "dy": 0
+      }
+    ]
+  },
+  "asic": {
+    "dieWidth": 2000,
+    "dieHeight": 2000,
+    "inset": 110,
+    "packageWidth": 4000,
+    "packageHeight": 4000,
+    "leadInset": 350,
+    "minPitch": 150,
+    "minGap": 24,
+    "maxLength": 1047,
+    "maxAngle": 45,
+    "isolation": 300,
+    "cells": [
+      {
+        "cell": "DIO18",
+        "kind": "io",
+        "direction": "inout",
+        "voltage": "1.8",
+        "standards": "LVCMOS18",
+        "maxDrive": "12",
+        "width": 105,
+        "depth": 155
+      },
+      {
+        "cell": "SUP18",
+        "kind": "power",
+        "direction": "",
+        "voltage": "1.8",
+        "standards": "",
+        "maxDrive": "",
+        "width": 105,
+        "depth": 155
+      },
+      {
+        "cell": "GND0",
+        "kind": "ground",
+        "direction": "",
+        "voltage": "0",
+        "standards": "",
+        "maxDrive": "",
+        "width": 105,
+        "depth": 155
+      },
+      {
+        "cell": "CLK18",
+        "kind": "clock",
+        "direction": "input",
+        "voltage": "1.8",
+        "standards": "LVCMOS18",
+        "maxDrive": "",
+        "width": 105,
+        "depth": 155
+      },
+      {
+        "cell": "SUP33",
+        "kind": "power",
+        "direction": "",
+        "voltage": "3.3",
+        "standards": "",
+        "maxDrive": "",
+        "width": 105,
+        "depth": 155
+      },
+      {
+        "cell": "DIO33",
+        "kind": "io",
+        "direction": "inout",
+        "voltage": "3.3",
+        "standards": "LVCMOS33",
+        "maxDrive": "12",
+        "width": 105,
+        "depth": 155
+      },
+      {
+        "cell": "ANA33",
+        "kind": "analog",
+        "direction": "input",
+        "voltage": "3.3",
+        "standards": "",
+        "maxDrive": "",
+        "width": 105,
+        "depth": 155
+      }
+    ],
+    "pads": [
+      {
+        "pad": "PAD_1",
+        "cell": "DIO18",
+        "x": -890,
+        "y": 714,
+        "side": "W",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_2",
+        "cell": "DIO18",
+        "x": -890,
+        "y": 510,
+        "side": "W",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_3",
+        "cell": "DIO18",
+        "x": -890,
+        "y": 306,
+        "side": "W",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_4",
+        "cell": "SUP18",
+        "x": -890,
+        "y": 102,
+        "side": "W",
+        "locked": true,
+        "source": "demo"
+      },
+      {
+        "pad": "PAD_5",
+        "cell": "DIO18",
+        "x": -890,
+        "y": -102,
+        "side": "W",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_6",
+        "cell": "DIO18",
+        "x": -890,
+        "y": -306,
+        "side": "W",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_7",
+        "cell": "DIO18",
+        "x": -890,
+        "y": -510,
+        "side": "W",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_8",
+        "cell": "DIO18",
+        "x": -890,
+        "y": -714,
+        "side": "W",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_9",
+        "cell": "DIO18",
+        "x": -714,
+        "y": -890,
+        "side": "S",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_10",
+        "cell": "DIO18",
+        "x": -510,
+        "y": -890,
+        "side": "S",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_11",
+        "cell": "DIO18",
+        "x": -306,
+        "y": -890,
+        "side": "S",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_12",
+        "cell": "DIO18",
+        "x": -102,
+        "y": -890,
+        "side": "S",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_13",
+        "cell": "GND0",
+        "x": 102,
+        "y": -890,
+        "side": "S",
+        "locked": true,
+        "source": "demo"
+      },
+      {
+        "pad": "PAD_14",
+        "cell": "CLK18",
+        "x": 306,
+        "y": -890,
+        "side": "S",
+        "locked": true,
+        "source": "demo"
+      },
+      {
+        "pad": "PAD_17",
+        "cell": "SUP33",
+        "x": 890,
+        "y": -714,
+        "side": "E",
+        "locked": true,
+        "source": "demo"
+      },
+      {
+        "pad": "PAD_18",
+        "cell": "DIO33",
+        "x": 890,
+        "y": -510,
+        "side": "E",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_19",
+        "cell": "DIO33",
+        "x": 890,
+        "y": -306,
+        "side": "E",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_20",
+        "cell": "DIO33",
+        "x": 890,
+        "y": -102,
+        "side": "E",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_21",
+        "cell": "DIO33",
+        "x": 890,
+        "y": 102,
+        "side": "E",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_22",
+        "cell": "DIO33",
+        "x": 890,
+        "y": 306,
+        "side": "E",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_23",
+        "cell": "DIO33",
+        "x": 890,
+        "y": 510,
+        "side": "E",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_24",
+        "cell": "DIO33",
+        "x": 890,
+        "y": 714,
+        "side": "E",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_25",
+        "cell": "DIO33",
+        "x": 714,
+        "y": 890,
+        "side": "N",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_26",
+        "cell": "GND0",
+        "x": 510,
+        "y": 890,
+        "side": "N",
+        "locked": true,
+        "source": "demo"
+      },
+      {
+        "pad": "PAD_27",
+        "cell": "ANA33",
+        "x": 306,
+        "y": 890,
+        "side": "N",
+        "locked": true,
+        "source": "imported"
+      },
+      {
+        "pad": "PAD_28",
+        "cell": "ANA33",
+        "x": 102,
+        "y": 890,
+        "side": "N",
+        "locked": true,
+        "source": "imported"
+      }
+    ],
+    "leads": [
+      {
+        "pin": "1",
+        "x": -1650,
+        "y": 1443.75,
+        "source": "demo"
+      },
+      {
+        "pin": "2",
+        "x": -1650,
+        "y": 1031.25,
+        "source": "demo"
+      },
+      {
+        "pin": "3",
+        "x": -1650,
+        "y": 618.75,
+        "source": "demo"
+      },
+      {
+        "pin": "4",
+        "x": -1650,
+        "y": 206.25,
+        "source": "demo"
+      },
+      {
+        "pin": "5",
+        "x": -1650,
+        "y": -206.25,
+        "source": "demo"
+      },
+      {
+        "pin": "6",
+        "x": -1650,
+        "y": -618.75,
+        "source": "demo"
+      },
+      {
+        "pin": "7",
+        "x": -1650,
+        "y": -1031.25,
+        "source": "demo"
+      },
+      {
+        "pin": "8",
+        "x": -1650,
+        "y": -1443.75,
+        "source": "demo"
+      },
+      {
+        "pin": "9",
+        "x": -1443.75,
+        "y": -1650,
+        "source": "demo"
+      },
+      {
+        "pin": "10",
+        "x": -1031.25,
+        "y": -1650,
+        "source": "demo"
+      },
+      {
+        "pin": "11",
+        "x": -618.75,
+        "y": -1650,
+        "source": "demo"
+      },
+      {
+        "pin": "12",
+        "x": -206.25,
+        "y": -1650,
+        "source": "demo"
+      },
+      {
+        "pin": "13",
+        "x": 206.25,
+        "y": -1650,
+        "source": "demo"
+      },
+      {
+        "pin": "14",
+        "x": 618.75,
+        "y": -1650,
+        "source": "demo"
+      },
+      {
+        "pin": "15",
+        "x": 1031.25,
+        "y": -1650,
+        "source": "demo"
+      },
+      {
+        "pin": "16",
+        "x": 1443.75,
+        "y": -1650,
+        "source": "demo"
+      },
+      {
+        "pin": "17",
+        "x": 1650,
+        "y": -1443.75,
+        "source": "demo"
+      },
+      {
+        "pin": "18",
+        "x": 1650,
+        "y": -1031.25,
+        "source": "demo"
+      },
+      {
+        "pin": "19",
+        "x": 1650,
+        "y": -618.75,
+        "source": "demo"
+      },
+      {
+        "pin": "20",
+        "x": 1650,
+        "y": -206.25,
+        "source": "demo"
+      },
+      {
+        "pin": "21",
+        "x": 1650,
+        "y": 206.25,
+        "source": "demo"
+      },
+      {
+        "pin": "22",
+        "x": 1650,
+        "y": 618.75,
+        "source": "demo"
+      },
+      {
+        "pin": "23",
+        "x": 1650,
+        "y": 1031.25,
+        "source": "demo"
+      },
+      {
+        "pin": "24",
+        "x": 1650,
+        "y": 1443.75,
+        "source": "demo"
+      },
+      {
+        "pin": "25",
+        "x": 1443.75,
+        "y": 1650,
+        "source": "demo"
+      },
+      {
+        "pin": "26",
+        "x": 1031.25,
+        "y": 1650,
+        "source": "demo"
+      },
+      {
+        "pin": "27",
+        "x": 618.75,
+        "y": 1650,
+        "source": "demo"
+      },
+      {
+        "pin": "28",
+        "x": 206.25,
+        "y": 1650,
+        "source": "demo"
+      },
+      {
+        "pin": "29",
+        "x": -206.25,
+        "y": 1650,
+        "source": "demo"
+      },
+      {
+        "pin": "30",
+        "x": -618.75,
+        "y": 1650,
+        "source": "demo"
+      },
+      {
+        "pin": "31",
+        "x": -1031.25,
+        "y": 1650,
+        "source": "demo"
+      },
+      {
+        "pin": "32",
+        "x": -1443.75,
+        "y": 1650,
+        "source": "demo"
+      }
+    ]
+  },
+  "landing": [
+    {
+      "pin": "1",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "2",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "3",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "4",
+      "dx": 0,
+      "dy": 0,
+      "width": null,
+      "height": null,
+      "diameter": null,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "5",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "6",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "7",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "8",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "9",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "10",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "11",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "12",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "13",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "14",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "17",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "18",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "19",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "20",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "21",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "22",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "23",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "24",
+      "dx": 0,
+      "dy": 0,
+      "width": 88,
+      "height": 112,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "25",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "26",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "27",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    },
+    {
+      "pin": "28",
+      "dx": 0,
+      "dy": 0,
+      "width": 112,
+      "height": 88,
+      "diameter": 32,
+      "minEdge": 10,
+      "minGap": 10
+    }
+  ],
+  "regions": {
+    "shapes": [
+      {
+        "pin": "4",
+        "angle": 30,
+        "points": [
+          [
+            -52,
+            -50
+          ],
+          [
+            -36,
+            -66
+          ],
+          [
+            36,
+            -66
+          ],
+          [
+            52,
+            -50
+          ],
+          [
+            52,
+            50
+          ],
+          [
+            36,
+            66
+          ],
+          [
+            -36,
+            66
+          ],
+          [
+            -52,
+            50
+          ],
+          [
+            -52,
+            20
+          ],
+          [
+            -42,
+            12
+          ],
+          [
+            -42,
+            -10
+          ],
+          [
+            -52,
+            -18
+          ]
+        ]
+      },
+      {
+        "pin": "13",
+        "angle": -20,
+        "points": []
+      },
+      {
+        "pin": "17",
+        "angle": 45,
+        "points": []
+      },
+      {
+        "pin": "26",
+        "angle": -12,
+        "points": [
+          [
+            -65,
+            -45
+          ],
+          [
+            40,
+            -45
+          ],
+          [
+            60,
+            -25
+          ],
+          [
+            60,
+            45
+          ],
+          [
+            -65,
+            45
+          ]
+        ]
+      }
+    ],
+    "keepouts": [
+      {
+        "pin": "4",
+        "id": "K4_TOP",
+        "points": [
+          [
+            -12,
+            48
+          ],
+          [
+            36,
+            48
+          ],
+          [
+            36,
+            54
+          ],
+          [
+            30,
+            60
+          ],
+          [
+            -12,
+            60
+          ]
+        ]
+      }
+    ],
+    "balls": [
+      {
+        "wire": "B04A",
+        "diameter": 36
+      },
+      {
+        "wire": "B04B",
+        "diameter": 28
+      }
+    ]
+  },
+  "die": [
+    {
+      "wire": "B01",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B02",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B03",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B04A",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 18,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B04B",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 20,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B05",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B06",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B07",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B08",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B09",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B10",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B11",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B12",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B13A",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 20,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B13B",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 20,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B14",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B17A",
+      "dx": 0,
+      "dy": 0.75,
+      "diameter": 20,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B17B",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 20,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B18",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B19",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B20",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B21",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B22",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B23",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B24",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B25",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B26A",
+      "dx": -0.75,
+      "dy": 0,
+      "diameter": 20,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B26B",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 20,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B27",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    },
+    {
+      "wire": "B28",
+      "dx": 0,
+      "dy": 0,
+      "diameter": 28,
+      "minEdge": 4,
+      "minGap": 10
+    }
+  ],
+  "tolerances": [
+    {
+      "wire": "B01",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B02",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B03",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B04A",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B04B",
+      "diePosition": 1,
+      "dieDiameterPlus": 1,
+      "landPosition": 1,
+      "landDiameterPlus": 2,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B05",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B06",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B07",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B08",
+      "diePosition": 3,
+      "dieDiameterPlus": 1,
+      "landPosition": 4,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B09",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B10",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B11",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B12",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B13A",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B13B",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B14",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B17A",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B17B",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B18",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B19",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B20",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B21",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B22",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B23",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B24",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B25",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B26A",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B26B",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B27",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    },
+    {
+      "wire": "B28",
+      "diePosition": 0.5,
+      "dieDiameterPlus": 1,
+      "landPosition": 0.5,
+      "landDiameterPlus": 1,
+      "source": "合成示例 Rev A"
+    }
+  ],
+  "projection": true,
+  "wireSpacing": [
+    {
+      "wire": "B01",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B02",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B03",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B04A",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B04B",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B05",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B06",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B07",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B08",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B09",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B10",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B11",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B12",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B13A",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B13B",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B14",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B17A",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B17B",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B18",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B19",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B20",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B21",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B22",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B23",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B24",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B25",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B26A",
+      "diameter": 25,
+      "minGap": 12,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B26B",
+      "diameter": 25,
+      "minGap": 12,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B27",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    },
+    {
+      "wire": "B28",
+      "diameter": 20,
+      "minGap": 8,
+      "source": "合成线材规范 Rev A"
+    }
+  ],
+  "wireSweep": [
+    {
+      "wire": "B01",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B02",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B03",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B04A",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B04B",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B05",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B06",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B07",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B08",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B09",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B10",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B11",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B12",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B13A",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B13B",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B14",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B17A",
+      "maxSweep": null,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B17B",
+      "maxSweep": 2,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B18",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B19",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B20",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B21",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B22",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B23",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B24",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B25",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B26A",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B26B",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B27",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    },
+    {
+      "wire": "B28",
+      "maxSweep": 0.05,
+      "source": "合成塑封线扫上限 Rev A"
+    }
+  ]
+}

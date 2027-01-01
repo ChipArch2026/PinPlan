@@ -1,0 +1,41 @@
+.ppElec{display:grid;min-width:0;gap:14px;font-size:13px;font-variant-numeric:tabular-nums}
+.ppElec *{min-width:0}.ppElec p,.ppElec h3{margin:0}.ppElec h3{font-size:15px}
+.ppElec .eeTop,.ppElec .eeControls,.ppElec .eeActions,.ppElec .eeBoxHead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ppElec .eeTop{justify-content:space-between}.ppElec .eeTop>div:first-child{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.ppElec .eeSwitch{display:flex;align-items:stretch;flex-wrap:wrap;gap:6px}.ppElec .eeSwitch button{display:flex;flex:1;align-items:center;justify-content:space-between;gap:7px;min-width:max-content;border-radius:8px;font-size:14px;padding:10px 12px}
+.ppElec .eeSwitch button[aria-pressed=true]{color:var(--deep);background:#edf8f5;border-color:#288576;box-shadow:inset 0 -2px #288576}
+.ppElec .eeState{font-size:12px;line-height:1.55;border-radius:6px;background:#eef3f6;color:#415b6e;display:inline-block;padding:2px 7px;white-space:nowrap;font-weight:600}
+.ppElec .eeState.ok,.ppElec .eeState.model{background:#e2f4ea;color:#086657}
+.ppElec .eeState.error,.ppElec .eeState.outside{background:#ffebe8;color:#ad302a}
+.ppElec .eeState.unknown,.ppElec .eeState.limited{background:#fff0d6;color:#865600}
+.ppElec .eeStrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--line);gap:1px}
+.ppElec .eeStrip>div{background:white;padding:11px 14px;display:grid;align-content:center;gap:3px}
+.ppElec .eeStrip>div>span,.ppElec small,.ppElec .eeMuted{color:#576c71;font-size:12px;overflow-wrap:anywhere}
+.ppElec .eeStrip b{font:600 19px/1.3 "Segoe UI",sans-serif;overflow-wrap:anywhere}
+.ppElec .eeStrip small{font-weight:400}.ppElec .eeBad{color:var(--red);font-weight:650}
+.ppElec .eeBlock{display:grid;gap:10px}.ppElec #eeBody,.ppElec #gmResults{display:grid;gap:12px}
+.ppElec .eeBox{border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:grid;gap:7px;background:#f7faf9;overflow-wrap:anywhere}
+.ppElec .eeBoxHead{justify-content:space-between}.ppElec .eeControls{align-items:flex-end;gap:8px 12px}
+.ppElec .eeControls label{display:grid;font-size:12px;color:#496167;gap:4px;max-width:100%}
+.ppElec .eeControls :is(select,input){width:100%;max-width:100%;font-size:13px;height:34px;background:#fff}
+.ppElec .eeControls input[type=number]{width:118px}
+.ppElec .eeControls label.tick{display:flex;min-height:34px;gap:7px;color:var(--ink)}.ppElec .eeControls input[type=checkbox]{width:16px;height:16px}
+.ppElec .eeControls button{min-height:34px}.ppElec .eeFill{flex:1;min-width:min(100%,170px)}
+.ppElec .eeTable{border:1px solid var(--line);max-height:min(37vh,390px);overflow:auto;border-radius:8px;scrollbar-gutter:stable}
+.ppElec .eeTable table{width:100%;font-size:12.5px;line-height:1.4;border-spacing:0;border-collapse:separate;white-space:nowrap;table-layout:auto}
+.ppElec .eeTable :is(th,td){text-align:left;padding:8px 10px;height:auto;width:auto;max-width:none;position:static;background:#fff;border:0;border-bottom:1px solid #e8eded;color:var(--ink);font-weight:400}
+.ppElec .eeTable th{position:sticky;top:0;z-index:2;background:#f0f5f4;color:#486167;font-size:12px;font-weight:600}
+.ppElec .eeTable tr:last-child td{border-bottom:0}.ppElec .eeTable tr:hover td{background:#f3f8f6}.ppElec .eeTable tr[aria-selected=true] td{background:#eaf6f2}
+.ppElec .eeTable tr{cursor:auto}.ppElec .eeLink{color:var(--green);font:600 12.5px/1.45 var(--mono);display:inline-block;text-align:left;height:auto;border:0;background:transparent;padding:2px 3px;border-radius:4px;box-shadow:none}
+.ppElec .eeLink:hover{text-decoration:underline;background:var(--mint)}.ppElec .eeRight{margin-left:auto}
+.ppElec details{font-size:12.5px;border-top:1px solid var(--line);padding-top:10px;overflow-wrap:anywhere}
+.ppElec details summary{font-weight:600;color:#405f62;cursor:pointer}.ppElec details p{margin:6px 0}
+.ppElec .eeFacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:7px 14px}
+.ppElec .eeFacts span{display:block;color:var(--sub);font-size:12px}
+.ppElec .eeMeter{background:#e6eeed;height:5px;border-radius:6px;overflow:hidden;margin-top:5px}.ppElec .eeMeter i{display:block;height:100%;background:#279685}
+.ppElec .eeMeter i.excess{background:#c94737}.ppElec .eeFlags{display:grid;gap:4px;align-content:start;max-height:120px;overflow:auto;overflow-wrap:anywhere}.ppElec .eeFlags b{margin-right:5px}
+.ppElec .eeNav{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.ppElec .eeNav button{font-size:12px}
+.ppElec .gmGrid td{padding:3px}.ppElec .gmGrid button{border:1px solid transparent;width:100%;text-align:right;color:#19574d;background:#eef7f4;padding:6px 9px;border-radius:5px;font:12px/1.35 var(--mono);height:auto}
+.ppElec .gmGrid button.gmOver{color:#855000;background:#fff3dd}.ppElec .gmGrid button.gmUsed{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green);font-weight:700}
+.ppElec .gmGrid button:hover{border-color:var(--green)}.ppElec .gmGrid th:first-child,.ppElec .gmGrid td:first-child{position:sticky;left:0;z-index:1}.ppElec .gmGrid th:first-child{z-index:3}
+@media(max-width:620px){.ppElec{gap:10px}.ppElec .eeStrip{grid-template-columns:repeat(2,minmax(0,1fr))}.ppElec .eeStrip>div{padding:8px 9px}.ppElec .eeStrip b{font-size:17px}.ppElec .eeStrip>div:last-child:nth-child(odd){grid-column:span 2}.ppElec .eeControls label.gmPath{min-width:100%}.ppElec .eeTable tr td:first-child{position:sticky;left:0;z-index:1}.ppElec .eeTable th:first-child{left:0;z-index:4}.ppElec .eeSwitch button{font-size:12px;padding:7px 8px;gap:3px}.ppElec .eeTable{max-height:43vh}.ppElec .eeControls label{flex:1;min-width:110px}.ppElec .eeControls label.eeFill{min-width:100%}.ppElec .eeControls input[type=number]{width:100%}.ppElec .eeTop>div:first-child{gap:5px}.ppElec .eeActions button{font-size:12px}.ppElec .eeRight{margin-left:0}}

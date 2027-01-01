@@ -1,0 +1,341 @@
+{
+  "schema": "pinplan-gds-probe/v1",
+  "source": "Caravel 27cbe49c90ba5362ad52c9968dd98e035c30c74f / chip_io / 12 low-voltage taps on M3 to M5",
+  "top": "chip_io",
+  "dbu": 0.001,
+  "sha256": "662c32caaecbfbbc6cc174e8af376fe5567a5fb7beb08b0599ec1c7bdc2143a6",
+  "fileSha256": "37a5b1441b658f7530964152f9ea4d06946a06cd89c105cc649edf4ce768a8c7",
+  "requestSha256": "5b4487c24c12c84212addbb84eac010bb76538e435ca662107ee5d90aa7b84bd",
+  "engine": "KLayout 0.30.14",
+  "layers": [
+    {
+      "name": "met3",
+      "layer": 70,
+      "datatype": 20,
+      "shapes": 24104
+    },
+    {
+      "name": "met4",
+      "layer": 71,
+      "datatype": 20,
+      "shapes": 58091
+    },
+    {
+      "name": "met5",
+      "layer": 72,
+      "datatype": 20,
+      "shapes": 22618
+    }
+  ],
+  "vias": [
+    {
+      "name": "via3",
+      "layer": 70,
+      "datatype": 44,
+      "lower": "met3",
+      "upper": "met4",
+      "shapes": 575461
+    },
+    {
+      "name": "via4",
+      "layer": 71,
+      "datatype": 44,
+      "lower": "met4",
+      "upper": "met5",
+      "shapes": 222116
+    }
+  ],
+  "points": [
+    {
+      "id": "gpio_supply_1",
+      "net": "vccd1",
+      "terminal": "def411.VCCD1",
+      "layer": "met3",
+      "x": 3384145,
+      "y": 2336373,
+      "component": 1
+    },
+    {
+      "id": "gpio_supply_2",
+      "net": "vccd1",
+      "terminal": "def613.VCCD1",
+      "layer": "met3",
+      "x": 3385615,
+      "y": 4600500,
+      "component": 2
+    },
+    {
+      "id": "gpio_supply_3",
+      "net": "vccd1",
+      "terminal": "def613.VCCD1",
+      "layer": "met3",
+      "x": 3385735,
+      "y": 4550273,
+      "component": 2
+    },
+    {
+      "id": "gpio_supply_4",
+      "net": "vccd2",
+      "terminal": "def399.VCCD1",
+      "layer": "met3",
+      "x": 203855,
+      "y": 2241627,
+      "component": 3
+    },
+    {
+      "id": "gpio_supply_5",
+      "net": "vccd2",
+      "terminal": "def604.VCCD1",
+      "layer": "met3",
+      "x": 202265,
+      "y": 4622727,
+      "component": 4
+    },
+    {
+      "id": "gpio_supply_6",
+      "net": "vccd2",
+      "terminal": "def604.VCCD1",
+      "layer": "met3",
+      "x": 202385,
+      "y": 4572500,
+      "component": 4
+    },
+    {
+      "id": "gpio_supply_7",
+      "net": "vssd1",
+      "terminal": "def411.VSSD1",
+      "layer": "met3",
+      "x": 3385000,
+      "y": 2311273,
+      "component": 5
+    },
+    {
+      "id": "gpio_supply_8",
+      "net": "vssd1",
+      "terminal": "def411.VSSD1",
+      "layer": "met3",
+      "x": 3385045,
+      "y": 2361500,
+      "component": 5
+    },
+    {
+      "id": "gpio_supply_9",
+      "net": "vssd1",
+      "terminal": "def613.VSSD1",
+      "layer": "met3",
+      "x": 3385015,
+      "y": 4575395,
+      "component": 6
+    },
+    {
+      "id": "gpio_supply_10",
+      "net": "vssd2",
+      "terminal": "def399.VSSD1",
+      "layer": "met3",
+      "x": 202955,
+      "y": 2216500,
+      "component": 7
+    },
+    {
+      "id": "gpio_supply_11",
+      "net": "vssd2",
+      "terminal": "def399.VSSD1",
+      "layer": "met3",
+      "x": 203000,
+      "y": 2266727,
+      "component": 7
+    },
+    {
+      "id": "gpio_supply_12",
+      "net": "vssd2",
+      "terminal": "def604.VSSD1",
+      "layer": "met3",
+      "x": 202985,
+      "y": 4597605,
+      "component": 8
+    }
+  ],
+  "nets": [
+    {
+      "net": "vccd1",
+      "terminals": 2,
+      "points": 3,
+      "missing": 0,
+      "components": [
+        1,
+        2
+      ],
+      "status": "open"
+    },
+    {
+      "net": "vccd2",
+      "terminals": 2,
+      "points": 3,
+      "missing": 0,
+      "components": [
+        3,
+        4
+      ],
+      "status": "open"
+    },
+    {
+      "net": "vssd1",
+      "terminals": 2,
+      "points": 3,
+      "missing": 0,
+      "components": [
+        5,
+        6
+      ],
+      "status": "open"
+    },
+    {
+      "net": "vssd2",
+      "terminals": 2,
+      "points": 3,
+      "missing": 0,
+      "components": [
+        7,
+        8
+      ],
+      "status": "open"
+    }
+  ],
+  "isolation": [
+    {
+      "a": "vccd1",
+      "b": "vccd2",
+      "components": [],
+      "status": "isolated"
+    },
+    {
+      "a": "vccd1",
+      "b": "vssd1",
+      "components": [],
+      "status": "isolated"
+    },
+    {
+      "a": "vccd1",
+      "b": "vssd2",
+      "components": [],
+      "status": "isolated"
+    },
+    {
+      "a": "vccd2",
+      "b": "vssd1",
+      "components": [],
+      "status": "isolated"
+    },
+    {
+      "a": "vccd2",
+      "b": "vssd2",
+      "components": [],
+      "status": "isolated"
+    },
+    {
+      "a": "vssd1",
+      "b": "vssd2",
+      "components": [],
+      "status": "isolated"
+    }
+  ],
+  "components": [
+    {
+      "id": 1,
+      "bbox": [
+        3380545,
+        2313670,
+        3579515,
+        2358395
+      ],
+      "points": 1
+    },
+    {
+      "id": 2,
+      "bbox": [
+        3382205,
+        4538300,
+        3579515,
+        4612510
+      ],
+      "points": 2
+    },
+    {
+      "id": 3,
+      "bbox": [
+        8485,
+        2219605,
+        207455,
+        2264330
+      ],
+      "points": 1
+    },
+    {
+      "id": 4,
+      "bbox": [
+        8485,
+        4560490,
+        205795,
+        4634700
+      ],
+      "points": 2
+    },
+    {
+      "id": 5,
+      "bbox": [
+        3380525,
+        2299300,
+        3562235,
+        2373500
+      ],
+      "points": 2
+    },
+    {
+      "id": 6,
+      "bbox": [
+        3382505,
+        4563740,
+        3387525,
+        4587050
+      ],
+      "points": 1
+    },
+    {
+      "id": 7,
+      "bbox": [
+        25765,
+        2204500,
+        207475,
+        2278700
+      ],
+      "points": 2
+    },
+    {
+      "id": 8,
+      "bbox": [
+        200475,
+        4585950,
+        205495,
+        4609260
+      ],
+      "points": 1
+    }
+  ],
+  "summary": {
+    "points": 12,
+    "missing": 0,
+    "nets": 4,
+    "connected": 0,
+    "open": 4,
+    "unknown": 0,
+    "isolated": 6,
+    "short": 0,
+    "unchecked": 0,
+    "components": 8
+  },
+  "notes": [
+    "仅观察选定顶层与声明的导体、过孔和坐标。未采样端子与未声明隔离对不在结论内。",
+    "坐标及分量外框为整数 DBU。分量编号仅在本报告内有效，按首次命中排序。未使用文字或网络标签进行短接。",
+    "观察范围内的导通不代表电流裕量、接触质量、工艺符合性或完整 LVS。"
+  ]
+}

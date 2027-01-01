@@ -1,0 +1,101 @@
+{
+  "caravel": {
+    "repo": "efabless/caravel",
+    "revision": "27cbe49c90ba5362ad52c9968dd98e035c30c74f",
+    "files": {
+      "LICENSE": {
+        "size": 11357,
+        "gitBlob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "def/chip_io.def": {
+        "size": 1513046,
+        "gitBlob": "9af4f4037af382bb01eb3ff256e4a251a585ce6a",
+        "sha256": "4edf71245b532eaddd7c5b0c21f5ac2e32d895f4f810d63a67f12194a164fbc3"
+      },
+      "gds/chip_io.gds.gz": {
+        "size": 6787779,
+        "gitBlob": "b3a4ea25f018e3bd2dc10c128dfd840f85ba3a82",
+        "sha256": "37a5b1441b658f7530964152f9ea4d06946a06cd89c105cc649edf4ce768a8c7"
+      },
+      "gds/caravel.gds.gz": {
+        "size": 54610663,
+        "gitBlob": "d5097c028f30344d63a2f756491cb5be4cde89bb",
+        "sha256": "5d129edf0d68aa4d67438a6638c9a63e964b6f4d390968275cd525bd90b5f0ad"
+      }
+    },
+    "reference": "https://github.com/efabless/caravel/tree/27cbe49c90ba5362ad52c9968dd98e035c30c74f"
+  },
+  "pdk": {
+    "repo": "RTimothyEdwards/open_pdks",
+    "revision": "12df12e2e74145e31c5a13de02f9a1e176b56e67",
+    "files": {
+      "LICENSE": {
+        "size": 11358,
+        "gitBlob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "sky130/klayout/sky130.lyp": {
+        "size": 245054,
+        "gitBlob": "ad00629a9b5ad86444a33087b885a35828c78faa",
+        "sha256": "064cb9c849e82a353ef2cf0a88633a352ec8154b27732115ca6ac10eb8e2b657"
+      }
+    },
+    "reference": "https://github.com/RTimothyEdwards/open_pdks/tree/12df12e2e74145e31c5a13de02f9a1e176b56e67"
+  },
+  "runtime": {
+    "package": "klayout",
+    "version": "0.30.14",
+    "license": "GPL-3.0-or-later",
+    "wheel": "klayout-0.30.14-cp312-cp312-win_amd64.whl",
+    "sha256": "0758b2d3567d910765a0d36e28eefa6bb0e341312df11aab4dfb005ef9b44b95",
+    "homepage": "https://pypi.org/project/klayout/"
+  },
+  "pointTable": {
+    "file": "probes.csv.gz",
+    "sha256": "210fbab20d6a3fa50c93bf8d2ef27f2c5aeeeab8029c1ce41f2a1685f3f7e526",
+    "filter": {
+      "net": [
+        "vccd1",
+        "vccd2",
+        "vssd1",
+        "vssd2"
+      ],
+      "gdsLayer": "70",
+      "index": "nonnegative"
+    },
+    "columns": [
+      "net",
+      "index",
+      "terminal",
+      "gdsLayer",
+      "x_nm",
+      "y_nm"
+    ]
+  },
+  "native": {
+    "scope": "PP_TEST_domain/PP_RING_domain, synthetic GDS, no foundry mapping or original GDS distributed",
+    "gdsSha256": "87240b2c85c529983819091829317ea7f45c488ad3c9f97541256fcd457599ed",
+    "observationsSha256": "596155f2b5aea4ce70729660042c54e0b04f39ee95c93c3d790c505e556aa269"
+  },
+  "crossChecks": {
+    "caravel-chip": {
+      "reference": "flatM3to5",
+      "points": 12,
+      "matchedPointPairs": 66,
+      "totalPointPairs": 66
+    },
+    "caravel-full": {
+      "reference": "wholeM3to5",
+      "points": 12,
+      "matchedPointPairs": 66,
+      "totalPointPairs": 66
+    },
+    "native": {
+      "reference": "main01-metal.tsv",
+      "matchedBoundingBoxes": 3,
+      "distinctComponents": 3,
+      "points": 22
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema": "pinplan-gds-request/v1",
+  "source": "Caravel 27cbe49c90ba5362ad52c9968dd98e035c30c74f / caravel / 12 low-voltage taps on M3 to M5",
+  "top": "caravel",
+  "dbu": 0.001,
+  "sha256": "54b338e882819b4393279de3258337fad202718ff7dda9e4be413e07776c90d7",
+  "layers": [
+    {
+      "name": "met3",
+      "layer": 70,
+      "datatype": 20
+    },
+    {
+      "name": "met4",
+      "layer": 71,
+      "datatype": 20
+    },
+    {
+      "name": "met5",
+      "layer": 72,
+      "datatype": 20
+    }
+  ],
+  "vias": [
+    {
+      "name": "via3",
+      "layer": 70,
+      "datatype": 44,
+      "lower": "met3",
+      "upper": "met4"
+    },
+    {
+      "name": "via4",
+      "layer": 71,
+      "datatype": 44,
+      "lower": "met4",
+      "upper": "met5"
+    }
+  ],
+  "points": [
+    {
+      "id": "gpio_supply_1",
+      "net": "vccd1",
+      "terminal": "def411.VCCD1",
+      "layer": "met3",
+      "x": 3384145,
+      "y": 2336373
+    },
+    {
+      "id": "gpio_supply_2",
+      "net": "vccd1",
+      "terminal": "def613.VCCD1",
+      "layer": "met3",
+      "x": 3385615,
+      "y": 4600500
+    },
+    {
+      "id": "gpio_supply_3",
+      "net": "vccd1",
+      "terminal": "def613.VCCD1",
+      "layer": "met3",
+      "x": 3385735,
+      "y": 4550273
+    },
+    {
+      "id": "gpio_supply_4",
+      "net": "vccd2",
+      "terminal": "def399.VCCD1",
+      "layer": "met3",
+      "x": 203855,
+      "y": 2241627
+    },
+    {
+      "id": "gpio_supply_5",
+      "net": "vccd2",
+      "terminal": "def604.VCCD1",
+      "layer": "met3",
+      "x": 202265,
+      "y": 4622727
+    },
+    {
+      "id": "gpio_supply_6",
+      "net": "vccd2",
+      "terminal": "def604.VCCD1",
+      "layer": "met3",
+      "x": 202385,
+      "y": 4572500
+    },
+    {
+      "id": "gpio_supply_7",
+      "net": "vssd1",
+      "terminal": "def411.VSSD1",
+      "layer": "met3",
+      "x": 3385000,
+      "y": 2311273
+    },
+    {
+      "id": "gpio_supply_8",
+      "net": "vssd1",
+      "terminal": "def411.VSSD1",
+      "layer": "met3",
+      "x": 3385045,
+      "y": 2361500
+    },
+    {
+      "id": "gpio_supply_9",
+      "net": "vssd1",
+      "terminal": "def613.VSSD1",
+      "layer": "met3",
+      "x": 3385015,
+      "y": 4575395
+    },
+    {
+      "id": "gpio_supply_10",
+      "net": "vssd2",
+      "terminal": "def399.VSSD1",
+      "layer": "met3",
+      "x": 202955,
+      "y": 2216500
+    },
+    {
+      "id": "gpio_supply_11",
+      "net": "vssd2",
+      "terminal": "def399.VSSD1",
+      "layer": "met3",
+      "x": 203000,
+      "y": 2266727
+    },
+    {
+      "id": "gpio_supply_12",
+      "net": "vssd2",
+      "terminal": "def604.VSSD1",
+      "layer": "met3",
+      "x": 202985,
+      "y": 4597605
+    }
+  ],
+  "isolation": [
+    {
+      "a": "vccd1",
+      "b": "vccd2"
+    },
+    {
+      "a": "vccd1",
+      "b": "vssd1"
+    },
+    {
+      "a": "vccd1",
+      "b": "vssd2"
+    },
+    {
+      "a": "vccd2",
+      "b": "vssd1"
+    },
+    {
+      "a": "vccd2",
+      "b": "vssd2"
+    },
+    {
+      "a": "vssd1",
+      "b": "vssd2"
+    }
+  ]
+}

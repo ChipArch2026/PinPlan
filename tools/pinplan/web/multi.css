@@ -1,0 +1,70 @@
+.multiLayout .bondFront,.multiLayout .bondBack{height:clamp(600px,71vh,880px)}
+.multiLayout .bar{gap:7px}.multiLayout .tabs{gap:16px}
+.multiLayout #canvasBond{background:#f8fbfb;min-height:210px}
+.multiLayout #canvasBond .bondDrawing{padding:9px}
+.multiLayout .bar h2 .tag{font-weight:500;letter-spacing:0}
+#multiDetail{border-top:1px solid var(--line);padding:11px 16px 10px}
+.multiHead,.multiCoords{display:flex;align-items:center;gap:12px}
+.multiHead b{font:650 15px var(--mono)}.multiHead>span{white-space:nowrap;color:var(--sub);font-size:12px}
+.multiHead>.group{margin-left:auto;gap:7px}
+.multiCoords{justify-content:space-between;font:500 13px var(--mono);color:#345d62;padding-top:5px}
+.multiCoords small{font:12px "Microsoft YaHei",sans-serif;white-space:nowrap}
+.orderSketch{display:block;width:100%;height:auto;max-height:108px;font-family:var(--mono)}
+.multiOrder{margin:4px 0 0;background:#f5f9f8;border-radius:6px;overflow:hidden}
+.orderEmpty{padding:15px 11px;color:var(--sub);font-size:13px;overflow-wrap:anywhere;line-height:1.55}
+.multiLayout #bondScroll tbody td{font:500 13px var(--mono)}
+.multiLayout #bondScroll tbody td.id{font-weight:620}.multiLayout #bondScroll td.extraPin{font-weight:bold;color:#6b48a3}
+.multiLayout #bondScroll td:last-child{padding:0 10px 0 1px;text-align:right}.multiLayout #bondScroll .icon{padding:5px}
+.multiLayout #bondScroll tr:focus-visible{outline-offset:-2px}.multiLayout #bondScroll .error{color:#c5473e}
+.multiLayout .bondBack .bar .group{gap:6px}
+.wireCompare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.wireCompare>div{border:1px solid #d5e5e2;border-radius:8px;background:#f7fbfa;padding:12px 3px 4px;overflow:hidden;text-align:center}
+.wireCompare>div b{font-size:14px;color:#305553}
+#multiDetail .multiHead .mini{padding:5px 10px}
+#lineComparison .note{margin:13px 0}.wireCompare svg{max-height:unset}
+#lineMate{max-width:175px}#lineCheck button{margin-top:10px}
+@media(min-width:881px) and (max-width:1210px){
+ .multiLayout .bondBack .bar{padding:8px 11px}.multiLayout .tabs{gap:10px}.multiLayout .bar .mini,.multiLayout .tabs button{font-size:12px;padding-inline:5px}
+ .multiLayout .bondMetrics>div{padding-left:11px}.multiLayout #bondScroll th,.multiLayout #bondScroll tbody td,.multiLayout #bondScroll tbody td.id{font-size:12px;padding-inline:5px}
+ .multiLayout #bondScroll tr>:first-child{padding-left:9px}.multiLayout #bondScroll td:last-child{padding-right:7px}
+ #multiDetail{padding:9px 10px}.multiLayout .multiHead{gap:7px}.multiHead b{font-size:13px}
+ .multiLayout .multiCoords{font-size:12px;gap:5px;flex-wrap:wrap}
+ .multiLayout .bar .group{gap:4px}
+}
+@media(min-width:881px) and (max-width:1060px){
+ .multiLayout .bar .mini svg,.multiLayout .bar h2 .tag{display:none}
+ .multiLayout .bondFront .bar{padding-inline:10px}#multiDetail .multiHead .mini{padding-inline:5px}
+ .multiLayout #bondScroll th,.multiLayout #bondScroll tbody td,.multiLayout #bondScroll tbody td.id{font-size:11px;padding-inline:4px}
+ .multiLayout .multiHead span{display:none}
+}
+@media(max-width:880px){
+ .multiLayout .bondFront{height:610px}.multiLayout .bondBack{height:560px}
+ .multiLayout .bar .mini{font-size:12px}.multiLayout .bondBack .bar{padding:9px 12px}.multiLayout .tabs{gap:12px}
+}
+@media(max-width:650px){
+ .multiLayout .bondFront{height:545px}.multiLayout .bondBack{height:520px}
+ .multiLayout .bondBack .bar{gap:10px;flex-wrap:wrap}.multiLayout .bar .mini{padding:6px}
+ .multiLayout .tabs button{font-size:13px}
+ .multiLayout #bondScroll th,.multiLayout #bondScroll tbody td,.multiLayout #bondScroll tbody td.id{padding-inline:4px;font-size:11px}
+ .multiLayout #bondScroll td:first-child,.multiLayout #bondScroll th:first-child{padding-left:8px}
+ .multiLayout #bondScroll td:last-child{padding-right:4px}
+ .multiLayout .multiCoords{font-size:11px;flex-wrap:wrap;gap:4px}.multiLayout .multiCoords small{font-size:10px}
+ #multiDetail{padding:9px 11px}.multiHead{gap:6px}.multiHead b{font-size:14px}
+ .wireCompare{grid-template-columns:1fr}.wireCompare svg{max-height:97px}
+}
+@media(max-width:515px){
+ .multiLayout .bondFront{height:500px}.multiLayout .bondBack{height:508px}
+ .multiLayout .bondBack .bar .group{width:100%;justify-content:space-between}.multiLayout .bondBack .bar .mini{padding:5px 11px}
+ .multiLayout #bondScroll tr>:nth-child(3){display:none}
+ .multiLayout #bondScroll tr>:nth-child(8){display:none}
+ .multiLayout .bondFront .bar{padding-inline:10px}.multiLayout .bondFront .bar .mini{padding:5px}
+ .multiLayout .bondFront .bar h2{font-size:15px}
+ .multiLayout .bondMetrics b{font-size:15px}.multiLayout .bondMetrics>div{padding-left:6px;font-size:11px}
+}
+@media(max-width:390px){
+ .multiLayout .bar h2 .tag,.multiLayout .multiHead span{display:none}
+ .multiLayout .bondFront{height:455px}.multiLayout .multiCoords small{display:none}
+ #multiDetail .multiHead .mini{padding:5px 8px;font-size:12px}
+ .multiLayout #bondScroll th,.multiLayout #bondScroll tbody td,.multiLayout #bondScroll tbody td.id{font-size:10px;padding-inline:3px}
+ .multiLayout .bondBack .bar .mini{padding-inline:7px}
+}

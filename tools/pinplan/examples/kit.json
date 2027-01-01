@@ -1,0 +1,131 @@
+{
+  "edge": 32.5,
+  "depth": 155,
+  "corners": [
+    {
+      "corner": "SW",
+      "lib": "PP_EDGE",
+      "master": "CORNER155",
+      "orient": "R0"
+    },
+    {
+      "corner": "SE",
+      "lib": "PP_EDGE",
+      "master": "CORNER155",
+      "orient": "R90"
+    },
+    {
+      "corner": "NE",
+      "lib": "PP_EDGE",
+      "master": "CORNER155",
+      "orient": "R180"
+    },
+    {
+      "corner": "NW",
+      "lib": "PP_EDGE",
+      "master": "CORNER155",
+      "orient": "R270"
+    }
+  ],
+  "fillers": [
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_100000",
+      "width": 100,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_50000",
+      "width": 50,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_20000",
+      "width": 20,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_12500",
+      "width": 12.5,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_10000",
+      "width": 10,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_5000",
+      "width": 5,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_2500",
+      "width": 2.5,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_2000",
+      "width": 2,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_1000",
+      "width": 1,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_500",
+      "width": 0.5,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    },
+    {
+      "lib": "PP_EDGE",
+      "master": "FILL_250",
+      "width": 0.25,
+      "west": "R90",
+      "south": "R180",
+      "east": "R270",
+      "north": "R0"
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "schema": "pinplan-caravel-qfn-reference/1",
+  "revision": "2812cfd3896e2b1004b5f4559e0601c90cd18f55",
+  "scope": "Reference only. No MPW7 lot, package selection, wire geometry, board population, electrical or routing continuity proof. Connector numbers refer only to the named PCB revisions. Archive and fixture contacts are distinct from the M.2 card.",
+  "package": {
+    "name": "QFN64",
+    "view": "top",
+    "pin1": "upper left",
+    "numbering": "counterclockwise",
+    "bodyMm": [
+      9,
+      9
+    ],
+    "pitchMm": 0.5,
+    "exposedPad": "VSS (PCB pad 65, outside the 64 leads)",
+    "drawing": "2021-08-27 rev 0"
+  },
+  "sources": {
+    "bond": {
+      "url": "https://github.com/efabless/caravel_board/blob/2812cfd3896e2b1004b5f4559e0601c90cd18f55/docs/caravel_qfn_bond.pdf",
+      "sha256": "cd03caf1fc20aea3cb7c6f801623e9dde7f4d7c95809b4413d829eb88109a513"
+    },
+    "schematic": {
+      "url": "https://github.com/efabless/caravel_board/blob/2812cfd3896e2b1004b5f4559e0601c90cd18f55/hardware/breakout/caravel-M.2-card-QFN/caravel-M.2-card-QFN.kicad_sch",
+      "sha256": "46163629e1ca775314caf1f37e1083d6004bf12a265ba299a3c464c340310c59"
+    },
+    "m2": {
+      "url": "https://github.com/efabless/caravel_board/blob/2812cfd3896e2b1004b5f4559e0601c90cd18f55/hardware/breakout/caravel-M.2-card-QFN/caravel-M.2-card-QFN.kicad_pcb",
+      "sha256": "a7175253942f2f23736e4bf4bc7399869c0dc831c1fd013de30540d86e2cdc8e"
+    },
+    "archive": {
+      "url": "https://github.com/efabless/caravel_board/blob/2812cfd3896e2b1004b5f4559e0601c90cd18f55/hardware/breakout/_archive/caravel_breakout_QFN/caravel_breakout_QFN.kicad_pcb",
+      "sha256": "1d310b2a8a16dd253457eb983ca8e451ecc12c49e2a0235a8bd0ffce904eceff"
+    },
+    "fixture": {
+      "url": "https://github.com/efabless/caravel_board/blob/2812cfd3896e2b1004b5f4559e0601c90cd18f55/hardware/test_fixture/caravel_FTDI_QFN_test_socket/caravel_FTDI_QFN_test_socket.kicad_pcb",
+      "sha256": "610d1877be8778dce32074b5bb52337e2e99922d025d892e6483f61acc2bada6"
+    }
+  },
+  "qfn": [
+    {
+      "pin": 1,
+      "signal": "vssa2"
+    },
+    {
+      "pin": 2,
+      "signal": "mprj_io[25]"
+    },
+    {
+      "pin": 3,
+      "signal": "mprj_io[26]"
+    },
+    {
+      "pin": 4,
+      "signal": "mprj_io[27]"
+    },
+    {
+      "pin": 5,
+      "signal": "mprj_io[28]"
+    },
+    {
+      "pin": 6,
+      "signal": "mprj_io[29]"
+    },
+    {
+      "pin": 7,
+      "signal": "mprj_io[30]"
+    },
+    {
+      "pin": 8,
+      "signal": "mprj_io[31]"
+    },
+    {
+      "pin": 9,
+      "signal": "vdda2"
+    },
+    {
+      "pin": 10,
+      "signal": "vssd2"
+    },
+    {
+      "pin": 11,
+      "signal": "mprj_io[32]"
+    },
+    {
+      "pin": 12,
+      "signal": "mprj_io[33]"
+    },
+    {
+      "pin": 13,
+      "signal": "mprj_io[34]"
+    },
+    {
+      "pin": 14,
+      "signal": "mprj_io[35]"
+    },
+    {
+      "pin": 15,
+      "signal": "mprj_io[36]"
+    },
+    {
+      "pin": 16,
+      "signal": "mprj_io[37]"
+    },
+    {
+      "pin": 17,
+      "signal": "vddio"
+    },
+    {
+      "pin": 18,
+      "signal": "vccd"
+    },
+    {
+      "pin": 19,
+      "signal": "N/C"
+    },
+    {
+      "pin": 20,
+      "signal": "vssa"
+    },
+    {
+      "pin": 21,
+      "signal": "resetb"
+    },
+    {
+      "pin": 22,
+      "signal": "clock"
+    },
+    {
+      "pin": 23,
+      "signal": "vssd"
+    },
+    {
+      "pin": 24,
+      "signal": "flash_csb"
+    },
+    {
+      "pin": 25,
+      "signal": "flash_clk"
+    },
+    {
+      "pin": 26,
+      "signal": "flash_io0"
+    },
+    {
+      "pin": 27,
+      "signal": "flash_io1"
+    },
+    {
+      "pin": 28,
+      "signal": "gpio"
+    },
+    {
+      "pin": 29,
+      "signal": "vssio"
+    },
+    {
+      "pin": 30,
+      "signal": "vdda"
+    },
+    {
+      "pin": 31,
+      "signal": "mprj_io[0]"
+    },
+    {
+      "pin": 32,
+      "signal": "mprj_io[1]"
+    },
+    {
+      "pin": 33,
+      "signal": "mprj_io[2]"
+    },
+    {
+      "pin": 34,
+      "signal": "mprj_io[3]"
+    },
+    {
+      "pin": 35,
+      "signal": "mprj_io[4]"
+    },
+    {
+      "pin": 36,
+      "signal": "mprj_io[5]"
+    },
+    {
+      "pin": 37,
+      "signal": "mprj_io[6]"
+    },
+    {
+      "pin": 38,
+      "signal": "vssa1"
+    },
+    {
+      "pin": 39,
+      "signal": "vssd1"
+    },
+    {
+      "pin": 40,
+      "signal": "vdda1"
+    },
+    {
+      "pin": 41,
+      "signal": "mprj_io[7]"
+    },
+    {
+      "pin": 42,
+      "signal": "mprj_io[8]"
+    },
+    {
+      "pin": 43,
+      "signal": "mprj_io[9]"
+    },
+    {
+      "pin": 44,
+      "signal": "mprj_io[10]"
+    },
+    {
+      "pin": 45,
+      "signal": "mprj_io[11]"
+    },
+    {
+      "pin": 46,
+      "signal": "mprj_io[12]"
+    },
+    {
+      "pin": 47,
+      "signal": "vdda1"
+    },
+    {
+      "pin": 48,
+      "signal": "mprj_io[13]"
+    },
+    {
+      "pin": 49,
+      "signal": "vccd1"
+    },
+    {
+      "pin": 50,
+      "signal": "mprj_io[14]"
+    },
+    {
+      "pin": 51,
+      "signal": "mprj_io[15]"
+    },
+    {
+      "pin": 52,
+      "signal": "vssa1"
+    },
+    {
+      "pin": 53,
+      "signal": "mprj_io[16]"
+    },
+    {
+      "pin": 54,
+      "signal": "mprj_io[17]"
+    },
+    {
+      "pin": 55,
+      "signal": "mprj_io[18]"
+    },
+    {
+      "pin": 56,
+      "signal": "vssio"
+    },
+    {
+      "pin": 57,
+      "signal": "mprj_io[19]"
+    },
+    {
+      "pin": 58,
+      "signal": "mprj_io[20]"
+    },
+    {
+      "pin": 59,
+      "signal": "mprj_io[21]"
+    },
+    {
+      "pin": 60,
+      "signal": "mprj_io[22]"
+    },
+    {
+      "pin": 61,
+      "signal": "mprj_io[23]"
+    },
+    {
+      "pin": 62,
+      "signal": "mprj_io[24]"
+    },
+    {
+      "pin": 63,
+      "signal": "vccd2"
+    },
+    {
+      "pin": 64,
+      "signal": "vddio"
+    }
+  ],
+  "gpio": [
+    {
+      "gpio": 0,
+      "qfn": 31,
+      "m2J1": 49,
+      "archive": "J3.1",
+      "fixture": "J10.1"
+    },
+    {
+      "gpio": 1,
+      "qfn": 32,
+      "m2J1": 51,
+      "archive": "J3.2",
+      "fixture": "J10.2"
+    },
+    {
+      "gpio": 2,
+      "qfn": 33,
+      "m2J1": 53,
+      "archive": "J3.3",
+      "fixture": "J10.3"
+    },
+    {
+      "gpio": 3,
+      "qfn": 34,
+      "m2J1": 55,
+      "archive": "J3.4",
+      "fixture": "J10.4"
+    },
+    {
+      "gpio": 4,
+      "qfn": 35,
+      "m2J1": 57,
+      "archive": "J3.5",
+      "fixture": "J10.5"
+    },
+    {
+      "gpio": 5,
+      "qfn": 36,
+      "m2J1": 59,
+      "archive": "J3.6",
+      "fixture": "J10.6"
+    },
+    {
+      "gpio": 6,
+      "qfn": 37,
+      "m2J1": 61,
+      "archive": "J3.7",
+      "fixture": "J10.7"
+    },
+    {
+      "gpio": 7,
+      "qfn": 41,
+      "m2J1": 63,
+      "archive": "J3.8",
+      "fixture": "J10.8"
+    },
+    {
+      "gpio": 8,
+      "qfn": 42,
+      "m2J1": 65,
+      "archive": "J3.9",
+      "fixture": "J10.9"
+    },
+    {
+      "gpio": 9,
+      "qfn": 43,
+      "m2J1": 67,
+      "archive": "J3.10",
+      "fixture": "J10.10"
+    },
+    {
+      "gpio": 10,
+      "qfn": 44,
+      "m2J1": 69,
+      "archive": "J3.11",
+      "fixture": "J10.11"
+    },
+    {
+      "gpio": 11,
+      "qfn": 45,
+      "m2J1": 71,
+      "archive": "J3.12",
+      "fixture": "J10.12"
+    },
+    {
+      "gpio": 12,
+      "qfn": 46,
+      "m2J1": 73,
+      "archive": "J3.13",
+      "fixture": "J10.13"
+    },
+    {
+      "gpio": 13,
+      "qfn": 48,
+      "m2J1": 75,
+      "archive": "J3.14",
+      "fixture": "J10.14"
+    },
+    {
+      "gpio": 14,
+      "qfn": 50,
+      "m2J1": 74,
+      "archive": "J2.1",
+      "fixture": "J10.15"
+    },
+    {
+      "gpio": 15,
+      "qfn": 51,
+      "m2J1": 72,
+      "archive": "J2.2",
+      "fixture": "J10.16"
+    },
+    {
+      "gpio": 16,
+      "qfn": 53,
+      "m2J1": 70,
+      "archive": "J2.3",
+      "fixture": "J10.17"
+    },
+    {
+      "gpio": 17,
+      "qfn": 54,
+      "m2J1": 68,
+      "archive": "J2.4",
+      "fixture": "J10.18"
+    },
+    {
+      "gpio": 18,
+      "qfn": 55,
+      "m2J1": 66,
+      "archive": "J2.5",
+      "fixture": "J10.19"
+    },
+    {
+      "gpio": 19,
+      "qfn": 57,
+      "m2J1": 64,
+      "archive": "J2.6",
+      "fixture": "J10.20"
+    },
+    {
+      "gpio": 20,
+      "qfn": 58,
+      "m2J1": 62,
+      "archive": "J2.7",
+      "fixture": "J10.21"
+    },
+    {
+      "gpio": 21,
+      "qfn": 59,
+      "m2J1": 60,
+      "archive": "J2.8",
+      "fixture": "J10.22"
+    },
+    {
+      "gpio": 22,
+      "qfn": 60,
+      "m2J1": 58,
+      "archive": "J2.9",
+      "fixture": "J10.23"
+    },
+    {
+      "gpio": 23,
+      "qfn": 61,
+      "m2J1": 56,
+      "archive": "J2.10",
+      "fixture": "J10.24"
+    },
+    {
+      "gpio": 24,
+      "qfn": 62,
+      "m2J1": 54,
+      "archive": "J2.11",
+      "fixture": "J10.25"
+    },
+    {
+      "gpio": 25,
+      "qfn": 2,
+      "m2J1": 52,
+      "archive": "J2.12",
+      "fixture": "J10.26"
+    },
+    {
+      "gpio": 26,
+      "qfn": 3,
+      "m2J1": 50,
+      "archive": "J2.13",
+      "fixture": "J11.13"
+    },
+    {
+      "gpio": 27,
+      "qfn": 4,
+      "m2J1": 48,
+      "archive": "J2.14",
+      "fixture": "J11.12"
+    },
+    {
+      "gpio": 28,
+      "qfn": 5,
+      "m2J1": 46,
+      "archive": "J1.1",
+      "fixture": "J11.11"
+    },
+    {
+      "gpio": 29,
+      "qfn": 6,
+      "m2J1": 44,
+      "archive": "J1.2",
+      "fixture": "J11.10"
+    },
+    {
+      "gpio": 30,
+      "qfn": 7,
+      "m2J1": 42,
+      "archive": "J1.3",
+      "fixture": "J11.9"
+    },
+    {
+      "gpio": 31,
+      "qfn": 8,
+      "m2J1": 40,
+      "archive": "J1.4",
+      "fixture": "J11.8"
+    },
+    {
+      "gpio": 32,
+      "qfn": 11,
+      "m2J1": 38,
+      "archive": "J1.5",
+      "fixture": "J11.7"
+    },
+    {
+      "gpio": 33,
+      "qfn": 12,
+      "m2J1": 36,
+      "archive": "J1.6",
+      "fixture": "J11.6"
+    },
+    {
+      "gpio": 34,
+      "qfn": 13,
+      "m2J1": 34,
+      "archive": "J1.11",
+      "fixture": "J11.5"
+    },
+    {
+      "gpio": 35,
+      "qfn": 14,
+      "m2J1": 32,
+      "archive": "J1.12",
+      "fixture": "J11.4"
+    },
+    {
+      "gpio": 36,
+      "qfn": 15,
+      "m2J1": 22,
+      "archive": "J1.13",
+      "fixture": "J11.3"
+    },
+    {
+      "gpio": 37,
+      "qfn": 16,
+      "m2J1": 20,
+      "archive": "J1.14",
+      "fixture": "J11.2"
+    }
+  ]
+}

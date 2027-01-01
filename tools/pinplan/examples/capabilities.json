@@ -1,0 +1,213 @@
+{
+  "schema": "pinplan-capabilities/v1",
+  "records": [
+    {
+      "cell": "DIO18",
+      "scope": "pad",
+      "field": "kind",
+      "value": "io",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO18.kind"
+    },
+    {
+      "cell": "DIO18",
+      "scope": "pad",
+      "field": "direction",
+      "value": "inout",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO18.direction"
+    },
+    {
+      "cell": "DIO18",
+      "scope": "pad",
+      "field": "voltage",
+      "value": "1.8",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO18.voltage"
+    },
+    {
+      "cell": "DIO18",
+      "scope": "pad",
+      "field": "standards",
+      "value": "LVCMOS18",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO18.standards"
+    },
+    {
+      "cell": "DIO18",
+      "scope": "pad",
+      "field": "maxDrive",
+      "value": "12",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO18.maxDrive"
+    },
+    {
+      "cell": "DIO18",
+      "scope": "pad",
+      "field": "driveOptions",
+      "value": [
+        4,
+        8,
+        12
+      ],
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO18.driveOptions"
+    },
+    {
+      "cell": "SUP18",
+      "scope": "pad",
+      "field": "kind",
+      "value": "power",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "SUP18.kind"
+    },
+    {
+      "cell": "SUP18",
+      "scope": "pad",
+      "field": "voltage",
+      "value": "1.8",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "SUP18.voltage"
+    },
+    {
+      "cell": "GND0",
+      "scope": "pad",
+      "field": "kind",
+      "value": "ground",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "GND0.kind"
+    },
+    {
+      "cell": "GND0",
+      "scope": "pad",
+      "field": "voltage",
+      "value": "0",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "GND0.voltage"
+    },
+    {
+      "cell": "CLK18",
+      "scope": "pad",
+      "field": "kind",
+      "value": "clock",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "CLK18.kind"
+    },
+    {
+      "cell": "CLK18",
+      "scope": "pad",
+      "field": "direction",
+      "value": "input",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "CLK18.direction"
+    },
+    {
+      "cell": "CLK18",
+      "scope": "pad",
+      "field": "voltage",
+      "value": "1.8",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "CLK18.voltage"
+    },
+    {
+      "cell": "CLK18",
+      "scope": "pad",
+      "field": "standards",
+      "value": "LVCMOS18",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "CLK18.standards"
+    },
+    {
+      "cell": "SUP33",
+      "scope": "pad",
+      "field": "kind",
+      "value": "power",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "SUP33.kind"
+    },
+    {
+      "cell": "SUP33",
+      "scope": "pad",
+      "field": "voltage",
+      "value": "3.3",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "SUP33.voltage"
+    },
+    {
+      "cell": "DIO33",
+      "scope": "pad",
+      "field": "kind",
+      "value": "io",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO33.kind"
+    },
+    {
+      "cell": "DIO33",
+      "scope": "pad",
+      "field": "direction",
+      "value": "inout",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO33.direction"
+    },
+    {
+      "cell": "DIO33",
+      "scope": "pad",
+      "field": "voltage",
+      "value": "3.3",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO33.voltage"
+    },
+    {
+      "cell": "DIO33",
+      "scope": "pad",
+      "field": "standards",
+      "value": "LVCMOS33",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO33.standards"
+    },
+    {
+      "cell": "DIO33",
+      "scope": "pad",
+      "field": "maxDrive",
+      "value": "12",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO33.maxDrive"
+    },
+    {
+      "cell": "DIO33",
+      "scope": "pad",
+      "field": "driveOptions",
+      "value": [
+        4,
+        8,
+        12
+      ],
+      "source": "PP_DEMO 合成电气表",
+      "ref": "DIO33.driveOptions"
+    },
+    {
+      "cell": "ANA33",
+      "scope": "pad",
+      "field": "kind",
+      "value": "analog",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "ANA33.kind"
+    },
+    {
+      "cell": "ANA33",
+      "scope": "pad",
+      "field": "direction",
+      "value": "input",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "ANA33.direction"
+    },
+    {
+      "cell": "ANA33",
+      "scope": "pad",
+      "field": "voltage",
+      "value": "3.3",
+      "source": "PP_DEMO 合成电气表",
+      "ref": "ANA33.voltage"
+    }
+  ]
+}

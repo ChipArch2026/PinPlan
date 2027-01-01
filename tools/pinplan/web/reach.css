@@ -1,0 +1,74 @@
+.reachBody .lpLeft{justify-content:space-between}
+.reachBody .lpTools{gap:7px;min-width:0}
+.reachBody .lpTools .tolToggle .mini{padding:4px 10px}
+.reachBody .lpTools .reachViews .mini{padding:4px 9px}
+.reachBody #amScene{height:clamp(222px,28vh,330px);flex:1 1 auto;min-height:202px}
+.reachBody #amScene.reachOrbit{touch-action:none;cursor:grab;user-select:none}
+.reachBody #amScene.reachOrbit:active{cursor:grabbing}
+.reachBody #amScene svg{pointer-events:none}
+.reachPlay,.reachNow,.reachFacts>div,.reachLive>div,.reachSearch,.reachTotals,#reachPages{display:flex;align-items:center;gap:7px 10px;flex-wrap:wrap}
+.reachPlay{margin-top:10px;flex-wrap:nowrap}
+.reachPlay .mini{min-height:30px}
+.reachPlay .link{padding-inline:1px}
+#reachRange{flex:1 1 80px;min-width:45px;padding:0;accent-color:#087965;height:24px;cursor:pointer;background:transparent;border:none}
+#reachRange:disabled{cursor:default}
+#reachPct{font-size:12px;min-width:52px;color:var(--ink);font-variant-numeric:tabular-nums;text-align:center}
+.reachBody .lpReadings{gap:9px}
+.reachBody .lpMetric{padding:9px 12px}
+.reachVerdict{font-weight:550;font-size:13px;line-height:1.55}
+.reachVerdict.ok,#reachMargin.good{color:#087965}
+.reachVerdict.unknown{color:#906011}
+.reachLive{border-block:1px solid var(--line);display:grid;gap:5px;padding:9px 0;font-size:12px}
+.reachLive>div,.reachFacts>div{justify-content:space-between;overflow-wrap:anywhere}
+.reachLive b,.reachFacts b{color:#213d42;font-weight:550;font-variant-numeric:tabular-nums}
+.reachLive .reachNow{margin-bottom:3px;font-size:13px;color:var(--ink)}
+.reachInfo,.reachFacts,#reachStudy{display:grid;gap:12px;min-width:0}
+.reachFacts{gap:0}
+.reachFacts>div{border-top:1px solid var(--line);padding-block:7px;font-size:13px;color:var(--sub)}
+.reachInfo strong{margin-left:7px;line-height:1.6}
+#reachTable{height:min(47vh,465px);overflow:auto;border-block:1px solid var(--line)}
+#reachTable td,#reachTable th{font-size:13px;max-width:145px;height:36px;text-align:right;font-variant-numeric:tabular-nums}
+#reachTable tr>:nth-child(-n+2){text-align:left}
+#reachTable .link{padding:3px 4px}
+#reachPages,.reachSearch,#reachStudy p{font-size:13px;color:var(--sub)}
+.reachSearch input{width:min(235px,100%);min-width:0}
+.reachSearch span,#reachPages span{margin-right:auto}
+.reachTotals b{font-size:16px;margin-right:14px}
+@media(max-width:1190px){
+ .reachBody .lpTools .tolToggle .mini{padding:4px 7px;font-size:12px}
+ .reachPlay{gap:5px}
+ .reachBody .lpMetric{padding:8px}.reachBody .lpMetric b{font-size:18px}
+ .reachBody .lpReadings{gap:7px}
+ #reachTable td,#reachTable th{padding:4px 7px;font-size:12px}
+}
+@media(max-width:880px){
+ .reachBody #amScene{height:clamp(148px,42vw,270px);min-height:145px}
+ .reachBody .lpReadings{gap:10px}
+ #reachTable tr>:nth-child(4){display:none}
+}
+@media(max-width:720px){
+ #reachTable tr>:nth-child(3),#reachTable tr>:nth-child(6){display:none}
+ .reachBatch .foot{flex-wrap:wrap;gap:6px;justify-content:space-between}
+ .reachBatch .foot .group{flex-wrap:wrap;gap:5px}
+ .reachBatch .foot button{padding:5px 8px;font-size:12px}
+ .reachTotals b{font-size:13px;margin-right:5px}
+}
+@media(max-width:540px){
+ .reachBody .lpTools .tolToggle .mini{font-size:11px;padding:4px 6px}
+ .reachBody .lpTools .tolToggle{flex:1 1 auto}
+ .reachBody .lpTools .tolToggle .mini{flex:1;justify-content:center}
+ .reachBody .lpMetric{padding:7px 6px}.reachBody .lpMetric b{font-size:16px}
+ .reachBody .lpMetric small{font-size:11px}
+ .reachPlay{gap:3px;flex-wrap:wrap}.reachPlay .mini{font-size:11px;min-height:27px;padding:4px}
+ .reachLive .reachNow,.reachVerdict{font-size:12px}
+ #reachPct{min-width:42px;font-size:11px}
+ .reachFacts>div,.reachLive>div{font-size:12px;gap:3px 6px}
+ .reachSearch{gap:4px;flex-wrap:nowrap}.reachSearch input{flex:1}.reachSearch span{display:none}
+ .reachTotals{gap:4px}.reachTotals b{margin-right:3px}
+ #reachTable tr>:nth-child(7){display:none}
+ #reachTable td,#reachTable th{font-size:11px;padding:4px 2px;max-width:67px}
+ #reachTable .pill,.reachTotals .pill{font-size:11px;padding:3px}
+ #reachTable .link{font-size:11px;padding:2px}
+ .reachInfo strong{display:block;margin:6px 0 0}
+ .reachBatch .foot .group{width:100%;justify-content:space-between}
+}

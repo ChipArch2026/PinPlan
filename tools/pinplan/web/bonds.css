@@ -1,0 +1,62 @@
+[hidden]{display:none!important}
+nav .viewTabs{margin-right:auto;margin-left:28px;gap:26px}
+.viewTabs button{padding:1px 5px 0}
+.bondLayout{display:grid;grid-template-columns:minmax(0, .87fr) minmax(0,1.13fr);gap:16px}
+.bondFront,.bondBack{height:clamp(530px,65vh,820px);display:flex;flex-direction:column;min-width:0}
+.bondFront .board{display:block;position:relative}
+#canvasBond .bondDrawing{position:absolute;inset:0;display:block;padding:11px 8px 8px}
+.bondDrawing [data-bond]{cursor:pointer}
+.bondDrawing [data-bond]:hover path:first-of-type{stroke-width:5;stroke:#286fcb}
+.bondDrawing [data-bond]:hover rect{stroke:#1584b5;stroke-width:2}
+.bondDrawing [data-bond]:hover text{fill:#1666aa}
+.keyBond,#bondDetail,#bondPages,.bondMetrics,.options,.setupTabs,.pairViews,.startBond,.startBond>div,.dataset{display:flex;align-items:center}
+.keyBond{justify-content:center;flex-wrap:wrap;font-size:12px;gap:6px 16px;padding:10px 12px;color:#4d6265;border-top:1px solid #e6eceb}
+.keyBond span{display:inline-flex;align-items:center;gap:5px}
+.swatch{display:inline-block;width:11px;height:11px;border-radius:3px}
+.padSw{background:#ffdea0;border:1px solid #a68b56}.leadSw{background:#128975}.badSw{background:#dc4946}.unsureSw{background:#cb8619}
+.selectSw{border:2px solid #196ac7;border-radius:50%}
+#bondDetail{padding:8px 16px;min-height:62px;border-top:1px solid var(--line);gap:12px}
+#bondDetail .leadID{font:650 16px var(--mono);color:var(--deep);min-width:36px;max-width:90px;background:var(--mint);padding:8px;text-align:center;border-radius:7px}
+.bondInfo{flex:1;min-width:0}.bondInfo>*{display:block}.bondInfo b{font:600 15px/1.5 var(--mono)}
+.bondMetrics{margin:16px 16px 0;padding:13px 0;background:#f4f8f7;border-radius:8px}
+.bondMetrics>div{flex:1;padding-left:17px;border-left:1px solid #dfe8e6;font-size:13px;color:var(--sub)}
+.bondMetrics>div:first-child{border:none}.bondMetrics b{font-size:20px;line-height:1.55;font-weight:625;color:var(--ink);font-variant-numeric:tabular-nums}
+.bondMetrics .error b,.bondMetrics .good b{color:inherit}
+#bondScroll{flex:1;overflow:auto;scrollbar-width:thin;scrollbar-color:#c9d6d4 transparent}
+#bondScroll th,#bondScroll td{padding-inline:7px;max-width:141px}
+#bondScroll th:first-child,#bondScroll td:first-child{padding-left:17px}
+#bondScroll th:last-child,#bondScroll td:last-child{padding-right:17px}
+#bondScroll td svg{color:#64817e}#bondScroll td:nth-child(2){font-size:13px}
+#bondScroll .id{font-weight:550;font-size:13px}
+#bondScroll tr[data-cellid]{cursor:default}
+#bondPages{padding:8px 17px;gap:5px;justify-content:space-between;font-size:12px;min-height:43px;border-top:1px solid var(--line);color:var(--sub)}
+#bondPages button{font-size:12px}
+.bondBack .filters{padding-block:14px}.bondBack .bar{gap:7px}
+.startBond{min-height:390px;padding:35px 20px;justify-content:center}
+.startBond>div{max-width:480px;flex-direction:column;text-align:center;gap:18px}
+.startBond h2{font-size:20px}.startBond p{color:var(--sub);line-height:1.8}
+.startBond svg{color:var(--green)}
+.enlargedBond{height:70vh;min-height:300px;overflow:auto}.enlargedBond svg{display:block;min-width:600px;min-height:530px}
+.setupTabs{justify-content:space-between;gap:4px;border-bottom:1px solid var(--line);overflow:auto}
+.setupTabs button{padding:0 6px 11px;font-size:14px}
+.paramPane>*+*{margin-top:14px}.paramPane small{display:block}
+.fields.triplet{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 15px}
+.dataset{gap:9px;justify-content:space-between}.dataset label{font-size:13px}
+#setupSummary button{margin-top:10px}
+.options{gap:10px 24px;flex-wrap:wrap}.options+small{display:block;margin-top:8px}
+#planResult>*+*{margin-top:12px}.pairViews{gap:14px}
+.planView{position:relative;flex:1;min-width:0;background:#f5f8f7;border:1px solid var(--line);border-radius:8px;text-align:center;padding:8px}
+.planView>div{height:clamp(142px,25vh,320px)}
+.planView .bondDrawing{pointer-events:none}
+.planView b{display:block;font-size:13px;color:var(--sub)}
+.compareTable th,.compareTable td{height:29px;font-size:13px}
+.compareTable th{position:static}.compareTable tr{cursor:default}
+#planResult summary{cursor:pointer;color:var(--green);font-size:13px}
+#planResult pre{margin:6px 0 0;padding:7px 12px;max-height:110px}
+@media(min-width:1500px){.bondLayout{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}}
+@media(max-width:1210px){.bondLayout{grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);gap:12px}.bondMetrics>div{padding-left:13px}.keyBond{gap:5px 11px}.bondBack .bar{padding:0 12px}.bondBack .tabs{gap:12px}.bondBack .tabs button{font-size:14px;gap:4px}.bondMetrics{margin-inline:12px}.bondBack .mini{padding:6px 8px}}
+@media(max-width:1040px){.bondLayout{grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr)}#bondScroll td,#bondScroll th{padding-inline:4px;font-size:12px}#bondScroll td:first-child,#bondScroll th:first-child{padding-left:11px}#bondScroll td:last-child,#bondScroll th:last-child{padding-right:9px}.bondMetrics>div{padding-left:9px}.bondMetrics b{font-size:17px}.bondMetrics{margin-top:11px}.keyBond{font-size:11px}.bondBack .filters{padding:11px}.bondFront .bar .tag{font-size:11px}.bondFront .bar{gap:4px}.bondFront .bar .group{gap:0}.bondFront .bar h2{font-size:14px;gap:4px}#bondDetail{padding:8px 10px;gap:7px}#bondDetail .link{font-size:12px;padding:3px}nav .viewTabs{margin-left:14px;gap:15px}}
+@media(max-width:880px){.bondLayout{grid-template-columns:minmax(0,1fr)}.bondFront{height:510px}.bondBack{height:552px}.bondMetrics>div{padding-left:18px}.bondFront .bar .group{gap:5px}.bondBack .bar{padding:6px 12px}.bondBack .tabs button{height:39px}.bondFront .bar h2{font-size:16px}}
+@media(max-width:650px){nav{height:auto;min-height:54px;display:grid;grid-template-columns:1fr auto;grid-template-rows:54px 38px;gap:0}nav .viewTabs{grid-row:2;grid-column:1/3;justify-content:center;margin:0;gap:34px}.viewTabs button{height:38px;font-size:14px}.actions{grid-row:1;grid-column:2}.brand{grid-column:1}.bondFront{height:465px}.bondBack{height:534px}.bondMetrics>div{padding-left:8px;font-size:11px}.bondMetrics b{font-size:15px}.bondMetrics small{font-size:11px}.bondMetrics{margin:9px 9px 0;padding:10px 0}.bondBack .bar{padding:6px 9px;gap:4px}.bondBack .mini{font-size:12px;padding:5px 7px}.bondBack .count,.bondBack .bar .mini svg{display:none}.bondBack .tabs button{height:33px;font-size:13px}.bondBack .tabs{gap:10px}.bondBack .bar .group{gap:4px}.bondBack .filters{padding:9px}.bondBack .filters select{max-width:43%}.fields.triplet{grid-template-columns:1fr 1fr}.setupTabs button{font-size:12px;padding-inline:3px}.planView>div{height:145px}.pairViews{gap:6px}.planView{padding:6px 2px}.options{font-size:13px}.startBond .group{flex-wrap:wrap;justify-content:center}#canvasBond .bondDrawing{padding:4px}#bondScroll td:nth-child(4),#bondScroll th:nth-child(4){display:none}#bondScroll td,#bondScroll th{font-size:11px;max-width:98px}#bondScroll td .dot{margin-right:5px}#bondScroll td.id{font-size:12px}#bondScroll td:first-child,#bondScroll th:first-child{padding-left:8px}#bondScroll td:last-child,#bondScroll th:last-child{padding-right:5px}.bondBack .filters .search{padding-inline:6px}}
+@media(max-width:420px){.bondFront{height:413px}.keyBond{gap:5px 8px;padding:8px 4px}.bondBack .mini{padding:4px 5px}.bondBack .bar{padding:5px 7px}.bondBack .tabs{gap:7px}.bondBack .tabs button{font-size:12px}#bondScroll td:nth-child(6),#bondScroll th:nth-child(6){display:none}.bondFront .bar h2{font-size:14px}.swatch{width:9px;height:9px}.bondMetrics b{font-size:14px}}
+@media(max-width:355px){.bondBack .bar .group{width:100%;justify-content:space-between}.bondBack .tabs{gap:16px}.actions .icon{display:none}.bondMetrics>div{padding-left:5px}.bondMetrics b{font-size:13px}.bondMetrics small{font-size:10px}.bondFront .bar .tag{display:none}}

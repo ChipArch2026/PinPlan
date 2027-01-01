@@ -1,0 +1,220 @@
+{
+  "schema": "pinplan-gds-request/v1",
+  "source": "PP_TEST_domain / main01 synthetic placement and test metal",
+  "top": "PP_RING_domain",
+  "dbu": 0.001,
+  "sha256": "87240b2c85c529983819091829317ea7f45c488ad3c9f97541256fcd457599ed",
+  "layers": [
+    {
+      "name": "M5",
+      "layer": 35,
+      "datatype": 0
+    },
+    {
+      "name": "M6",
+      "layer": 36,
+      "datatype": 40
+    }
+  ],
+  "vias": [
+    {
+      "name": "VIA5",
+      "layer": 55,
+      "datatype": 40,
+      "lower": "M5",
+      "upper": "M6"
+    }
+  ],
+  "points": [
+    {
+      "id": "M00001",
+      "net": "VDD33",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": 871500,
+      "y": -922500
+    },
+    {
+      "id": "M00002",
+      "net": "VDD33",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": 922500,
+      "y": -868500
+    },
+    {
+      "id": "M00028",
+      "net": "VDD33",
+      "terminal": "run2",
+      "layer": "M5",
+      "x": 922500,
+      "y": 270000
+    },
+    {
+      "id": "M00041",
+      "net": "VDD33",
+      "terminal": "run3",
+      "layer": "M5",
+      "x": 922500,
+      "y": 798500
+    },
+    {
+      "id": "M00081",
+      "net": "VDD33",
+      "terminal": "run4",
+      "layer": "M5",
+      "x": -762500,
+      "y": 922500
+    },
+    {
+      "id": "M00007",
+      "net": "VDD33",
+      "terminal": "M00007",
+      "layer": "M6",
+      "x": 906250,
+      "y": -736000
+    },
+    {
+      "id": "M00068",
+      "net": "VDD33",
+      "terminal": "M00068",
+      "layer": "M6",
+      "x": -111250,
+      "y": 906250
+    },
+    {
+      "id": "M00082",
+      "net": "VDD18",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": -871500,
+      "y": 922500
+    },
+    {
+      "id": "M00083",
+      "net": "VDD18",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": -922500,
+      "y": 868500
+    },
+    {
+      "id": "M00110",
+      "net": "VDD18",
+      "terminal": "run2",
+      "layer": "M5",
+      "x": -922500,
+      "y": -231250
+    },
+    {
+      "id": "M00123",
+      "net": "VDD18",
+      "terminal": "run3",
+      "layer": "M5",
+      "x": -922500,
+      "y": -791500
+    },
+    {
+      "id": "M00163",
+      "net": "VDD18",
+      "terminal": "run4",
+      "layer": "M5",
+      "x": 812375,
+      "y": -922500
+    },
+    {
+      "id": "M00102",
+      "net": "VDD18",
+      "terminal": "M00102",
+      "layer": "M6",
+      "x": -906250,
+      "y": 111250
+    },
+    {
+      "id": "M00157",
+      "net": "VDD18",
+      "terminal": "M00157",
+      "layer": "M6",
+      "x": 556250,
+      "y": -906250
+    },
+    {
+      "id": "M00164",
+      "net": "VSS",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": -867500,
+      "y": -841000
+    },
+    {
+      "id": "M00165",
+      "net": "VSS",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": -841000,
+      "y": -867500
+    },
+    {
+      "id": "M00217",
+      "net": "VSS",
+      "terminal": "run2",
+      "layer": "M5",
+      "x": 867500,
+      "y": -388750
+    },
+    {
+      "id": "M00243",
+      "net": "VSS",
+      "terminal": "run3",
+      "layer": "M5",
+      "x": 867500,
+      "y": 811500
+    },
+    {
+      "id": "M00324",
+      "net": "VSS",
+      "terminal": "run4",
+      "layer": "M5",
+      "x": -867500,
+      "y": -802500
+    },
+    {
+      "id": "M00188",
+      "net": "VSS",
+      "terminal": "M00188",
+      "layer": "M6",
+      "x": 111250,
+      "y": -878750
+    },
+    {
+      "id": "M00256",
+      "net": "VSS",
+      "terminal": "M00256",
+      "layer": "M6",
+      "x": 556250,
+      "y": 878750
+    },
+    {
+      "id": "M00274",
+      "net": "VSS",
+      "terminal": "M00274",
+      "layer": "M6",
+      "x": -333750,
+      "y": 878750
+    }
+  ],
+  "isolation": [
+    {
+      "a": "VDD33",
+      "b": "VDD18"
+    },
+    {
+      "a": "VDD33",
+      "b": "VSS"
+    },
+    {
+      "a": "VDD18",
+      "b": "VSS"
+    }
+  ]
+}

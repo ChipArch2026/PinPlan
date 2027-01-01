@@ -1,0 +1,182 @@
+{
+  "schema": "pinplan-gds-probe/v1",
+  "source": "Original synthetic missing fixture",
+  "top": "DEMO",
+  "dbu": 0.001,
+  "sha256": "eb53ef95f02ddaf99381e6a99031110d09055c1f8331d4f65f9ec7beb233bf1e",
+  "fileSha256": "eb53ef95f02ddaf99381e6a99031110d09055c1f8331d4f65f9ec7beb233bf1e",
+  "requestSha256": "3e1763cb0f236c5e1c904710d54ea0b039420352cab57b4c8e969235a27956ef",
+  "engine": "KLayout 0.30.14",
+  "layers": [
+    {
+      "name": "L1",
+      "layer": 201,
+      "datatype": 2,
+      "shapes": 2
+    },
+    {
+      "name": "L2",
+      "layer": 202,
+      "datatype": 2,
+      "shapes": 2
+    }
+  ],
+  "vias": [
+    {
+      "name": "V12",
+      "layer": 203,
+      "datatype": 99,
+      "lower": "L1",
+      "upper": "L2",
+      "shapes": 0
+    }
+  ],
+  "points": [
+    {
+      "id": "A0",
+      "net": "A",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 1265,
+      "y": 560,
+      "component": 1
+    },
+    {
+      "id": "A1",
+      "net": "A",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 1200,
+      "y": 555,
+      "component": 1
+    },
+    {
+      "id": "A2",
+      "net": "A",
+      "terminal": "top",
+      "layer": "L2",
+      "x": 1010,
+      "y": 550,
+      "component": 2
+    },
+    {
+      "id": "B0",
+      "net": "B",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 3265,
+      "y": 560,
+      "component": 3
+    },
+    {
+      "id": "B1",
+      "net": "B",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 3200,
+      "y": 555,
+      "component": 3
+    },
+    {
+      "id": "B2",
+      "net": "B",
+      "terminal": "top",
+      "layer": "L2",
+      "x": 3010,
+      "y": 550,
+      "component": 4
+    }
+  ],
+  "nets": [
+    {
+      "net": "A",
+      "terminals": 2,
+      "points": 3,
+      "missing": 0,
+      "components": [
+        1,
+        2
+      ],
+      "status": "unknown"
+    },
+    {
+      "net": "B",
+      "terminals": 2,
+      "points": 3,
+      "missing": 0,
+      "components": [
+        3,
+        4
+      ],
+      "status": "unknown"
+    }
+  ],
+  "isolation": [
+    {
+      "a": "A",
+      "b": "B",
+      "components": [],
+      "status": "unknown"
+    }
+  ],
+  "components": [
+    {
+      "id": 1,
+      "bbox": [
+        1100,
+        510,
+        1300,
+        610
+      ],
+      "points": 2
+    },
+    {
+      "id": 2,
+      "bbox": [
+        950,
+        535,
+        1150,
+        565
+      ],
+      "points": 1
+    },
+    {
+      "id": 3,
+      "bbox": [
+        3100,
+        510,
+        3300,
+        610
+      ],
+      "points": 2
+    },
+    {
+      "id": 4,
+      "bbox": [
+        2950,
+        535,
+        3150,
+        565
+      ],
+      "points": 1
+    }
+  ],
+  "summary": {
+    "points": 6,
+    "missing": 0,
+    "nets": 2,
+    "connected": 0,
+    "open": 0,
+    "unknown": 2,
+    "isolated": 0,
+    "short": 0,
+    "unchecked": 1,
+    "components": 4
+  },
+  "notes": [
+    "仅观察选定顶层与声明的导体、过孔和坐标。未采样端子与未声明隔离对不在结论内。",
+    "坐标及分量外框为整数 DBU。分量编号仅在本报告内有效，按首次命中排序。未使用文字或网络标签进行短接。",
+    "观察范围内的导通不代表电流裕量、接触质量、工艺符合性或完整 LVS。",
+    "所选顶层无图形的层为 V12。除已观察到的短接外，结论保留为待核。"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "pinplan-exchange-parameters/1",
+  "revision": "1615059b1471bb101675f97c4811a0eec71e1aa5",
+  "basis": "signal",
+  "evidence": "routed",
+  "limitNm": 245830,
+  "holds": []
+}

@@ -1,0 +1,36 @@
+#powerMap{position:relative;display:block}
+#powerMap .powerDrawing{position:absolute;inset:0;padding:12px}
+.powerDrawing [data-a]{cursor:pointer}.powerDrawing [data-a]:hover rect,.powerDrawing [data-a]:focus rect{stroke:#f6c248;stroke-width:3}
+.powerLayout .bondFront,.powerLayout .bondBack{height:clamp(550px,65vh,815px)}
+.powerLayout .bondBack>.bar{padding-block:0}.powerLayout .tabs{gap:20px}
+.powerFoot,.powerBottom,.powerTools,.netPins{display:flex;align-items:center;gap:12px}
+.powerFoot,.powerBottom{padding:10px 16px;justify-content:space-between;border-top:1px solid var(--line)}
+.powerFoot{min-height:62px}.powerFoot .leadID{color:var(--deep);background:var(--mint);padding:7px 10px;border-radius:6px;font:650 16px var(--mono);max-width:90px;overflow:hidden;text-overflow:ellipsis}
+.powerBottom{gap:5px;padding-block:7px}.powerBottom button{font-size:12px}
+.planningBody{flex:1;min-height:0;display:flex;flex-direction:column;overflow:auto;scrollbar-width:thin}
+.powerTools{justify-content:space-between;padding:10px 17px}
+.powerTable{flex:1;min-height:164px;overflow:auto;scrollbar-width:thin;position:relative}
+.powerTable td,.powerTable th{padding-inline:7px}
+.powerTable td:first-child,.powerTable th:first-child{padding-left:17px}
+.powerTable td:last-child,.powerTable th:last-child{padding-right:17px}
+.powerTable td{height:44px;max-width:140px}.powerTable tr[data-a="railSelect"] td{height:42px}
+.railDot{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:8px}
+.ruleDetail{margin:12px 16px 16px;padding:12px 16px 14px;border:1px solid var(--line);border-radius:8px;display:grid;gap:11px;background:#fcfdfd}
+.ruleDetail .bar{padding:0;min-height:24px;border:0}.ruleDetail h3{max-width:75%;font:600 16px var(--mono)}.ruleDetail small,.ruleDetail .mini{font:12px/1.6 "Segoe UI","Microsoft YaHei UI",sans-serif}
+.ruleDetail .bar small{margin-left:7px}.budgetLine{color:#425d60;font-size:13px;border-bottom:1px solid #e4ebea;padding-bottom:10px}
+.netPins{gap:6px;flex-wrap:wrap;max-height:85px;overflow:auto}.netPins small:first-child{min-width:60px}.netPins button{max-width:100%;overflow:hidden;text-overflow:ellipsis;padding:3px 8px;display:inline-block}
+.netPins button.unbound{color:#9e620d;background:#fff8ea;border-color:#ecdab5}
+.spread{margin:16px 16px 2px;display:grid;grid-template-columns:repeat(4,1fr);background:#f4f8f7;border-radius:8px;padding:14px 0}
+.spread>div{padding:0 15px;border-right:1px solid var(--line);min-width:0}.spread>div:last-child{border:0}.spread small{display:block}.distBar{display:flex;height:7px;border-radius:3px;overflow:hidden;margin:8px 0 7px;background:#dce7e5}
+.zoneTag{padding:3px 6px;border-radius:4px;background:#eef2f3;color:var(--sub);font-size:12px}
+.zoneTag.digital{background:var(--mint);color:var(--green)}.zoneTag.analog{background:#f2ecff;color:#7041b3}
+.powerPreview .powerTable{min-height:0;max-height:210px}.powerPreview .powerTable td{height:35px}.powerPreview .powerTable tr{cursor:default}
+.powerPreview .planView svg,.enlargedBond .powerDrawing{width:100%;height:100%}.powerPreview p{font-size:13px}.powerPreview .planView>div{height:clamp(145px,26vh,320px)}
+#ruleReceipt button{margin-top:10px}
+@media(min-width:881px) and (max-width:1150px){.powerLayout .tabs{gap:10px}.powerLayout .tabs button{font-size:13px}.powerLayout th,.powerLayout td{font-size:12px;padding-inline:4px}.powerLayout .id{font-size:12px}.powerLayout .mini{padding:5px 6px}.powerLayout .bondBack>.bar{padding-inline:10px}.powerLayout .spread>div{padding-inline:9px}.powerLayout .bondFront small{font-size:11px}.powerLayout .bar .tag{display:none}.powerLayout .bar .group{gap:4px}.powerLayout .ruleDetail{margin:10px}.powerTable tr[data-a="railSelect"] td{height:42px}}
+@media(min-width:651px) and (max-width:810px){nav .viewTabs{gap:12px;margin-left:10px}.viewTabs button{font-size:13px;padding:0}.brand b{font-size:18px}.actions{gap:6px}.actions button{padding-inline:8px}}
+@media(max-width:880px){.powerLayout .bondFront{height:510px}.powerLayout .bondBack{height:auto;min-height:450px;max-height:720px}.powerLayout .planningBody{flex:auto}.powerLayout .powerTable{max-height:377px;flex:auto}.powerLayout .bondBack>.bar{padding-block:7px}.ruleDetail{margin:12px}.powerLayout .tabs{gap:16px}}
+@media(max-width:650px){nav .viewTabs{gap:20px}.powerLayout .bondFront{height:435px}.powerLayout .bondBack>.bar{flex-wrap:wrap}.powerLayout .bondBack>.bar .group{gap:7px}.powerLayout .powerTable{min-height:120px}.powerTable td,.powerTable th{font-size:12px;padding-inline:5px}.powerTable td:first-child,.powerTable th:first-child{padding-left:10px}.powerTable td:last-child,.powerTable th:last-child{padding-right:9px}.powerTable tr[data-a="railSelect"] td{height:42px}.powerTools,.powerFoot,.powerBottom{padding-inline:10px}.powerBottom small,.powerTools small{font-size:11px}.ruleDetail{margin:9px;padding:10px}.ruleDetail .budgetLine{font-size:12px}.spread{grid-template-columns:1fr 1fr;gap:12px 0}.spread>div:nth-child(2){border:none}.powerLayout .bondBack{max-height:none}.planningBody{overflow:visible}.powerLayout .bondMetrics small{font-size:11px}.powerLayout .tabs button{font-size:14px}.powerLayout .tabs{gap:14px}.powerPreview .planView>div{height:141px}.powerPreview .planView{padding:4px}.powerPreview .powerTable td,.powerPreview .powerTable th{padding-inline:4px;font-size:11px}}
+@media(max-width:505px){.powerLayout .bondBack>.bar .group{width:100%;justify-content:space-between}.powerLayout .bondBack>.bar .mini svg{display:inline}.powerLayout .bondBack>.bar{gap:9px}.powerLayout .tabs{width:100%;justify-content:space-around}.powerLayout .bondFront{height:402px}.powerLayout .keyBond{gap:5px 10px}.powerLayout .bondBack>.bar .mini{padding:5px 10px}.powerTable .railDot{margin-right:4px;width:7px;height:7px}.powerLayout .powerTable th,.powerLayout .powerTable td{font-size:11px;padding-inline:4px}.powerLayout .powerTable td:first-child,.powerLayout .powerTable th:first-child{padding-left:8px}.powerLayout .powerTable td .icon{padding:2px}.powerLayout .powerTable td:last-child,.powerLayout .powerTable th:last-child{padding-right:7px}.powerLayout .bondMetrics b{font-size:14px}.powerLayout .bondMetrics>div{font-size:10px}}
+@media(max-width:345px){.powerLayout .powerTable tr[data-a="railSelect"] td:nth-child(2){display:none}.powerLayout .powerTable:has([data-a="railSelect"]) th:nth-child(2){display:none}}
+@media(max-width:375px){.powerLayout .bondFront{height:370px}.powerLayout .bondFront .bar .group small{display:none}.powerLayout .bondMetrics>div{padding-left:5px}.powerLayout .bondMetrics small{font-size:10px}.powerLayout .keyBond{font-size:10px}}

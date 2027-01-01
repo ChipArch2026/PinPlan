@@ -1,0 +1,237 @@
+{
+  "schema": "pinplan-capabilities/v1",
+  "records": [
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "scope": "pad",
+      "field": "kind",
+      "value": "io",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_gpiov2/definition.json",
+      "ref": "description"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "scope": "pad",
+      "field": "direction",
+      "value": "inout",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_gpiov2/definition.json",
+      "ref": "ports.PAD"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "scope": "internal-pin",
+      "field": "dataPath",
+      "value": "OUT 是单元输入，IN 是单元输出。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_gpiov2/definition.json",
+      "ref": "ports.OUT and ports.IN"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "scope": "operating-condition",
+      "field": "supplyRange",
+      "value": "IP 供电范围 1.71 至 5.5 V。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L34"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "scope": "configuration",
+      "field": "receiveVoltage",
+      "value": "可选 1.8 V 接收模式，不能据此指定整个 PAD 的标称电压。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L26, L50, L147"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "scope": "operating-condition",
+      "field": "sourceCurrent",
+      "value": "3 V 范围的拉电流能力为 4 mA。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L254-L257, L289"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "scope": "operating-condition",
+      "field": "sinkCurrent",
+      "value": "VDDIO ≥ 1.71 V 时灌电流能力为 4 mA。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L254-L260, L290"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "scope": "configuration",
+      "field": "driveModes",
+      "value": "DM[2:0] 对应八种工作模式，不能折算为可选 mA 档位。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L297-L346"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpiov2",
+      "scope": "note",
+      "field": "protocol",
+      "value": "手册标注 I2C compatible，保留与 compliant 的区别。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L41-L42"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "pad",
+      "field": "kind",
+      "value": "io",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_gpio_ovtv2/definition.json",
+      "ref": "description"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "pad",
+      "field": "direction",
+      "value": "inout",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_gpio_ovtv2/definition.json",
+      "ref": "ports.PAD"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "internal-pin",
+      "field": "dataPath",
+      "value": "OUT 是单元输入，IN 是单元输出。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_gpio_ovtv2/definition.json",
+      "ref": "ports.OUT and ports.IN"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "operating-condition",
+      "field": "supplyRange",
+      "value": "IP 供电范围 1.71 至 5.5 V。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L34"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "configuration",
+      "field": "receiveVoltage",
+      "value": "可选 1.8 V 接收模式，不能据此指定整个 PAD 的标称电压。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L26, L50, L147"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "operating-condition",
+      "field": "sourceCurrent",
+      "value": "3 V 范围的拉电流能力为 4 mA。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L254-L257, L289"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "operating-condition",
+      "field": "sinkCurrent",
+      "value": "VDDIO ≥ 1.71 V 时灌电流能力为 10 mA。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L254-L260, L290"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "configuration",
+      "field": "driveModes",
+      "value": "DM[2:0] 对应八种工作模式，不能折算为可选 mA 档位。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L297-L346"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "pad",
+      "field": "standards",
+      "value": "I2C",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L28, L41, L755-L769"
+    },
+    {
+      "cell": "sky130_fd_io__top_gpio_ovtv2",
+      "scope": "note",
+      "field": "cornerRestriction",
+      "value": "该型号不能放在裸片角部。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst",
+      "ref": "L773"
+    },
+    {
+      "cell": "sky130_fd_io__top_ground_hvc_wpad",
+      "scope": "pad",
+      "field": "kind",
+      "value": "ground",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_ground_hvc_wpad/definition.json",
+      "ref": "description"
+    },
+    {
+      "cell": "sky130_fd_io__top_ground_hvc_wpad",
+      "scope": "note",
+      "field": "rail",
+      "value": "资料未指定此项目的标称轨电压。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_ground_hvc_wpad/definition.json",
+      "ref": "description and ports"
+    },
+    {
+      "cell": "sky130_fd_io__top_ground_lvc_wpad",
+      "scope": "pad",
+      "field": "kind",
+      "value": "ground",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_ground_lvc_wpad/definition.json",
+      "ref": "description"
+    },
+    {
+      "cell": "sky130_fd_io__top_ground_lvc_wpad",
+      "scope": "note",
+      "field": "rail",
+      "value": "资料未指定此项目的标称轨电压。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_ground_lvc_wpad/definition.json",
+      "ref": "description and ports"
+    },
+    {
+      "cell": "sky130_fd_io__top_power_hvc_wpad",
+      "scope": "pad",
+      "field": "kind",
+      "value": "power",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_power_hvc_wpad/definition.json",
+      "ref": "description"
+    },
+    {
+      "cell": "sky130_fd_io__top_power_hvc_wpad",
+      "scope": "note",
+      "field": "rail",
+      "value": "资料未指定此项目的标称轨电压。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_power_hvc_wpad/definition.json",
+      "ref": "description and ports"
+    },
+    {
+      "cell": "sky130_fd_io__top_power_lvc_wpad",
+      "scope": "pad",
+      "field": "kind",
+      "value": "power",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_power_lvc_wpad/definition.json",
+      "ref": "description"
+    },
+    {
+      "cell": "sky130_fd_io__top_power_lvc_wpad",
+      "scope": "note",
+      "field": "rail",
+      "value": "资料未指定此项目的标称轨电压。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_power_lvc_wpad/definition.json",
+      "ref": "description and ports"
+    },
+    {
+      "cell": "sky130_fd_io__top_xres4v2",
+      "scope": "note",
+      "field": "physicalMismatch",
+      "value": "本地 12 个引脚，上游 25 个。本地缺少 PAD，禁止按同名外框套用能力。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_xres4v2/sky130_fd_io__top_xres4v2.lef",
+      "ref": "PIN list vs local LEF"
+    },
+    {
+      "cell": "sky130_fd_io__top_xres4v2",
+      "scope": "note",
+      "field": "application",
+      "value": "复位滤波输入，功能模型的 PAD 声明为 inout。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/cells/top_xres4v2/definition.json",
+      "ref": "description and ports.PAD"
+    }
+  ]
+}

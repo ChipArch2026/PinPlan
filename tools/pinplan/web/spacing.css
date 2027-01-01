@@ -1,0 +1,62 @@
+.spBody{display:grid;grid-template-columns:minmax(0,51%) minmax(0,1fr)}
+.spLeft,.spReadings{min-width:0;padding:16px 21px 12px}
+.spLeft{border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.spLeft .dualArt{height:clamp(218px,27vh,300px)}
+.spCaption,.spChooser,.spRule,.spFoot,#spCount{display:flex;align-items:center;gap:6px 15px;flex-wrap:wrap}
+.spCaption{padding-top:10px;font-size:12px;color:#516c71;justify-content:center}
+.spCaption i{display:inline-block;background:#087965;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.spCaption span:nth-child(2) i{background:#3974a0}
+.spReadings{display:flex;flex-direction:column;justify-content:space-evenly;gap:12px;font-size:13px;font-variant-numeric:tabular-nums;color:#536d71}
+.spChooser{gap:6px 10px}.spChooser label{font-weight:600;color:var(--ink)}#spPeer{max-width:160px;margin-left:6px;font-weight:600}
+.spChooser .mini,.spRule .mini{padding:3px 0;max-width:100%;overflow-wrap:anywhere;white-space:normal}
+.spChooser>span,.spRule button{margin-left:auto}
+.spAdded{background:#ffefeb;color:#b43d34;font-weight:600;border-radius:5px;padding:4px 8px;font-size:12px}
+.spGrid{display:grid;grid-template-columns:minmax(0,1.15fr) repeat(2,minmax(0,1fr));align-items:stretch}
+.spGrid>*{display:flex;align-items:center;justify-content:flex-end;min-width:0;padding:8px 12px;overflow-wrap:anywhere}
+.spGrid>span{padding-left:0;justify-content:flex-start}.spGrid>:nth-child(3n){background:#f1f8f6}
+.spGrid>:nth-child(n+4){border-top:1px solid #e3ebe9}
+.spGrid b,.spRule b{color:var(--ink);font-weight:600;font-size:16px}.spGrid b.good{color:#087965}
+.spGrid b.error{color:#bf4136;background:#fff0eb}.spGrid b.unknown{color:#956419}
+.spRule b{font-size:14px}.spFoot{font-size:12px;color:#60787a;justify-content:space-between}
+.spSource{display:grid;gap:5px;font-size:13px}.spSource input{width:100%}
+#spScroll{height:clamp(232px,30vh,390px);overflow:auto;scrollbar-width:thin;scrollbar-color:#bdcecb transparent}
+#spScroll td,#spScroll th{height:36px;text-align:right;font-variant-numeric:tabular-nums;max-width:146px}
+#spScroll tr>:nth-child(-n+2){text-align:left}
+#spScroll td:nth-child(3),#spScroll td:nth-last-child(5),#spScroll td:nth-last-child(3){border-left:1px solid #e6eceb}
+#spScroll tr:focus-visible{outline-offset:-2px}
+#spPages{min-height:40px;padding-block:4px;font-size:12px;color:#516c71;gap:5px 12px;flex-wrap:wrap}
+#spCount{gap:6px}.spLayout .dualEmpty{flex-wrap:wrap}
+@media(min-width:881px) and (max-width:1190px){
+ .spLeft,.spReadings{padding:12px}.spReadings{font-size:12px}.spGrid>*{padding-right:7px}.spGrid b{font-size:15px}
+ .spCaption{gap:5px 10px}.spChooser{gap:6px}.spChooser .mini{font-size:12px}#spPeer{max-width:120px}
+}
+@media(max-width:1190px){#spScroll td,#spScroll th{font-size:12px;padding-inline:5px}}
+@media(max-width:1030px){#spScroll:not(.asPairs) tr>:nth-child(2){display:none}}
+@media(max-width:880px){
+ .spBody{grid-template-columns:minmax(0,1fr)}.spLeft{padding:10px 12px;border:0;border-bottom:1px solid var(--line)}
+ .spLeft .dualArt{height:clamp(130px,39vw,244px)}.spReadings{padding:12px 15px}
+ #spScroll:not(.asPairs) tr>:nth-child(4),#spScroll.asPairs tr>:nth-child(3){display:none}
+}
+@media(max-width:730px){
+ #spScroll tr>:nth-last-child(5),#spScroll.asPairs tr>:nth-child(4){display:none}
+ #spScroll th{white-space:normal;line-height:1.3}#spPages .group>span{display:none}
+}
+@media(max-width:600px){
+ #spScroll:not(.asPairs) tr>:nth-child(3){display:none}
+ .spCaption{gap:4px 10px;font-size:11px;padding-top:6px}.spLeft{padding:8px}
+ .spReadings{font-size:12px;padding:10px;gap:8px}.spGrid>*{padding:6px}.spGrid>span{padding-left:0}
+ .spGrid b{font-size:14px}.spFoot,.spRule{gap:5px 10px}
+ #spPages{font-size:11px;gap:4px 6px}#spPages .mini{font-size:11px;padding:3px}
+ .spChooser{gap:4px 6px}.spChooser .mini,.spAdded{font-size:11px}.spChooser svg{display:none}
+ #spPeer{max-width:112px;font-size:12px;padding-left:4px;margin-left:2px}
+}
+@media(max-width:460px){
+ #spScroll tr>:nth-last-child(3){display:none}
+ #spScroll td,#spScroll th{font-size:11px;padding-inline:3px}
+ #spScroll .pill{padding:2px 4px;font-size:11px}#spScroll .id .dot{display:none}
+ .spGrid>*{padding-right:3px}.spLayout .dualTotals{flex-wrap:wrap}
+}
+@media(max-width:370px){
+ .spGrid{font-size:11px}.spGrid b{font-size:13px}.spGrid>*{padding-inline:1px}
+ .spCaption span:last-child{display:none}.spChooser>span{margin-left:0}
+}

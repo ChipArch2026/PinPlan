@@ -1,0 +1,35 @@
+.regionStripe{border:1px solid #bf594d;background:repeating-linear-gradient(120deg,#ffe2dd 0 3px,#c85d56 3px 4px)}
+.landValues.regionValues{grid-template-columns:1fr 1fr 1.12fr}
+.regionValues>div{min-width:0;flex-wrap:wrap}
+.regionGrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:26px}
+.regionGrid p{font-size:13px;margin-top:12px}
+#regionFigure{background:#f6faf9;border-radius:10px;border:1px solid #deebe8;aspect-ratio:560/330}
+#regionStats{min-height:78px;margin-top:8px;overflow-wrap:anywhere;font-size:13px}
+#regionStats:empty{display:none}
+.regionModal [hidden],.regionTables [hidden]{display:none}
+.regionModal #regionForm>*+*{margin-top:11px}
+.regionModal #regionForm small{align-self:end;display:block;line-height:1.55}
+.regionModal #regionForm label{overflow-wrap:anywhere}
+.regionModal textarea{white-space:pre-wrap;min-height:62px;resize:vertical;overflow-wrap:anywhere;font-weight:400}
+.regionHole{display:grid;grid-template-columns:minmax(72px,.8fr) minmax(0,2fr) auto;gap:10px;align-items:start}
+.regionHole+.regionHole{margin-top:10px}.regionHole button{margin-top:24px;padding-inline:0}
+#regionHoles{max-height:230px;overflow:auto}#regionHoles:empty{display:none}
+.regionTables .tabs{height:38px;flex-wrap:wrap}.regionTables .bar{flex-wrap:wrap}.regionTables textarea{display:block}
+.regionTables small{display:block;overflow-wrap:anywhere}
+.landButtons .group{flex-wrap:wrap}
+@media(min-width:881px) and (max-width:1070px),(max-width:460px){
+ .regionValues>div{display:block;line-height:1.2;padding:4px 7px}.regionValues small,.regionValues b{display:block}
+ .regionValues small{margin-bottom:3px}.landButtons{gap:4px}.landButtons .group{gap:4px}
+ .landLayout .bar .group{gap:4px}.landLayout .bar .mini{padding-inline:6px}
+}
+@media(max-width:810px){
+ .regionGrid{grid-template-columns:minmax(0,1fr);gap:14px}
+ #regionFigure{max-width:410px;margin:auto}
+}
+@media(max-width:410px){
+ .regionHole{grid-template-columns:1fr auto}.regionHole .field:nth-child(2){grid-column:1/-1;grid-row:2}
+ .landLayout .bondBack>.bar h2>svg,.landLayout .bondBack>.bar .mini svg{display:none}
+ .landLayout .bondBack>.bar .mini{padding-inline:4px;font-size:12px}
+ .landLayout .bondBack>.bar{gap:4px}.landLayout .bondFront{height:532px}
+ .regionTables .foot .group{gap:4px}.regionTables .foot button{padding-inline:6px}
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "pinplan-domains/1",
+  "tracks": [
+    {
+      "id": "P",
+      "width": 4,
+      "offset": 45,
+      "gap": 6,
+      "regions": [
+        {
+          "net": "VDD18",
+          "start": "PP_CORNER_NW"
+        },
+        {
+          "net": "VDD33",
+          "start": "PP_CORNER_SE"
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "width": 4,
+      "offset": 100,
+      "gap": 0,
+      "regions": [
+        {
+          "net": "VSS",
+          "start": "PP_CORNER_SW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+id,kind,xMin,xMax,yMin,yMax,zMin,zMax,minGap,source
+CAV,cavity,-1710,1710,-1710,1710,-60,,20,合成封装剖面 Rev A
+LID,lid,,,,,,294,12,合成封装剖面 Rev A
+K17,keepout,1350,1400,-1210,-1160,234,272,8,合成封装剖面 Rev A

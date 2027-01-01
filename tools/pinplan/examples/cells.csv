@@ -1,0 +1,8 @@
+cell,kind,direction,voltage,standards,maxDrive,width,depth
+DIO18,io,inout,1.8,LVCMOS18,12,105,155
+SUP18,power,,1.8,,,105,155
+GND0,ground,,0,,,105,155
+CLK18,clock,input,1.8,LVCMOS18,,105,155
+SUP33,power,,3.3,,,105,155
+DIO33,io,inout,3.3,LVCMOS33,12,105,155
+ANA33,analog,input,3.3,,,105,155

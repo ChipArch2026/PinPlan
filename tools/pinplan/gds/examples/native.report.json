@@ -1,0 +1,335 @@
+{
+  "schema": "pinplan-gds-probe/v1",
+  "source": "PP_TEST_domain / main01 synthetic placement and test metal",
+  "top": "PP_RING_domain",
+  "dbu": 0.001,
+  "sha256": "87240b2c85c529983819091829317ea7f45c488ad3c9f97541256fcd457599ed",
+  "fileSha256": "87240b2c85c529983819091829317ea7f45c488ad3c9f97541256fcd457599ed",
+  "requestSha256": "8a188fd8931f861d565ac2a346f4c7fd84aa987e6100a0a247e8b803b2a6fab7",
+  "engine": "KLayout 0.30.14",
+  "layers": [
+    {
+      "name": "M5",
+      "layer": 35,
+      "datatype": 0,
+      "shapes": 310
+    },
+    {
+      "name": "M6",
+      "layer": 36,
+      "datatype": 40,
+      "shapes": 7
+    }
+  ],
+  "vias": [
+    {
+      "name": "VIA5",
+      "layer": 55,
+      "datatype": 40,
+      "lower": "M5",
+      "upper": "M6",
+      "shapes": 7
+    }
+  ],
+  "points": [
+    {
+      "id": "M00001",
+      "net": "VDD33",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": 871500,
+      "y": -922500,
+      "component": 1
+    },
+    {
+      "id": "M00002",
+      "net": "VDD33",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": 922500,
+      "y": -868500,
+      "component": 1
+    },
+    {
+      "id": "M00028",
+      "net": "VDD33",
+      "terminal": "run2",
+      "layer": "M5",
+      "x": 922500,
+      "y": 270000,
+      "component": 1
+    },
+    {
+      "id": "M00041",
+      "net": "VDD33",
+      "terminal": "run3",
+      "layer": "M5",
+      "x": 922500,
+      "y": 798500,
+      "component": 1
+    },
+    {
+      "id": "M00081",
+      "net": "VDD33",
+      "terminal": "run4",
+      "layer": "M5",
+      "x": -762500,
+      "y": 922500,
+      "component": 1
+    },
+    {
+      "id": "M00007",
+      "net": "VDD33",
+      "terminal": "M00007",
+      "layer": "M6",
+      "x": 906250,
+      "y": -736000,
+      "component": 1
+    },
+    {
+      "id": "M00068",
+      "net": "VDD33",
+      "terminal": "M00068",
+      "layer": "M6",
+      "x": -111250,
+      "y": 906250,
+      "component": 1
+    },
+    {
+      "id": "M00082",
+      "net": "VDD18",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": -871500,
+      "y": 922500,
+      "component": 2
+    },
+    {
+      "id": "M00083",
+      "net": "VDD18",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": -922500,
+      "y": 868500,
+      "component": 2
+    },
+    {
+      "id": "M00110",
+      "net": "VDD18",
+      "terminal": "run2",
+      "layer": "M5",
+      "x": -922500,
+      "y": -231250,
+      "component": 2
+    },
+    {
+      "id": "M00123",
+      "net": "VDD18",
+      "terminal": "run3",
+      "layer": "M5",
+      "x": -922500,
+      "y": -791500,
+      "component": 2
+    },
+    {
+      "id": "M00163",
+      "net": "VDD18",
+      "terminal": "run4",
+      "layer": "M5",
+      "x": 812375,
+      "y": -922500,
+      "component": 2
+    },
+    {
+      "id": "M00102",
+      "net": "VDD18",
+      "terminal": "M00102",
+      "layer": "M6",
+      "x": -906250,
+      "y": 111250,
+      "component": 2
+    },
+    {
+      "id": "M00157",
+      "net": "VDD18",
+      "terminal": "M00157",
+      "layer": "M6",
+      "x": 556250,
+      "y": -906250,
+      "component": 2
+    },
+    {
+      "id": "M00164",
+      "net": "VSS",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": -867500,
+      "y": -841000,
+      "component": 3
+    },
+    {
+      "id": "M00165",
+      "net": "VSS",
+      "terminal": "run1",
+      "layer": "M5",
+      "x": -841000,
+      "y": -867500,
+      "component": 3
+    },
+    {
+      "id": "M00217",
+      "net": "VSS",
+      "terminal": "run2",
+      "layer": "M5",
+      "x": 867500,
+      "y": -388750,
+      "component": 3
+    },
+    {
+      "id": "M00243",
+      "net": "VSS",
+      "terminal": "run3",
+      "layer": "M5",
+      "x": 867500,
+      "y": 811500,
+      "component": 3
+    },
+    {
+      "id": "M00324",
+      "net": "VSS",
+      "terminal": "run4",
+      "layer": "M5",
+      "x": -867500,
+      "y": -802500,
+      "component": 3
+    },
+    {
+      "id": "M00188",
+      "net": "VSS",
+      "terminal": "M00188",
+      "layer": "M6",
+      "x": 111250,
+      "y": -878750,
+      "component": 3
+    },
+    {
+      "id": "M00256",
+      "net": "VSS",
+      "terminal": "M00256",
+      "layer": "M6",
+      "x": 556250,
+      "y": 878750,
+      "component": 3
+    },
+    {
+      "id": "M00274",
+      "net": "VSS",
+      "terminal": "M00274",
+      "layer": "M6",
+      "x": -333750,
+      "y": 878750,
+      "component": 3
+    }
+  ],
+  "nets": [
+    {
+      "net": "VDD33",
+      "terminals": 6,
+      "points": 7,
+      "missing": 0,
+      "components": [
+        1
+      ],
+      "status": "connected"
+    },
+    {
+      "net": "VDD18",
+      "terminals": 6,
+      "points": 7,
+      "missing": 0,
+      "components": [
+        2
+      ],
+      "status": "connected"
+    },
+    {
+      "net": "VSS",
+      "terminals": 7,
+      "points": 8,
+      "missing": 0,
+      "components": [
+        3
+      ],
+      "status": "connected"
+    }
+  ],
+  "isolation": [
+    {
+      "a": "VDD33",
+      "b": "VDD18",
+      "components": [],
+      "status": "isolated"
+    },
+    {
+      "a": "VDD33",
+      "b": "VSS",
+      "components": [],
+      "status": "isolated"
+    },
+    {
+      "a": "VDD18",
+      "b": "VSS",
+      "components": [],
+      "status": "isolated"
+    }
+  ],
+  "components": [
+    {
+      "id": 1,
+      "bbox": [
+        -812500,
+        -924500,
+        924500,
+        924500
+      ],
+      "points": 7
+    },
+    {
+      "id": 2,
+      "bbox": [
+        -924500,
+        -924500,
+        812500,
+        924500
+      ],
+      "points": 7
+    },
+    {
+      "id": 3,
+      "bbox": [
+        -869500,
+        -892000,
+        869500,
+        892000
+      ],
+      "points": 8
+    }
+  ],
+  "summary": {
+    "points": 22,
+    "missing": 0,
+    "nets": 3,
+    "connected": 3,
+    "open": 0,
+    "unknown": 0,
+    "isolated": 3,
+    "short": 0,
+    "unchecked": 0,
+    "components": 3
+  },
+  "notes": [
+    "仅观察选定顶层与声明的导体、过孔和坐标。未采样端子与未声明隔离对不在结论内。",
+    "坐标及分量外框为整数 DBU。分量编号仅在本报告内有效，按首次命中排序。未使用文字或网络标签进行短接。",
+    "观察范围内的导通不代表电流裕量、接触质量、工艺符合性或完整 LVS。"
+  ]
+}

@@ -1,0 +1,42 @@
+#tolSummary,.tolToggle{display:flex;align-items:center}
+#tolSummary{flex-wrap:wrap;gap:6px 16px;padding:8px 18px;font-size:13px;border-bottom:1px solid var(--line);background:#f8fbfa;color:#546c70}
+#tolSummary .group{margin-left:auto;min-width:0}
+.tolSource{max-width:180px;font-size:12px}
+.tolToggle{padding:3px;gap:2px;background:#e6efed;border-radius:8px}
+.tolToggle .mini{padding:5px 11px;background:transparent;color:#486468;border:0;box-shadow:none;font-weight:500;gap:7px;line-height:1.45}
+.tolToggle .mini[aria-pressed=true]{background:white;color:#0a715f;box-shadow:0 1px 3px #1c494a30}
+.tolToggle .mini:hover{color:#057261;background:#fafdfb}
+.tolToggle b,.tolDelta b{font-variant-numeric:tabular-nums}
+.dualForm>label:has(#tol-source){display:grid;gap:6px;margin-top:12px;font-weight:550}
+.tolRing{border:2px dashed #6747a9;background:#eee7fb;border-radius:50%}
+.withTol .dualDiagram{grid-template-columns:minmax(0,1fr) minmax(222px,40%);gap:16px}
+.tolReadings{display:flex;flex-direction:column;justify-content:center;gap:10px}
+.tolGrid{display:grid;grid-template-columns:1.03fr 1fr 1fr;align-items:stretch;color:#556e73;font-size:13px}
+.tolGrid>*{display:flex;align-items:center;padding:7px 0;min-width:0;overflow-wrap:anywhere;line-height:1.4;border-bottom:1px solid #e6eeed}
+.tolGrid b,.tolGrid strong{justify-content:center;text-align:center;padding-inline:2px;font-variant-numeric:tabular-nums}
+.tolGrid strong{font-size:12px;font-weight:550}
+.tolGrid b{font-size:15px;color:var(--ink);font-weight:600}
+.tolGrid.worst>:nth-child(3n),.tolGrid.nominal>:nth-child(3n+2){background:#eef7f4}
+.tolGrid .error{color:#c44238}.tolGrid .good{color:#107563}.tolGrid .unknown{color:#996115}
+.tolLimit{font-size:12px;color:#516c71}
+.withTol .dualToolbar{flex-wrap:wrap;gap:8px}.withTol .dualToolbar .group{margin-left:auto}
+@media(min-width:881px) and (max-width:1190px){
+ .withTol .dualDiagram{grid-template-columns:minmax(0,1fr) 193px;gap:9px}
+ .tolGrid{font-size:12px}.tolGrid b{font-size:13px}
+ .tolLimit{font-size:11px}.tolSource{max-width:120px}
+}
+@media(max-width:880px){
+ #tolSummary{padding:7px 12px;gap:6px 10px}.tolSource{display:none}
+}
+@media(max-width:600px){
+ .withTol .dualDiagram{grid-template-columns:minmax(0,1fr);gap:4px}
+ .tolGrid>*{padding-block:3px}.tolGrid b{font-size:14px}.tolReadings{gap:5px}
+ .tolToggle .mini{font-size:12px;padding:4px 8px;gap:5px}
+ .tolDelta{font-size:12px}.tolToggle{margin-right:auto}
+ #tolSummary{padding-inline:8px}.tolSource{display:inline;max-width:110px}
+ #tolSummary .group{gap:5px}#tolSummary .group .mini{font-size:12px;padding:4px 7px}
+}
+@media(max-width:435px){
+ #tolSummary{justify-content:space-between}.tolToggle{justify-content:center;width:100%}.tolToggle .mini{flex:1;justify-content:center}
+ .tolSource{display:none}#tolSummary .group .mini svg{display:none}
+}

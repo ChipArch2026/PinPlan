@@ -1,0 +1,207 @@
+{
+  "schema": "pinplan-binding/1",
+  "project": "Bridge_Binding32",
+  "source": "PP_DEMO 合成转接板 · B 版",
+  "scope": "all",
+  "rows": [
+    {
+      "port": "reset_n",
+      "pins": [
+        "1"
+      ]
+    },
+    {
+      "port": "test_en",
+      "pins": [
+        "2"
+      ]
+    },
+    {
+      "port": "irq",
+      "pins": [
+        "3"
+      ]
+    },
+    {
+      "port": "din[0]",
+      "pins": [
+        "5"
+      ]
+    },
+    {
+      "port": "din[1]",
+      "pins": [
+        "6"
+      ]
+    },
+    {
+      "port": "din[2]",
+      "pins": [
+        "7"
+      ]
+    },
+    {
+      "port": "din[3]",
+      "pins": [
+        "8"
+      ]
+    },
+    {
+      "port": "din[4]",
+      "pins": [
+        "9"
+      ]
+    },
+    {
+      "port": "din[5]",
+      "pins": [
+        "10"
+      ]
+    },
+    {
+      "port": "din[6]",
+      "pins": [
+        "11"
+      ]
+    },
+    {
+      "port": "din[7]",
+      "pins": [
+        "12"
+      ]
+    },
+    {
+      "port": "dout[0]",
+      "pins": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ]
+    },
+    {
+      "port": "dout[1]",
+      "pins": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ]
+    },
+    {
+      "port": "dout[2]",
+      "pins": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "maxDistanceUm": 490
+    },
+    {
+      "port": "dout[3]",
+      "pins": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ]
+    },
+    {
+      "port": "dout[4]",
+      "pins": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    },
+    {
+      "port": "dout[5]",
+      "pins": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    },
+    {
+      "port": "dout[6]",
+      "pins": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    },
+    {
+      "port": "dout[7]",
+      "pins": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    },
+    {
+      "port": "clk_in",
+      "pins": [
+        "14"
+      ]
+    },
+    {
+      "port": "ain_p",
+      "pins": [
+        "27"
+      ]
+    },
+    {
+      "port": "ain_n",
+      "pins": [
+        "28"
+      ]
+    },
+    {
+      "port": "VDD18",
+      "pins": [
+        "4"
+      ]
+    },
+    {
+      "port": "VDD33",
+      "pins": [
+        "17"
+      ]
+    },
+    {
+      "port": "VSS1",
+      "pins": [
+        "13"
+      ]
+    },
+    {
+      "port": "VSS2",
+      "pins": [
+        "26"
+      ]
+    },
+    {
+      "port": "VDD18_B",
+      "pins": [
+        "15"
+      ]
+    },
+    {
+      "port": "VDD33_B",
+      "pins": [
+        "29"
+      ]
+    },
+    {
+      "port": "VSS3",
+      "pins": [
+        "30"
+      ]
+    }
+  ]
+}

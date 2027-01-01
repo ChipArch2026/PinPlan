@@ -1,0 +1,776 @@
+{
+  "revision": "1615059b1471bb101675f97c4811a0eec71e1aa5",
+  "oas": "fa75ad4524963126053c7f8cd7440e98dfc3bfbcf344fb93de5008ec9d79c98b",
+  "controller": "BF_gpio_control_block",
+  "runtime": "0.30.14",
+  "units": "nm",
+  "probes": 875,
+  "ports": 426,
+  "observedComponents": 169,
+  "mergedPolygons": 1951,
+  "cuts": 5836,
+  "partialFaces": 0,
+  "rows": [
+    {
+      "bit": 0,
+      "entry": [
+        69,
+        4830,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout28"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout28"
+      ],
+      "or2": "_068_",
+      "nand2b": "_069_",
+      "dfbbn": "_106_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_1__f_serial_load",
+        "_058__1"
+      ]
+    },
+    {
+      "bit": 1,
+      "entry": [
+        69,
+        7130,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout26"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout26"
+      ],
+      "or2": "_080_",
+      "nand2b": "_081_",
+      "dfbbn": "_112_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_1__f_serial_load",
+        "_099__7"
+      ]
+    },
+    {
+      "bit": 2,
+      "entry": [
+        69,
+        9430,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout26",
+        "fanout25"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout26",
+        "fanout25"
+      ],
+      "or2": "_070_",
+      "nand2b": "_071_",
+      "dfbbn": "_107_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_1__f_serial_load",
+        "_094__2"
+      ],
+      "buffer": "output13",
+      "output": "pad_gpio_holdover",
+      "exit": [
+        70,
+        120000,
+        24820
+      ]
+    },
+    {
+      "bit": 3,
+      "entry": [
+        69,
+        11730,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout26",
+        "fanout25"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout26",
+        "fanout25"
+      ],
+      "or2": "_076_",
+      "nand2b": "_077_",
+      "dfbbn": "_110_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_1__f_serial_load",
+        "_097__5"
+      ],
+      "buffer": "output15",
+      "output": "pad_gpio_inenb",
+      "exit": [
+        70,
+        120000,
+        30940
+      ]
+    },
+    {
+      "bit": 4,
+      "entry": [
+        69,
+        14030,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout24",
+        "fanout23"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout24",
+        "fanout23"
+      ],
+      "or2": "_078_",
+      "nand2b": "_079_",
+      "dfbbn": "_111_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_0__f_serial_load",
+        "_098__6"
+      ],
+      "buffer": "output14",
+      "output": "pad_gpio_ib_mode_sel",
+      "exit": [
+        70,
+        120000,
+        26860
+      ]
+    },
+    {
+      "bit": 5,
+      "entry": [
+        69,
+        16330,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout24",
+        "fanout23"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout24",
+        "fanout23"
+      ],
+      "or2": "_088_",
+      "nand2b": "_089_",
+      "dfbbn": "_116_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_0__f_serial_load",
+        "_103__11"
+      ],
+      "buffer": "output7",
+      "output": "pad_gpio_ana_en",
+      "exit": [
+        70,
+        120000,
+        12580
+      ]
+    },
+    {
+      "bit": 6,
+      "entry": [
+        69,
+        18630,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout24"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout24",
+        "fanout23"
+      ],
+      "or2": "_090_",
+      "nand2b": "_091_",
+      "dfbbn": "_117_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_0__f_serial_load",
+        "_104__12"
+      ],
+      "buffer": "output9",
+      "output": "pad_gpio_ana_sel",
+      "exit": [
+        70,
+        120000,
+        16660
+      ]
+    },
+    {
+      "bit": 7,
+      "entry": [
+        69,
+        20930,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout24"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout24"
+      ],
+      "or2": "_092_",
+      "nand2b": "_093_",
+      "dfbbn": "_118_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_0__f_serial_load",
+        "_105__13"
+      ],
+      "buffer": "output8",
+      "output": "pad_gpio_ana_pol",
+      "exit": [
+        70,
+        120000,
+        14620
+      ]
+    },
+    {
+      "bit": 8,
+      "entry": [
+        69,
+        23230,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout27"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout27"
+      ],
+      "or2": "_072_",
+      "nand2b": "_073_",
+      "dfbbn": "_108_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_0__f_serial_load",
+        "_095__3"
+      ],
+      "buffer": "output18",
+      "output": "pad_gpio_slow_sel",
+      "exit": [
+        70,
+        120000,
+        37060
+      ]
+    },
+    {
+      "bit": 9,
+      "entry": [
+        69,
+        25530,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout27"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout27"
+      ],
+      "or2": "_074_",
+      "nand2b": "_075_",
+      "dfbbn": "_109_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_1__f_serial_load",
+        "_096__4"
+      ],
+      "buffer": "output19",
+      "output": "pad_gpio_vtrip_sel",
+      "exit": [
+        70,
+        120000,
+        39100
+      ]
+    },
+    {
+      "bit": 10,
+      "entry": [
+        69,
+        27830,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout27"
+      ],
+      "or2": "_082_",
+      "nand2b": "_083_",
+      "dfbbn": "_113_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_0__f_serial_load",
+        "_100__8"
+      ],
+      "buffer": "output10",
+      "output": "pad_gpio_dm[0]",
+      "exit": [
+        70,
+        120000,
+        18700
+      ]
+    },
+    {
+      "bit": 11,
+      "entry": [
+        69,
+        30130,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout28"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout28"
+      ],
+      "or2": "_084_",
+      "nand2b": "_085_",
+      "dfbbn": "_114_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_1__f_serial_load",
+        "_101__9"
+      ],
+      "buffer": "output11",
+      "output": "pad_gpio_dm[1]",
+      "exit": [
+        70,
+        120000,
+        20740
+      ]
+    },
+    {
+      "bit": 12,
+      "entry": [
+        69,
+        32430,
+        63000
+      ],
+      "resetBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout28"
+      ],
+      "setBuffer": [
+        "input4",
+        "fanout31",
+        "fanout30",
+        "fanout29"
+      ],
+      "or2": "_086_",
+      "nand2b": "_087_",
+      "dfbbn": "_115_",
+      "load": [
+        "clkbuf_0_serial_load",
+        "clkbuf_1_1__f_serial_load",
+        "_102__10"
+      ],
+      "buffer": "output12",
+      "output": "pad_gpio_dm[2]",
+      "exit": [
+        70,
+        120000,
+        22780
+      ]
+    }
+  ],
+  "oe": {
+    "select": "_106_",
+    "mgmtOeb": [
+      "input1"
+    ],
+    "gate": "_060_",
+    "oeb": "_112_",
+    "mux": "_061_",
+    "buffer": "output17",
+    "exit": [
+      70,
+      120000,
+      35020
+    ]
+  },
+  "runtimeVerified": false,
+  "controllerSha256": "02f2f86343cf8eae8727be5eea97aeddd6d161bacda7ca6c7c73ecc8e4033d47",
+  "instances": [
+    {
+      "instance": "gpio_control_bidir_1[0]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 605000
+    },
+    {
+      "instance": "gpio_control_bidir_1[1]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 831000
+    },
+    {
+      "instance": "gpio_control_bidir_2[0]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 1445000
+    },
+    {
+      "instance": "gpio_control_bidir_2[1]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 1229000
+    },
+    {
+      "instance": "gpio_control_bidir_2[2]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 1013000
+    },
+    {
+      "instance": "gpio_control_in_1[0]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 2619000
+    },
+    {
+      "instance": "gpio_control_in_1[10]",
+      "orientation": "r270",
+      "rotation": 3,
+      "x": 1767000,
+      "y": 5150385
+    },
+    {
+      "instance": "gpio_control_in_1[1]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 2844000
+    },
+    {
+      "instance": "gpio_control_in_1[2]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 3070000
+    },
+    {
+      "instance": "gpio_control_in_1[3]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 3295000
+    },
+    {
+      "instance": "gpio_control_in_1[4]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 3521000
+    },
+    {
+      "instance": "gpio_control_in_1[5]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 3746000
+    },
+    {
+      "instance": "gpio_control_in_1[6]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 4638000
+    },
+    {
+      "instance": "gpio_control_in_1[7]",
+      "orientation": "r270",
+      "rotation": 3,
+      "x": 2746000,
+      "y": 5150385
+    },
+    {
+      "instance": "gpio_control_in_1[8]",
+      "orientation": "r270",
+      "rotation": 3,
+      "x": 2489000,
+      "y": 5150385
+    },
+    {
+      "instance": "gpio_control_in_1[9]",
+      "orientation": "r270",
+      "rotation": 3,
+      "x": 2104000,
+      "y": 5150385
+    },
+    {
+      "instance": "gpio_control_in_1a[0]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 1056000
+    },
+    {
+      "instance": "gpio_control_in_1a[1]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 1282000
+    },
+    {
+      "instance": "gpio_control_in_1a[2]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 1507000
+    },
+    {
+      "instance": "gpio_control_in_1a[3]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 1732000
+    },
+    {
+      "instance": "gpio_control_in_1a[4]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 1958000
+    },
+    {
+      "instance": "gpio_control_in_1a[5]",
+      "orientation": "m90",
+      "rotation": 6,
+      "x": 3551015,
+      "y": 2399000
+    },
+    {
+      "instance": "gpio_control_in_2[0]",
+      "orientation": "r270",
+      "rotation": 3,
+      "x": 1515000,
+      "y": 5150385
+    },
+    {
+      "instance": "gpio_control_in_2[10]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 3163000
+    },
+    {
+      "instance": "gpio_control_in_2[11]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 2947000
+    },
+    {
+      "instance": "gpio_control_in_2[12]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 2731000
+    },
+    {
+      "instance": "gpio_control_in_2[13]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 2093000
+    },
+    {
+      "instance": "gpio_control_in_2[14]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 1877000
+    },
+    {
+      "instance": "gpio_control_in_2[15]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 1661000
+    },
+    {
+      "instance": "gpio_control_in_2[1]",
+      "orientation": "r270",
+      "rotation": 3,
+      "x": 1257000,
+      "y": 5150385
+    },
+    {
+      "instance": "gpio_control_in_2[2]",
+      "orientation": "r270",
+      "rotation": 3,
+      "x": 1000000,
+      "y": 5150385
+    },
+    {
+      "instance": "gpio_control_in_2[3]",
+      "orientation": "r270",
+      "rotation": 3,
+      "x": 743000,
+      "y": 5150385
+    },
+    {
+      "instance": "gpio_control_in_2[4]",
+      "orientation": "r270",
+      "rotation": 3,
+      "x": 486000,
+      "y": 5150385
+    },
+    {
+      "instance": "gpio_control_in_2[5]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 4656000
+    },
+    {
+      "instance": "gpio_control_in_2[6]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 4027000
+    },
+    {
+      "instance": "gpio_control_in_2[7]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 3811000
+    },
+    {
+      "instance": "gpio_control_in_2[8]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 3595000
+    },
+    {
+      "instance": "gpio_control_in_2[9]",
+      "orientation": "r0",
+      "rotation": 0,
+      "x": 38155,
+      "y": 3379000
+    }
+  ],
+  "joined": {
+    "revision": "1615059b1471bb101675f97c4811a0eec71e1aa5",
+    "controllerInstances": 38,
+    "busEndpoints": 494,
+    "signalEndpoints": 532,
+    "directResetPaths": 418,
+    "muxOutputs": 38,
+    "bitMismatch": [
+      {
+        "gpio": 29,
+        "bit": 3,
+        "gate": 1,
+        "contact": 0,
+        "bus": 380,
+        "entry": [
+          49885,
+          3226000
+        ],
+        "exit": [
+          158155,
+          3193940
+        ],
+        "pad": [
+          209765,
+          3099645
+        ],
+        "padPin": "INP_DIS",
+        "pathShapes": 25,
+        "pathCuts": 5,
+        "ctrl": "gpio_control_in_2[10]",
+        "role": "inp_dis"
+      }
+    ],
+    "frame": "caravel",
+    "unit": "nm",
+    "unverified": [
+      "dynamic GPIO state",
+      "full-chip LVS",
+      "timing and silicon"
+    ]
+  }
+}

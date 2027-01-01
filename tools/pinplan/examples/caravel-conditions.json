@@ -1,0 +1,105 @@
+{
+  "cell": "sky130_ef_io__gpiov2_pad_wrapped",
+  "baseCell": "sky130_fd_io__top_gpiov2",
+  "stage": "rtl-reset",
+  "powerScenario": "published-typical",
+  "supplyDocument": {
+    "source": "https://github.com/efabless/caravel/blob/27cbe49c90ba5362ad52c9968dd98e035c30c74f/docs/source/maximum-ratings.rst",
+    "section": "Absolute maximum ratings",
+    "unit": "V",
+    "VDDIO": {
+      "min": 1.8,
+      "typ": 3.3,
+      "max": 5
+    },
+    "VCCD": {
+      "min": 1.62,
+      "typ": 1.8,
+      "max": 1.98
+    }
+  },
+  "liberty": {
+    "files": 21,
+    "uniqueCorners": 19,
+    "insideBothPublishedRailRanges": [
+      "tt",
+      "lib05",
+      "lib08"
+    ],
+    "note": "仅筛查两路文档电压范围。不同温度和工艺角不能据此自动认定设计通过。nom_voltage 对应核心电压，PAD 参照 VDDIO/VSSIO。"
+  },
+  "receiver": {
+    "mode": "CMOS",
+    "requires": {
+      "IB_MODE_SEL": 0,
+      "VTRIP_SEL": 0,
+      "INP_DIS": 0
+    },
+    "lowFractionVDDIO": 0.3,
+    "highFractionVDDIO": 0.7,
+    "typicalLow_V": 0.99,
+    "typicalHigh_V": 2.31,
+    "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst#L676-L689",
+    "note": "厂商给出的接收门限比例。计算采用 VDDIO 文档典型值，不代表硬件实测或完整接口标准。"
+  },
+  "directionalDrive": [
+    {
+      "direction": "source",
+      "mA": 4,
+      "condition": "厂商表脚注 [2] 限 3 V 范围，未规定独立的可选 mA 档位。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst#L254-L290"
+    },
+    {
+      "direction": "sink",
+      "mA": 4,
+      "condition": "厂商表脚注 [3] 标注 VDDIO ≥ 1.71 V，仍需匹配输出模式、负载与电平要求。",
+      "source": "https://github.com/google/skywater-pdk-libs-sky130_fd_io/blob/01b18699b4102d8e54ad1406b3991ecb652e5aee/docs/user_guide.rst#L254-L290"
+    }
+  ],
+  "maxDrive": null,
+  "driveOptions": [],
+  "driveModes": [
+    {
+      "dm": "001",
+      "configured": 35,
+      "behavior": "接收器启用，输出高阻。OE_N 不影响禁用输出结果。"
+    },
+    {
+      "dm": "010",
+      "configured": 1,
+      "behavior": "GPIO3 的管理位使能，弱上拉接收。DM[0]=0 时管理侧输出置高。"
+    },
+    {
+      "dm": "110",
+      "configured": 2,
+      "behavior": "GPIO0/1 具强上拉和下拉配置，管理调试和 SPI 可改变有效 OE_N。"
+    }
+  ],
+  "documentationDifferences": [
+    {
+      "name": "GPIO_MODE_MGMT_STD_INPUT_PULLDOWN",
+      "docs": "13h0803",
+      "rtl": "13h0c01"
+    },
+    {
+      "name": "GPIO_MODE_MGMT_STD_INPUT_PULLUP",
+      "docs": "13h0c03",
+      "rtl": "13h0801"
+    },
+    {
+      "name": "GPIO_MODE_USER_STD_INPUT_PULLDOWN",
+      "docs": "13h0802",
+      "rtl": "13h0c00"
+    },
+    {
+      "name": "GPIO_MODE_USER_STD_INPUT_PULLUP",
+      "docs": "13h0c02",
+      "rtl": "13h0800"
+    }
+  ],
+  "scope": [
+    "驱动表取 gpiov2 一列，未使用其他型号的 10 mA 或 20 mA。",
+    "标称电流单位、最大负载、DM 模式以及输入电平不构成电流档位。",
+    "配置采用同提交的 RTL 参数。通用门级与顶层 GDS 是另一状态，不复制配置意图为实际读回值。"
+  ]
+}

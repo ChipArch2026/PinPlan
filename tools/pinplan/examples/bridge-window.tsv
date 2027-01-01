@@ -1,0 +1,108 @@
+PINPLAN_OA	1	PP_DEMO	Bridge32	um
+VIEW	schematic	present
+VIEW	layout	present
+TERM	schematic	reset_n	input	reset_n
+TERM	schematic	test_en	input	test_en
+TERM	schematic	irq	output	irq
+TERM	schematic	din<0>	input	din<0>
+TERM	schematic	din<1>	input	din<1>
+TERM	schematic	din<2>	input	din<2>
+TERM	schematic	din<3>	input	din<3>
+TERM	schematic	din<4>	input	din<4>
+TERM	schematic	din<5>	input	din<5>
+TERM	schematic	din<6>	input	din<6>
+TERM	schematic	din<7>	input	din<7>
+TERM	schematic	dout<0>	output	dout<0>
+TERM	schematic	dout<1>	output	dout<1>
+TERM	schematic	dout<2>	output	dout<2>
+TERM	schematic	dout<3>	output	dout<3>
+TERM	schematic	dout<4>	output	dout<4>
+TERM	schematic	dout<5>	output	dout<5>
+TERM	schematic	dout<6>	output	dout<6>
+TERM	schematic	dout<7>	output	dout<7>
+TERM	schematic	clk_in	input	clk_in
+TERM	schematic	ain_p	input	ain_p
+TERM	schematic	ain_n	input	ain_n
+TERM	schematic	VDD18	inputOutput	VDD18
+TERM	schematic	VDD33	inputOutput	VDD33
+TERM	schematic	VSS1	inputOutput	VSS1
+TERM	schematic	VSS2	inputOutput	VSS2
+TERM	layout	reset_n	input	reset_n
+TERM	layout	test_en	input	test_en
+TERM	layout	irq	output	irq
+TERM	layout	din<0>	input	din<0>
+TERM	layout	din<1>	input	din<1>
+TERM	layout	din<2>	input	din<2>
+TERM	layout	din<3>	input	din<3>
+TERM	layout	din<4>	input	din<4>
+TERM	layout	din<5>	input	din<5>
+TERM	layout	din<6>	input	din<6>
+TERM	layout	din<7>	input	din<7>
+TERM	layout	dout<0>	output	dout<0>
+TERM	layout	dout<1>	output	dout<1>
+TERM	layout	dout<2>	output	dout<2>
+TERM	layout	dout<3>	output	dout<3>
+TERM	layout	dout<4>	output	dout<4>
+TERM	layout	dout<5>	output	dout<5>
+TERM	layout	dout<6>	output	dout<6>
+TERM	layout	dout<7>	output	dout<7>
+TERM	layout	clk_in	input	clk_in
+TERM	layout	ain_p	input	ain_p
+TERM	layout	ain_n	input	ain_n
+TERM	layout	VDD18	inputOutput	VDD18
+TERM	layout	VDD33	inputOutput	VDD33
+TERM	layout	VSS1	inputOutput	VSS1
+TERM	layout	VSS2	inputOutput	VSS2
+INST	X_PAD_12	PP_DEMO	DIO18	R180	845.5	32.5	950.5	187.5
+LINK	X_PAD_12	PAD	din<7>
+INST	X_PAD_11	PP_DEMO	DIO18	R180	641.5	32.5	746.5	187.5
+LINK	X_PAD_11	PAD	din<6>
+INST	X_PAD_10	PP_DEMO	DIO18	MX	437.5	32.5	542.5	187.5
+LINK	X_PAD_10	PAD	din<5>
+INST	X_PAD_9	PP_DEMO	DIO18	R180	233.5	32.5	338.5	187.5
+LINK	X_PAD_9	PAD	din<4>
+INST	X_PAD_8	PP_DEMO	DIO18	R90	32.5	233.5	187.5	338.5
+LINK	X_PAD_8	PAD	din<3>
+INST	X_PAD_7	PP_DEMO	DIO18	R90	32.5	437.5	187.5	542.5
+LINK	X_PAD_7	PAD	din<2>
+INST	X_PAD_6	PP_DEMO	DIO18	R90	32.5	641.5	187.5	746.5
+LINK	X_PAD_6	PAD	din<1>
+INST	X_PAD_5	PP_DEMO	DIO18	MYR90	32.5	845.5	187.5	950.5
+LINK	X_PAD_5	PAD	din<0>
+INST	X_PAD_3	PP_DEMO	DIO18	R90	32.5	1253.5	187.5	1358.5
+LINK	X_PAD_3	PAD	irq
+INST	X_PAD_2	PP_DEMO	DIO18	R90	32.5	1457.5	187.5	1562.5
+LINK	X_PAD_2	PAD	test_en
+INST	X_PAD_1	PP_DEMO	DIO18	R90	32.5	1661.5	187.5	1766.5
+LINK	X_PAD_1	PAD	reset_n
+INST	X_PAD_25	PP_DEMO	DIO33	R0	1661.5	1812.5	1766.5	1967.5
+LINK	X_PAD_25	PAD	dout<7>
+INST	X_PAD_24	PP_DEMO	DIO33	R270	1812.5	1661.5	1967.5	1766.5
+LINK	X_PAD_24	PAD	dout<6>
+INST	X_PAD_23	PP_DEMO	DIO33	R270	1812.5	1457.5	1967.5	1562.5
+LINK	X_PAD_23	PAD	dout<5>
+INST	X_PAD_22	PP_DEMO	DIO33	R270	1812.5	1253.5	1967.5	1358.5
+LINK	X_PAD_22	PAD	dout<4>
+INST	X_PAD_21	PP_DEMO	DIO33	R270	1812.5	1049.5	1967.5	1154.5
+LINK	X_PAD_21	PAD	dout<3>
+INST	X_PAD_20	PP_DEMO	DIO33	MXR90	1812.5	845.5	1967.5	950.5
+LINK	X_PAD_20	PAD	dout<2>
+INST	X_PAD_19	PP_DEMO	DIO33	R270	1812.5	641.5	1967.5	746.5
+LINK	X_PAD_19	PAD	dout<1>
+INST	X_PAD_18	PP_DEMO	DIO33	R270	1812.5	437.5	1967.5	542.5
+LINK	X_PAD_18	PAD	dout<0>
+INST	X_PAD_14	PP_DEMO	CLK18	R180	1253.5	32.5	1358.5	187.5
+LINK	X_PAD_14	PAD	clk_in
+INST	X_PAD_28	PP_DEMO	ANA33	R0	1049.5	1812.5	1154.5	1967.5
+LINK	X_PAD_28	PAD	ain_n
+INST	X_PAD_27	PP_DEMO	ANA33	MY	1253.5	1812.5	1358.5	1967.5
+LINK	X_PAD_27	PAD	ain_p
+INST	X_PAD_4	PP_DEMO	SUP18	R90	32.5	1049.5	187.5	1154.5
+LINK	X_PAD_4	PAD	VDD18
+INST	X_PAD_17	PP_DEMO	SUP33	R270	1812.5	233.5	1967.5	338.5
+LINK	X_PAD_17	PAD	VDD33
+INST	X_PAD_26	PP_DEMO	GND0	R0	1457.5	1812.5	1562.5	1967.5
+LINK	X_PAD_26	PAD	VSS2
+INST	X_PAD_13	PP_DEMO	GND0	R180	1049.5	32.5	1154.5	187.5
+LINK	X_PAD_13	PAD	VSS1
+END	52	26	26

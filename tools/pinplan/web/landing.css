@@ -1,0 +1,82 @@
+.landLayout{grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr)}
+.landLayout .bondFront,.landLayout .bondBack{height:clamp(600px,71vh,850px)}
+.landLayout .bar{flex-shrink:0}.landLayout h2{min-width:0;gap:10px}
+.landLayout .bar .ellipsis{max-width:175px}
+.landLayout .bar .tag{font-weight:550;display:block}
+.landBoard{flex:1;min-height:0;background-color:#f8fbfb;background-image:radial-gradient(#dce8e7 .8px,transparent 1px);background-size:16px 16px;position:relative}
+.landDrawing{display:block}.landBoard .landDrawing{position:absolute;inset:0}
+.landBoard [data-a]{cursor:pointer}.landBoard [data-a]:hover circle{stroke-width:3}
+.landLayout .keyBond{padding:9px 10px;border-bottom:1px solid #e6eceb}
+.landSafe{background:#dff3ea;border:1px dashed #568b76}.landEdge{background:#f7e9ca;border:1px solid #a68b56}.landBall{background:#446d71;border-radius:100%;outline:1px solid #446d71;outline-offset:1px;border:1px solid #fff}
+.landDetails{padding:12px 18px}.landValues,.landMeasures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.landValues>div{border:1px solid #dfe9e6;border-radius:6px;display:flex;justify-content:space-between;align-items:center;padding:6px 11px;background:#fbfcfc;gap:4px;font:600 14px var(--mono)}
+.landValues>div.error{background:#fff3f1;border-color:#f1d2cd}
+.landValues .error small{color:inherit}.landValues small{font:12px "Microsoft YaHei",sans-serif}
+.landMeasures{grid-template-columns:1fr 1fr 1fr;gap:12px;margin:12px 0 6px}
+.landMeasures>div{border-right:1px solid var(--line);overflow-wrap:anywhere;line-height:1.55}.landMeasures>div:last-child{border:0}
+.landMeasures small,.landMeasures b{display:block}.landMeasures b{font-size:19px;font-variant-numeric:tabular-nums}
+.landContext{font:12px/1.6 var(--mono);color:#516c71;overflow-wrap:anywhere}
+.landValues b{overflow-wrap:anywhere}.landValues small{flex-shrink:0}
+.landButtons{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:6px;flex-wrap:wrap}
+.landLayout #bondPages{flex-wrap:wrap}
+.landLayout .bondMetrics>div:last-child{flex:1.25}
+.landLayout .bondMetrics .unknown b{color:inherit}
+#landScroll{flex:1;overflow:auto;scrollbar-width:thin;scrollbar-color:#bdcecb transparent}
+#landScroll td,#landScroll th{text-align:right;font-variant-numeric:tabular-nums;padding-inline:9px;max-width:130px}
+#landScroll th:first-child,#landScroll td:first-child{text-align:left;padding-left:17px}
+#landScroll tr>:last-child{padding-right:17px}
+#landScroll td{font:500 14px var(--mono)}#landScroll td.id{font-weight:650}#landScroll .pill,.landLayout h2 .pill{font:550 12px/1.5 "Segoe UI","Microsoft YaHei",sans-serif}
+#landScroll tr:focus-visible{outline-offset:-2px}
+.landLayout .pill.ok{background:#e8f5ee;color:#107563}
+.landLayout .filters select{max-width:38%}.landCompare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.landCompare>div{border:1px solid #dbe8e4;background:#f8fbfb;border-radius:9px;min-width:0;text-align:center;padding:12px 0 0}
+.landCompare svg{width:100%;height:auto}.landCompare+.powerTable{margin:0 0 13px}.landCompare+.powerTable tr{cursor:default}
+#landReview{margin-top:12px}#landReview button{margin-top:8px}#landBase{align-self:end;margin:0}
+#landText{font:13px/1.6 var(--mono);white-space:pre;overflow:auto;margin:8px 0}
+@media(min-width:881px) and (max-width:1180px){
+ .landLayout .bar{padding:8px 10px}.landLayout .bar .mini{padding:5px 7px}.landLayout .bondMetrics{margin:12px 9px 0}
+ .landLayout .bondMetrics>div{padding-left:9px}.landLayout .bondMetrics b{font-size:17px}
+ .landLayout .bar .ellipsis{max-width:125px}.landDetails{padding:10px 12px}.landMeasures b{font-size:17px}
+ .landValues>div{padding:6px 8px}.landMeasures{gap:7px}.landButtons button{padding:5px 7px;font-size:12px}
+ #landScroll th,#landScroll td{padding-inline:6px;font-size:12px}#landScroll tr>:last-child{padding-right:9px}#landScroll tr>:first-child{padding-left:9px}
+}
+@media(min-width:881px) and (max-width:1010px){
+ nav .viewTabs{gap:11px;margin-left:10px}.viewTabs button{font-size:13px;padding:0}.actions{gap:6px}.offline{display:none}
+}
+@media(max-width:880px){
+ .landLayout{grid-template-columns:minmax(0,1fr)}.landLayout .bondFront{height:588px}.landLayout .bondBack{height:560px}
+ .landLayout .bar .ellipsis{max-width:145px}.landLayout .bar .tag{max-width:135px}
+}
+@media(min-width:651px) and (max-width:795px){
+ nav{display:grid;height:auto;grid-template-columns:1fr auto;grid-template-rows:52px 38px;gap:0}
+ nav .viewTabs{grid-row:2;grid-column:1/3;justify-content:center;margin:0;gap:34px}.viewTabs button{height:38px;font-size:14px}
+}
+@media(max-width:650px){nav .viewTabs{gap:16px}.viewTabs button{padding:0 1px}
+ .landLayout .bondFront{height:555px}.landLayout .bondBack{height:510px}
+ .landDetails{padding:11px 12px}.landLayout .bondMetrics{margin:11px 10px 0}.landLayout .bondMetrics>div{padding-left:10px}
+ .landMeasures{gap:8px}.landMeasures b{font-size:17px}.landValues>div{padding:6px 8px}
+ .landLayout .bar{padding:7px 10px}.landLayout .bar h2{gap:6px}
+ .landLayout .filters{padding:10px}.landLayout .keyBond{gap:7px 12px}
+ #landScroll th,#landScroll td{padding-inline:5px;font-size:12px}#landScroll tr>:first-child{padding-left:9px}
+ #landScroll tr>:last-child{padding-right:9px}.landCompare{grid-template-columns:1fr}
+ .landCompare svg{max-height:180px}.landLayout .bar .mini{padding-inline:6px}
+}
+@media(min-width:881px) and (max-width:965px),(max-width:530px){#landScroll tr>:nth-child(3){display:none}}
+@media(max-width:485px){
+ nav .viewTabs{gap:10px}.viewTabs button{font-size:13px}
+ .landLayout .bondFront{height:505px}.landLayout .bar .ellipsis{max-width:112px}.landLayout .bar .tag{max-width:112px}
+ .landValues>div{padding:5px 6px;gap:2px}.landValues small,.landMeasures small{font-size:11px}
+ .landLayout .bondMetrics>div{padding-left:6px}.landLayout .bondMetrics b{font-size:15px}.landLayout .bondMetrics small{font-size:11px}
+ .landDetails{padding:9px 10px}.landMeasures b{font-size:16px}.landButtons .mini{padding:5px 6px;font-size:12px}.landContext{font-size:11px}
+ #landScroll tr>:nth-child(2){display:none}#landScroll .pill{padding:3px 4px;font-size:11px}
+}
+@media(max-width:385px){
+ nav .viewTabs{gap:7px}.viewTabs button{font-size:12px;padding:0}
+ .landLayout .keyBond{font-size:11px;gap:6px 9px}.landLayout .bar .tag{max-width:112px;font-size:11px;padding-inline:5px}
+ .landLayout .bar .ellipsis{max-width:86px}.landMeasures{gap:5px}.landMeasures b{font-size:15px}.landValues>div{font-size:12px}
+ .landLayout .bar h2{font-size:14px}.landLayout .bondMetrics>div{font-size:11px}.landLayout .bondMetrics b{font-size:13px}
+ .landLayout .bar .mini svg,.landButtons .mini svg{display:none}.landLayout .bondFront{height:478px}.landLayout .bar .mini{font-size:12px}
+ #landScroll th,#landScroll td{padding-inline:4px;font-size:11px}
+ .landLayout .bar .group{gap:5px}.landLayout .bar .count{display:none}
+ .landLayout .bondBack>.bar{flex-wrap:nowrap}.landLayout .bondBack>.bar>.group{width:auto}.landLayout #bondPages{padding-inline:7px}.landLayout #bondPages,.landLayout #bondPages button{font-size:11px}.landLayout #bondPages button{padding-inline:1px}
+}

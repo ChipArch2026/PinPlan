@@ -1,0 +1,84 @@
+{
+  "schema": "pinplan-gds-request/v1",
+  "source": "Original synthetic missing fixture",
+  "top": "DEMO",
+  "dbu": 0.001,
+  "sha256": "eb53ef95f02ddaf99381e6a99031110d09055c1f8331d4f65f9ec7beb233bf1e",
+  "layers": [
+    {
+      "name": "L1",
+      "layer": 201,
+      "datatype": 2
+    },
+    {
+      "name": "L2",
+      "layer": 202,
+      "datatype": 2
+    }
+  ],
+  "vias": [
+    {
+      "name": "V12",
+      "layer": 203,
+      "datatype": 99,
+      "lower": "L1",
+      "upper": "L2"
+    }
+  ],
+  "points": [
+    {
+      "id": "A0",
+      "net": "A",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 1265,
+      "y": 560
+    },
+    {
+      "id": "A1",
+      "net": "A",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 1200,
+      "y": 555
+    },
+    {
+      "id": "A2",
+      "net": "A",
+      "terminal": "top",
+      "layer": "L2",
+      "x": 1010,
+      "y": 550
+    },
+    {
+      "id": "B0",
+      "net": "B",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 3265,
+      "y": 560
+    },
+    {
+      "id": "B1",
+      "net": "B",
+      "terminal": "bottom",
+      "layer": "L1",
+      "x": 3200,
+      "y": 555
+    },
+    {
+      "id": "B2",
+      "net": "B",
+      "terminal": "top",
+      "layer": "L2",
+      "x": 3010,
+      "y": 550
+    }
+  ],
+  "isolation": [
+    {
+      "a": "A",
+      "b": "B"
+    }
+  ]
+}

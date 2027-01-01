@@ -1,0 +1,880 @@
+{
+  "schema": "pinplan-electrical/1",
+  "levels": {
+    "schema": "pinplan-levels/1",
+    "corners": [
+      {
+        "id": "T25",
+        "temperatureC": 25,
+        "process": "TT"
+      },
+      {
+        "id": "S85",
+        "temperatureC": 85,
+        "process": "SS"
+      }
+    ],
+    "ratings": [
+      {
+        "corner": "T25",
+        "scope": "pad",
+        "source": "PP_DEMO 合成 PAD 规格 / T25",
+        "cell": "DIO18",
+        "mode": "input",
+        "standard": "LVCMOS18",
+        "nominalMv": 1800,
+        "supplyMv": 1800,
+        "vilMaxMv": 520,
+        "vihMinMv": 1210,
+        "iilUa": 10,
+        "iihUa": 12,
+        "inputFf": 3400
+      },
+      {
+        "corner": "T25",
+        "scope": "pad",
+        "source": "PP_DEMO 合成 PAD 规格 / T25",
+        "cell": "CLK18",
+        "mode": "input",
+        "standard": "LVCMOS18",
+        "nominalMv": 1800,
+        "supplyMv": 1800,
+        "vilMaxMv": 520,
+        "vihMinMv": 1210,
+        "iilUa": 10,
+        "iihUa": 12,
+        "inputFf": 4200
+      },
+      {
+        "corner": "T25",
+        "scope": "pad",
+        "source": "PP_DEMO 合成 PAD 规格 / T25",
+        "cell": "DIO18",
+        "mode": "output",
+        "standard": "LVCMOS18",
+        "nominalMv": 1800,
+        "supplyMv": 1800,
+        "driveUa": 4000,
+        "volMaxMv": 200,
+        "vohMinMv": 1600,
+        "iolUa": 3400,
+        "iohUa": 3000,
+        "maxLoadFf": 7500
+      },
+      {
+        "corner": "T25",
+        "scope": "pad",
+        "source": "PP_DEMO 合成 PAD 规格 / T25",
+        "cell": "DIO33",
+        "mode": "output",
+        "standard": "LVCMOS33",
+        "nominalMv": 3300,
+        "supplyMv": 3300,
+        "driveUa": 8000,
+        "volMaxMv": 295,
+        "vohMinMv": 2860,
+        "iolUa": 6500,
+        "iohUa": 6000,
+        "maxLoadFf": 14000
+      },
+      {
+        "corner": "S85",
+        "scope": "pad",
+        "source": "PP_DEMO 合成 PAD 规格 / S85",
+        "cell": "DIO18",
+        "mode": "input",
+        "standard": "LVCMOS18",
+        "nominalMv": 1800,
+        "supplyMv": 1710,
+        "vilMaxMv": 485,
+        "vihMinMv": 1250,
+        "iilUa": 10,
+        "iihUa": 12,
+        "inputFf": 3400
+      },
+      {
+        "corner": "S85",
+        "scope": "pad",
+        "source": "PP_DEMO 合成 PAD 规格 / S85",
+        "cell": "CLK18",
+        "mode": "input",
+        "standard": "LVCMOS18",
+        "nominalMv": 1800,
+        "supplyMv": 1710,
+        "vilMaxMv": 485,
+        "vihMinMv": 1250,
+        "iilUa": 10,
+        "iihUa": 12,
+        "inputFf": 4200
+      },
+      {
+        "corner": "S85",
+        "scope": "pad",
+        "source": "PP_DEMO 合成 PAD 规格 / S85",
+        "cell": "DIO18",
+        "mode": "output",
+        "standard": "LVCMOS18",
+        "nominalMv": 1800,
+        "supplyMv": 1710,
+        "driveUa": 4000,
+        "volMaxMv": 235,
+        "vohMinMv": 1500,
+        "iolUa": 3400,
+        "iohUa": 3000,
+        "maxLoadFf": 7500
+      },
+      {
+        "corner": "S85",
+        "scope": "pad",
+        "source": "PP_DEMO 合成 PAD 规格 / S85",
+        "cell": "DIO33",
+        "mode": "output",
+        "standard": "LVCMOS33",
+        "nominalMv": 3300,
+        "supplyMv": 3135,
+        "driveUa": 8000,
+        "volMaxMv": 340,
+        "vohMinMv": 2690,
+        "iolUa": 6500,
+        "iohUa": 5200,
+        "maxLoadFf": 12000
+      }
+    ],
+    "links": [
+      {
+        "corner": "T25",
+        "source": "PP_DEMO 合成板端规格 / T25",
+        "noiseLowMv": 80,
+        "noiseHighMv": 100,
+        "reserveMv": 90,
+        "ports": [
+          "reset_n",
+          "test_en",
+          "din[0]",
+          "din[1]",
+          "din[2]",
+          "din[3]",
+          "din[4]",
+          "din[5]",
+          "din[6]",
+          "din[7]"
+        ],
+        "mode": "input",
+        "supplyMv": 1800,
+        "traceFf": 1600,
+        "volMaxMv": 220,
+        "vohMinMv": 1600,
+        "iolUa": 200,
+        "iohUa": 200,
+        "maxLoadFf": 7000
+      },
+      {
+        "corner": "T25",
+        "source": "PP_DEMO 合成板端规格 / T25",
+        "noiseLowMv": 80,
+        "noiseHighMv": 100,
+        "reserveMv": 90,
+        "ports": [
+          "clk_in"
+        ],
+        "mode": "input",
+        "supplyMv": 1800,
+        "traceFf": 2000,
+        "volMaxMv": 220,
+        "vohMinMv": 1600,
+        "iolUa": 200,
+        "iohUa": 200,
+        "maxLoadFf": 7000
+      },
+      {
+        "corner": "T25",
+        "source": "PP_DEMO 合成板端规格 / T25",
+        "noiseLowMv": 80,
+        "noiseHighMv": 100,
+        "reserveMv": 90,
+        "ports": [
+          "irq"
+        ],
+        "mode": "output",
+        "supplyMv": 1800,
+        "traceFf": 1400,
+        "vilMaxMv": 500,
+        "vihMinMv": 1260,
+        "iilUa": 850,
+        "iihUa": 650,
+        "inputFf": 4400
+      },
+      {
+        "corner": "T25",
+        "source": "PP_DEMO 合成板端规格 / T25",
+        "noiseLowMv": 80,
+        "noiseHighMv": 100,
+        "reserveMv": 90,
+        "ports": [
+          "dout[0]",
+          "dout[1]",
+          "dout[2]",
+          "dout[3]",
+          "dout[4]",
+          "dout[5]",
+          "dout[6]",
+          "dout[7]"
+        ],
+        "mode": "output",
+        "supplyMv": 3300,
+        "traceFf": 2200,
+        "vilMaxMv": 775,
+        "vihMinMv": 2450,
+        "iilUa": 3500,
+        "iihUa": 2900,
+        "inputFf": 9000
+      },
+      {
+        "corner": "S85",
+        "source": "PP_DEMO 合成板端规格 / S85",
+        "noiseLowMv": 80,
+        "noiseHighMv": 100,
+        "reserveMv": 90,
+        "ports": [
+          "reset_n",
+          "test_en",
+          "din[0]",
+          "din[1]",
+          "din[2]",
+          "din[3]",
+          "din[4]",
+          "din[5]",
+          "din[6]",
+          "din[7]"
+        ],
+        "mode": "input",
+        "supplyMv": 1710,
+        "traceFf": 1600,
+        "volMaxMv": 220,
+        "vohMinMv": 1510,
+        "iolUa": 200,
+        "iohUa": 200,
+        "maxLoadFf": 7000
+      },
+      {
+        "corner": "S85",
+        "source": "PP_DEMO 合成板端规格 / S85",
+        "noiseLowMv": 80,
+        "noiseHighMv": 100,
+        "reserveMv": 90,
+        "ports": [
+          "clk_in"
+        ],
+        "mode": "input",
+        "supplyMv": 1710,
+        "traceFf": 2000,
+        "volMaxMv": 220,
+        "vohMinMv": 1510,
+        "iolUa": 200,
+        "iohUa": 200,
+        "maxLoadFf": 7000
+      },
+      {
+        "corner": "S85",
+        "source": "PP_DEMO 合成板端规格 / S85",
+        "noiseLowMv": 80,
+        "noiseHighMv": 100,
+        "reserveMv": 90,
+        "ports": [
+          "irq"
+        ],
+        "mode": "output",
+        "supplyMv": 1710,
+        "traceFf": 1400,
+        "vilMaxMv": 500,
+        "vihMinMv": 1260,
+        "iilUa": 850,
+        "iihUa": 650,
+        "inputFf": 4400
+      },
+      {
+        "corner": "S85",
+        "source": "PP_DEMO 合成板端规格 / S85",
+        "noiseLowMv": 80,
+        "noiseHighMv": 100,
+        "reserveMv": 90,
+        "ports": [
+          "dout[0]",
+          "dout[1]",
+          "dout[2]",
+          "dout[3]",
+          "dout[4]",
+          "dout[5]",
+          "dout[6]",
+          "dout[7]"
+        ],
+        "mode": "output",
+        "supplyMv": 3135,
+        "traceFf": 2200,
+        "vilMaxMv": 775,
+        "vihMinMv": 2450,
+        "iilUa": 3500,
+        "iihUa": 2900,
+        "inputFf": 9000
+      }
+    ]
+  },
+  "rails": {
+    "schema": "pinplan-rail-budget/1",
+    "marginPct": 10,
+    "deratePct": 90,
+    "nMinusOne": false,
+    "ratings": [
+      {
+        "net": "VDD18",
+        "padMa": 55,
+        "bondMa": 50,
+        "packageMa": 60,
+        "source": "合成示例 · 单脚持续电流演练值，未由工艺厂或封装厂确认"
+      },
+      {
+        "net": "VDD33",
+        "padMa": 45,
+        "bondMa": 50,
+        "packageMa": 38,
+        "source": "合成示例 · 单脚持续电流演练值，未由工艺厂或封装厂确认"
+      },
+      {
+        "net": "VSS",
+        "padMa": 55,
+        "bondMa": 60,
+        "packageMa": 62,
+        "source": "合成示例 · 单脚持续电流演练值，未由工艺厂或封装厂确认"
+      }
+    ],
+    "loads": [
+      {
+        "name": "RX",
+        "power": "VDD18",
+        "ground": "VSS"
+      },
+      {
+        "name": "DSP",
+        "power": "VDD18",
+        "ground": "VSS"
+      },
+      {
+        "name": "TX",
+        "power": "VDD33",
+        "ground": "VSS"
+      },
+      {
+        "name": "AFE",
+        "power": "VDD33",
+        "ground": "VSS"
+      }
+    ],
+    "modes": [
+      {
+        "name": "接收",
+        "currents": {
+          "RX": 48,
+          "DSP": 30,
+          "TX": 20,
+          "AFE": 12
+        }
+      },
+      {
+        "name": "发送",
+        "currents": {
+          "RX": 21,
+          "DSP": 26,
+          "TX": 48,
+          "AFE": 12
+        }
+      },
+      {
+        "name": "并发",
+        "currents": {
+          "RX": 35,
+          "DSP": 38,
+          "TX": 45,
+          "AFE": 14
+        }
+      }
+    ]
+  },
+  "esd": {
+    "schema": "pinplan-esd-loops/1",
+    "design": "Bridge_Domains32",
+    "source": "PinPlan synthetic example / no extraction",
+    "synthetic": true,
+    "branches": [
+      {
+        "id": "DUP1",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.reset_n",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.reset_n",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO1",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.reset_n",
+        "fromPin": "GND",
+        "toPin": "SIG.reset_n",
+        "connected": true
+      },
+      {
+        "id": "CL1",
+        "instance": "CL_D18",
+        "kind": "clamp",
+        "from": "DEMO.R.VDD18",
+        "to": "DEMO.R.VSS",
+        "fromPin": "PWR",
+        "toPin": "GND",
+        "connected": true
+      },
+      {
+        "id": "DUP2",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.test_en",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.test_en",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO2",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.test_en",
+        "fromPin": "GND",
+        "toPin": "SIG.test_en",
+        "connected": true
+      },
+      {
+        "id": "DUP3",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.irq",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.irq",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO3",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.irq",
+        "fromPin": "GND",
+        "toPin": "SIG.irq",
+        "connected": true
+      },
+      {
+        "id": "DUP4",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.din[0]",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.din[0]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO4",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.din[0]",
+        "fromPin": "GND",
+        "toPin": "SIG.din[0]",
+        "connected": true
+      },
+      {
+        "id": "DUP5",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.din[1]",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.din[1]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO5",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.din[1]",
+        "fromPin": "GND",
+        "toPin": "SIG.din[1]",
+        "connected": true
+      },
+      {
+        "id": "DUP6",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.din[2]",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.din[2]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO6",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.din[2]",
+        "fromPin": "GND",
+        "toPin": "SIG.din[2]",
+        "connected": true
+      },
+      {
+        "id": "DUP7",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.din[3]",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.din[3]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO7",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.din[3]",
+        "fromPin": "GND",
+        "toPin": "SIG.din[3]",
+        "connected": true
+      },
+      {
+        "id": "DUP8",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.din[4]",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.din[4]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO8",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.din[4]",
+        "fromPin": "GND",
+        "toPin": "SIG.din[4]",
+        "connected": true
+      },
+      {
+        "id": "DUP9",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.din[5]",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.din[5]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO9",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.din[5]",
+        "fromPin": "GND",
+        "toPin": "SIG.din[5]",
+        "connected": true
+      },
+      {
+        "id": "DUP10",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.din[6]",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.din[6]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO10",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.din[6]",
+        "fromPin": "GND",
+        "toPin": "SIG.din[6]",
+        "connected": true
+      },
+      {
+        "id": "DUP11",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.din[7]",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.din[7]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO11",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.din[7]",
+        "fromPin": "GND",
+        "toPin": "SIG.din[7]",
+        "connected": true
+      },
+      {
+        "id": "DUP12",
+        "instance": "CL_D33",
+        "kind": "upper",
+        "from": "DEMO.S.dout[0]",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.dout[0]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO12",
+        "instance": "CL_D33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.dout[0]",
+        "fromPin": "GND",
+        "toPin": "SIG.dout[0]",
+        "connected": true
+      },
+      {
+        "id": "CL2",
+        "instance": "CL_D33",
+        "kind": "clamp",
+        "from": "DEMO.R.VDD33",
+        "to": "DEMO.R.VSS",
+        "fromPin": "PWR",
+        "toPin": "GND",
+        "connected": true
+      },
+      {
+        "id": "DUP13",
+        "instance": "CL_D33",
+        "kind": "upper",
+        "from": "DEMO.S.dout[1]",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.dout[1]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO13",
+        "instance": "CL_D33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.dout[1]",
+        "fromPin": "GND",
+        "toPin": "SIG.dout[1]",
+        "connected": true
+      },
+      {
+        "id": "DUP14",
+        "instance": "CL_D33",
+        "kind": "upper",
+        "from": "DEMO.S.dout[2]",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.dout[2]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO14",
+        "instance": "CL_D33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.dout[2]",
+        "fromPin": "GND",
+        "toPin": "SIG.dout[2]",
+        "connected": true
+      },
+      {
+        "id": "DUP15",
+        "instance": "CL_D33",
+        "kind": "upper",
+        "from": "DEMO.S.dout[3]",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.dout[3]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO15",
+        "instance": "CL_D33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.dout[3]",
+        "fromPin": "GND",
+        "toPin": "SIG.dout[3]",
+        "connected": true
+      },
+      {
+        "id": "DUP16",
+        "instance": "CL_D33",
+        "kind": "upper",
+        "from": "DEMO.S.dout[4]",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.dout[4]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO16",
+        "instance": "CL_D33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.dout[4]",
+        "fromPin": "GND",
+        "toPin": "SIG.dout[4]",
+        "connected": true
+      },
+      {
+        "id": "DUP17",
+        "instance": "CL_D33",
+        "kind": "upper",
+        "from": "DEMO.S.dout[5]",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.dout[5]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO17",
+        "instance": "CL_D33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.dout[5]",
+        "fromPin": "GND",
+        "toPin": "SIG.dout[5]",
+        "connected": true
+      },
+      {
+        "id": "DUP18",
+        "instance": "CL_D33",
+        "kind": "upper",
+        "from": "DEMO.S.dout[6]",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.dout[6]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO18",
+        "instance": "CL_D33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.dout[6]",
+        "fromPin": "GND",
+        "toPin": "SIG.dout[6]",
+        "connected": true
+      },
+      {
+        "id": "DUP19",
+        "instance": "CL_D33",
+        "kind": "upper",
+        "from": "DEMO.S.dout[7]",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.dout[7]",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO19",
+        "instance": "CL_D33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.dout[7]",
+        "fromPin": "GND",
+        "toPin": "SIG.dout[7]",
+        "connected": true
+      },
+      {
+        "id": "DUP20",
+        "instance": "CL_D18",
+        "kind": "upper",
+        "from": "DEMO.S.clk_in",
+        "to": "DEMO.R.VDD18",
+        "fromPin": "SIG.clk_in",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO20",
+        "instance": "CL_D18",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.clk_in",
+        "fromPin": "GND",
+        "toPin": "SIG.clk_in",
+        "connected": true
+      },
+      {
+        "id": "DUP21",
+        "instance": "CL_A33",
+        "kind": "upper",
+        "from": "DEMO.S.ain_p",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.ain_p",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO21",
+        "instance": "CL_A33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.ain_p",
+        "fromPin": "GND",
+        "toPin": "SIG.ain_p",
+        "connected": true
+      },
+      {
+        "id": "CL3",
+        "instance": "CL_A33",
+        "kind": "clamp",
+        "from": "DEMO.R.VDD33",
+        "to": "DEMO.R.VSS",
+        "fromPin": "PWR",
+        "toPin": "GND",
+        "connected": true
+      },
+      {
+        "id": "DUP22",
+        "instance": "CL_A33",
+        "kind": "upper",
+        "from": "DEMO.S.ain_n",
+        "to": "DEMO.R.VDD33",
+        "fromPin": "SIG.ain_n",
+        "toPin": "PWR",
+        "connected": true
+      },
+      {
+        "id": "DLO22",
+        "instance": "CL_A33",
+        "kind": "lower",
+        "from": "DEMO.R.VSS",
+        "to": "DEMO.S.ain_n",
+        "fromPin": "GND",
+        "toPin": "SIG.ain_n",
+        "connected": true
+      }
+    ]
+  }
+}

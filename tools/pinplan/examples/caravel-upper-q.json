@@ -1,0 +1,1861 @@
+{
+  "schema": "pinplan-upper-q/1",
+  "revision": "27cbe49c90ba5362ad52c9968dd98e035c30c74f",
+  "gdsSHA256": "5d129edf0d68aa4d67438a6638c9a63e964b6f4d390968275cd525bd90b5f0ad",
+  "qSHA256": "91f66c0833287d9c7dda72aae0420a9be8884a6cfa47db6310737335967323df",
+  "domainSHA256": "136eee20df13ea40c45dd0e84af9d482b7d6dba994b7b67a420044ecd440fb5f",
+  "klayout": "0.30.14",
+  "layers": [
+    "M3",
+    "VIA3",
+    "M4",
+    "VIA4",
+    "M5"
+  ],
+  "units": "nm",
+  "reference": 6490,
+  "additional": 76,
+  "external": 18,
+  "matchedRefs": 818,
+  "extraRefs": 38,
+  "embedded": {
+    "root": "chip_io",
+    "probes": 6566,
+    "components": 18,
+    "qToPrimary": {
+      "VDDIO_Q": [
+        "vddio"
+      ],
+      "VSSIO_Q": [
+        "vssio"
+      ]
+    },
+    "commonQ": [],
+    "groups": {
+      "vddio": [
+        1
+      ],
+      "vssio": [
+        2
+      ],
+      "vccd": [
+        3
+      ],
+      "vssd": [
+        4
+      ],
+      "vdda": [
+        5
+      ],
+      "vssa": [
+        6
+      ],
+      "vdda1": [
+        7
+      ],
+      "vssa1": [
+        8
+      ],
+      "vdda2": [
+        9
+      ],
+      "vssa2": [
+        10
+      ],
+      "vccd1": [
+        11,
+        12
+      ],
+      "vssd1": [
+        13,
+        14
+      ],
+      "vccd2": [
+        15,
+        16
+      ],
+      "vssd2": [
+        17,
+        18
+      ],
+      "VDDIO_Q": [
+        1
+      ],
+      "VSSIO_Q": [
+        2
+      ]
+    },
+    "observations": [
+      {
+        "net": "VDDIO_Q",
+        "index": 255,
+        "terminal": "0",
+        "layer": 71,
+        "x": 3454310,
+        "y": 500635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 274,
+        "terminal": "1",
+        "layer": 71,
+        "x": 3454310,
+        "y": 726635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 293,
+        "terminal": "2",
+        "layer": 71,
+        "x": 3454310,
+        "y": 951635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 312,
+        "terminal": "3",
+        "layer": 71,
+        "x": 3454310,
+        "y": 1177635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 333,
+        "terminal": "4",
+        "layer": 71,
+        "x": 3454310,
+        "y": 1402635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 348,
+        "terminal": "5",
+        "layer": 71,
+        "x": 3454310,
+        "y": 1627635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 372,
+        "terminal": "6",
+        "layer": 71,
+        "x": 3454310,
+        "y": 1853635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 445,
+        "terminal": "7",
+        "layer": 71,
+        "x": 3454310,
+        "y": 2739635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 476,
+        "terminal": "8",
+        "layer": 71,
+        "x": 3454310,
+        "y": 2965635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 495,
+        "terminal": "9",
+        "layer": 71,
+        "x": 3454310,
+        "y": 3190635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 513,
+        "terminal": "10",
+        "layer": 71,
+        "x": 3454310,
+        "y": 3416635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 539,
+        "terminal": "11",
+        "layer": 71,
+        "x": 3454310,
+        "y": 3641635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 550,
+        "terminal": "12",
+        "layer": 71,
+        "x": 3454310,
+        "y": 3866635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 595,
+        "terminal": "13",
+        "layer": 71,
+        "x": 3454310,
+        "y": 4312635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 633,
+        "terminal": "14",
+        "layer": 71,
+        "x": 3454310,
+        "y": 4758635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 795,
+        "terminal": "15",
+        "layer": 71,
+        "x": 3209365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 769,
+        "terminal": "16",
+        "layer": 71,
+        "x": 2700365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 761,
+        "terminal": "17",
+        "layer": 71,
+        "x": 2443365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 736,
+        "terminal": "18",
+        "layer": 71,
+        "x": 1998365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 709,
+        "terminal": "19",
+        "layer": 71,
+        "x": 1489365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 695,
+        "terminal": "20",
+        "layer": 71,
+        "x": 1231365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 682,
+        "terminal": "21",
+        "layer": 71,
+        "x": 974365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 669,
+        "terminal": "22",
+        "layer": 71,
+        "x": 717365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 656,
+        "terminal": "23",
+        "layer": 71,
+        "x": 460365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 624,
+        "terminal": "24",
+        "layer": 71,
+        "x": 133690,
+        "y": 4850365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 548,
+        "terminal": "25",
+        "layer": 71,
+        "x": 133690,
+        "y": 4001365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 530,
+        "terminal": "26",
+        "layer": 71,
+        "x": 133690,
+        "y": 3785365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 508,
+        "terminal": "27",
+        "layer": 71,
+        "x": 133690,
+        "y": 3569365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 492,
+        "terminal": "28",
+        "layer": 71,
+        "x": 133690,
+        "y": 3353365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 473,
+        "terminal": "29",
+        "layer": 71,
+        "x": 133690,
+        "y": 3137365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 456,
+        "terminal": "30",
+        "layer": 71,
+        "x": 133690,
+        "y": 2921365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 435,
+        "terminal": "31",
+        "layer": 71,
+        "x": 133690,
+        "y": 2705365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 379,
+        "terminal": "32",
+        "layer": 71,
+        "x": 133690,
+        "y": 2067365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 359,
+        "terminal": "33",
+        "layer": 71,
+        "x": 133690,
+        "y": 1851365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 340,
+        "terminal": "34",
+        "layer": 71,
+        "x": 133690,
+        "y": 1635365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 317,
+        "terminal": "35",
+        "layer": 71,
+        "x": 133690,
+        "y": 1419365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 303,
+        "terminal": "36",
+        "layer": 71,
+        "x": 133690,
+        "y": 1203365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 284,
+        "terminal": "37",
+        "layer": 71,
+        "x": 133690,
+        "y": 987365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 255,
+        "terminal": "0",
+        "layer": 71,
+        "x": 3448460,
+        "y": 500635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 274,
+        "terminal": "1",
+        "layer": 71,
+        "x": 3448460,
+        "y": 726635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 293,
+        "terminal": "2",
+        "layer": 71,
+        "x": 3448460,
+        "y": 951635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 312,
+        "terminal": "3",
+        "layer": 71,
+        "x": 3448460,
+        "y": 1177635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 333,
+        "terminal": "4",
+        "layer": 71,
+        "x": 3448460,
+        "y": 1402635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 348,
+        "terminal": "5",
+        "layer": 71,
+        "x": 3448460,
+        "y": 1627635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 372,
+        "terminal": "6",
+        "layer": 71,
+        "x": 3448460,
+        "y": 1853635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 445,
+        "terminal": "7",
+        "layer": 71,
+        "x": 3448460,
+        "y": 2739635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 476,
+        "terminal": "8",
+        "layer": 71,
+        "x": 3448460,
+        "y": 2965635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 495,
+        "terminal": "9",
+        "layer": 71,
+        "x": 3448460,
+        "y": 3190635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 513,
+        "terminal": "10",
+        "layer": 71,
+        "x": 3448460,
+        "y": 3416635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 539,
+        "terminal": "11",
+        "layer": 71,
+        "x": 3448460,
+        "y": 3641635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 550,
+        "terminal": "12",
+        "layer": 71,
+        "x": 3448460,
+        "y": 3866635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 595,
+        "terminal": "13",
+        "layer": 71,
+        "x": 3448460,
+        "y": 4312635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 633,
+        "terminal": "14",
+        "layer": 71,
+        "x": 3448460,
+        "y": 4758635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 795,
+        "terminal": "15",
+        "layer": 71,
+        "x": 3209365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 769,
+        "terminal": "16",
+        "layer": 71,
+        "x": 2700365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 761,
+        "terminal": "17",
+        "layer": 71,
+        "x": 2443365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 736,
+        "terminal": "18",
+        "layer": 71,
+        "x": 1998365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 709,
+        "terminal": "19",
+        "layer": 71,
+        "x": 1489365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 695,
+        "terminal": "20",
+        "layer": 71,
+        "x": 1231365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 682,
+        "terminal": "21",
+        "layer": 71,
+        "x": 974365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 669,
+        "terminal": "22",
+        "layer": 71,
+        "x": 717365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 656,
+        "terminal": "23",
+        "layer": 71,
+        "x": 460365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 624,
+        "terminal": "24",
+        "layer": 71,
+        "x": 139540,
+        "y": 4850365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 548,
+        "terminal": "25",
+        "layer": 71,
+        "x": 139540,
+        "y": 4001365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 530,
+        "terminal": "26",
+        "layer": 71,
+        "x": 139540,
+        "y": 3785365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 508,
+        "terminal": "27",
+        "layer": 71,
+        "x": 139540,
+        "y": 3569365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 492,
+        "terminal": "28",
+        "layer": 71,
+        "x": 139540,
+        "y": 3353365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 473,
+        "terminal": "29",
+        "layer": 71,
+        "x": 139540,
+        "y": 3137365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 456,
+        "terminal": "30",
+        "layer": 71,
+        "x": 139540,
+        "y": 2921365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 435,
+        "terminal": "31",
+        "layer": 71,
+        "x": 139540,
+        "y": 2705365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 379,
+        "terminal": "32",
+        "layer": 71,
+        "x": 139540,
+        "y": 2067365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 359,
+        "terminal": "33",
+        "layer": 71,
+        "x": 139540,
+        "y": 1851365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 340,
+        "terminal": "34",
+        "layer": 71,
+        "x": 139540,
+        "y": 1635365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 317,
+        "terminal": "35",
+        "layer": 71,
+        "x": 139540,
+        "y": 1419365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 303,
+        "terminal": "36",
+        "layer": 71,
+        "x": 139540,
+        "y": 1203365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 284,
+        "terminal": "37",
+        "layer": 71,
+        "x": 139540,
+        "y": 987365,
+        "source": "GDS5",
+        "component": 2
+      }
+    ]
+  },
+  "whole": {
+    "root": "caravel",
+    "probes": 6584,
+    "components": 14,
+    "qToPrimary": {
+      "VDDIO_Q": [
+        "vddio"
+      ],
+      "VSSIO_Q": [
+        "vssio"
+      ]
+    },
+    "commonQ": [],
+    "groups": {
+      "vddio": [
+        1
+      ],
+      "vssio": [
+        2
+      ],
+      "vccd": [
+        3
+      ],
+      "vssd": [
+        4
+      ],
+      "vdda": [
+        5
+      ],
+      "vssa": [
+        6
+      ],
+      "vdda1": [
+        7
+      ],
+      "vssa1": [
+        8
+      ],
+      "vdda2": [
+        9
+      ],
+      "vssa2": [
+        10
+      ],
+      "vccd1": [
+        11
+      ],
+      "vssd1": [
+        12
+      ],
+      "vccd2": [
+        13
+      ],
+      "vssd2": [
+        14
+      ],
+      "VDDIO_Q": [
+        1
+      ],
+      "VSSIO_Q": [
+        2
+      ]
+    },
+    "observations": [
+      {
+        "net": "VDDIO_Q",
+        "index": 255,
+        "terminal": "0",
+        "layer": 71,
+        "x": 3454310,
+        "y": 500635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 274,
+        "terminal": "1",
+        "layer": 71,
+        "x": 3454310,
+        "y": 726635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 293,
+        "terminal": "2",
+        "layer": 71,
+        "x": 3454310,
+        "y": 951635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 312,
+        "terminal": "3",
+        "layer": 71,
+        "x": 3454310,
+        "y": 1177635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 333,
+        "terminal": "4",
+        "layer": 71,
+        "x": 3454310,
+        "y": 1402635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 348,
+        "terminal": "5",
+        "layer": 71,
+        "x": 3454310,
+        "y": 1627635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 372,
+        "terminal": "6",
+        "layer": 71,
+        "x": 3454310,
+        "y": 1853635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 445,
+        "terminal": "7",
+        "layer": 71,
+        "x": 3454310,
+        "y": 2739635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 476,
+        "terminal": "8",
+        "layer": 71,
+        "x": 3454310,
+        "y": 2965635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 495,
+        "terminal": "9",
+        "layer": 71,
+        "x": 3454310,
+        "y": 3190635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 513,
+        "terminal": "10",
+        "layer": 71,
+        "x": 3454310,
+        "y": 3416635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 539,
+        "terminal": "11",
+        "layer": 71,
+        "x": 3454310,
+        "y": 3641635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 550,
+        "terminal": "12",
+        "layer": 71,
+        "x": 3454310,
+        "y": 3866635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 595,
+        "terminal": "13",
+        "layer": 71,
+        "x": 3454310,
+        "y": 4312635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 633,
+        "terminal": "14",
+        "layer": 71,
+        "x": 3454310,
+        "y": 4758635,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 795,
+        "terminal": "15",
+        "layer": 71,
+        "x": 3209365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 769,
+        "terminal": "16",
+        "layer": 71,
+        "x": 2700365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 761,
+        "terminal": "17",
+        "layer": 71,
+        "x": 2443365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 736,
+        "terminal": "18",
+        "layer": 71,
+        "x": 1998365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 709,
+        "terminal": "19",
+        "layer": 71,
+        "x": 1489365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 695,
+        "terminal": "20",
+        "layer": 71,
+        "x": 1231365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 682,
+        "terminal": "21",
+        "layer": 71,
+        "x": 974365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 669,
+        "terminal": "22",
+        "layer": 71,
+        "x": 717365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 656,
+        "terminal": "23",
+        "layer": 71,
+        "x": 460365,
+        "y": 5054310,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 624,
+        "terminal": "24",
+        "layer": 71,
+        "x": 133690,
+        "y": 4850365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 548,
+        "terminal": "25",
+        "layer": 71,
+        "x": 133690,
+        "y": 4001365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 530,
+        "terminal": "26",
+        "layer": 71,
+        "x": 133690,
+        "y": 3785365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 508,
+        "terminal": "27",
+        "layer": 71,
+        "x": 133690,
+        "y": 3569365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 492,
+        "terminal": "28",
+        "layer": 71,
+        "x": 133690,
+        "y": 3353365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 473,
+        "terminal": "29",
+        "layer": 71,
+        "x": 133690,
+        "y": 3137365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 456,
+        "terminal": "30",
+        "layer": 71,
+        "x": 133690,
+        "y": 2921365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 435,
+        "terminal": "31",
+        "layer": 71,
+        "x": 133690,
+        "y": 2705365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 379,
+        "terminal": "32",
+        "layer": 71,
+        "x": 133690,
+        "y": 2067365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 359,
+        "terminal": "33",
+        "layer": 71,
+        "x": 133690,
+        "y": 1851365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 340,
+        "terminal": "34",
+        "layer": 71,
+        "x": 133690,
+        "y": 1635365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 317,
+        "terminal": "35",
+        "layer": 71,
+        "x": 133690,
+        "y": 1419365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 303,
+        "terminal": "36",
+        "layer": 71,
+        "x": 133690,
+        "y": 1203365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VDDIO_Q",
+        "index": 284,
+        "terminal": "37",
+        "layer": 71,
+        "x": 133690,
+        "y": 987365,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 255,
+        "terminal": "0",
+        "layer": 71,
+        "x": 3448460,
+        "y": 500635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 274,
+        "terminal": "1",
+        "layer": 71,
+        "x": 3448460,
+        "y": 726635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 293,
+        "terminal": "2",
+        "layer": 71,
+        "x": 3448460,
+        "y": 951635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 312,
+        "terminal": "3",
+        "layer": 71,
+        "x": 3448460,
+        "y": 1177635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 333,
+        "terminal": "4",
+        "layer": 71,
+        "x": 3448460,
+        "y": 1402635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 348,
+        "terminal": "5",
+        "layer": 71,
+        "x": 3448460,
+        "y": 1627635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 372,
+        "terminal": "6",
+        "layer": 71,
+        "x": 3448460,
+        "y": 1853635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 445,
+        "terminal": "7",
+        "layer": 71,
+        "x": 3448460,
+        "y": 2739635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 476,
+        "terminal": "8",
+        "layer": 71,
+        "x": 3448460,
+        "y": 2965635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 495,
+        "terminal": "9",
+        "layer": 71,
+        "x": 3448460,
+        "y": 3190635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 513,
+        "terminal": "10",
+        "layer": 71,
+        "x": 3448460,
+        "y": 3416635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 539,
+        "terminal": "11",
+        "layer": 71,
+        "x": 3448460,
+        "y": 3641635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 550,
+        "terminal": "12",
+        "layer": 71,
+        "x": 3448460,
+        "y": 3866635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 595,
+        "terminal": "13",
+        "layer": 71,
+        "x": 3448460,
+        "y": 4312635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 633,
+        "terminal": "14",
+        "layer": 71,
+        "x": 3448460,
+        "y": 4758635,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 795,
+        "terminal": "15",
+        "layer": 71,
+        "x": 3209365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 769,
+        "terminal": "16",
+        "layer": 71,
+        "x": 2700365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 761,
+        "terminal": "17",
+        "layer": 71,
+        "x": 2443365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 736,
+        "terminal": "18",
+        "layer": 71,
+        "x": 1998365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 709,
+        "terminal": "19",
+        "layer": 71,
+        "x": 1489365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 695,
+        "terminal": "20",
+        "layer": 71,
+        "x": 1231365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 682,
+        "terminal": "21",
+        "layer": 71,
+        "x": 974365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 669,
+        "terminal": "22",
+        "layer": 71,
+        "x": 717365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 656,
+        "terminal": "23",
+        "layer": 71,
+        "x": 460365,
+        "y": 5048460,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 624,
+        "terminal": "24",
+        "layer": 71,
+        "x": 139540,
+        "y": 4850365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 548,
+        "terminal": "25",
+        "layer": 71,
+        "x": 139540,
+        "y": 4001365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 530,
+        "terminal": "26",
+        "layer": 71,
+        "x": 139540,
+        "y": 3785365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 508,
+        "terminal": "27",
+        "layer": 71,
+        "x": 139540,
+        "y": 3569365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 492,
+        "terminal": "28",
+        "layer": 71,
+        "x": 139540,
+        "y": 3353365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 473,
+        "terminal": "29",
+        "layer": 71,
+        "x": 139540,
+        "y": 3137365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 456,
+        "terminal": "30",
+        "layer": 71,
+        "x": 139540,
+        "y": 2921365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 435,
+        "terminal": "31",
+        "layer": 71,
+        "x": 139540,
+        "y": 2705365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 379,
+        "terminal": "32",
+        "layer": 71,
+        "x": 139540,
+        "y": 2067365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 359,
+        "terminal": "33",
+        "layer": 71,
+        "x": 139540,
+        "y": 1851365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 340,
+        "terminal": "34",
+        "layer": 71,
+        "x": 139540,
+        "y": 1635365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 317,
+        "terminal": "35",
+        "layer": 71,
+        "x": 139540,
+        "y": 1419365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 303,
+        "terminal": "36",
+        "layer": 71,
+        "x": 139540,
+        "y": 1203365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "VSSIO_Q",
+        "index": 284,
+        "terminal": "37",
+        "layer": 71,
+        "x": 139540,
+        "y": 987365,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "vccd",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 64467,
+        "y": 377470,
+        "source": "GDS5",
+        "component": 3
+      },
+      {
+        "net": "vccd1",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 3523532,
+        "y": 4575530,
+        "source": "GDS5",
+        "component": 11
+      },
+      {
+        "net": "vccd2",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 64467,
+        "y": 4597470,
+        "source": "GDS5",
+        "component": 13
+      },
+      {
+        "net": "vdda",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 3151530,
+        "y": 64467,
+        "source": "GDS5",
+        "component": 5
+      },
+      {
+        "net": "vdda1",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 3523532,
+        "y": 4129530,
+        "source": "GDS5",
+        "component": 7
+      },
+      {
+        "net": "vdda1_2",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 3523532,
+        "y": 2556530,
+        "source": "GDS5",
+        "component": 7
+      },
+      {
+        "net": "vdda2",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 64467,
+        "y": 2452470,
+        "source": "GDS5",
+        "component": 9
+      },
+      {
+        "net": "vddio",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 64467,
+        "y": 588470,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "vddio_2",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 64467,
+        "y": 4386470,
+        "source": "GDS5",
+        "component": 1
+      },
+      {
+        "net": "vssa",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 431530,
+        "y": 64467,
+        "source": "GDS5",
+        "component": 6
+      },
+      {
+        "net": "vssa1",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 2915470,
+        "y": 5123532,
+        "source": "GDS5",
+        "component": 8
+      },
+      {
+        "net": "vssa1_2",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 3523532,
+        "y": 2115530,
+        "source": "GDS5",
+        "component": 8
+      },
+      {
+        "net": "vssa2",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 64467,
+        "y": 4175470,
+        "source": "GDS5",
+        "component": 10
+      },
+      {
+        "net": "vssd",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 1243530,
+        "y": 64467,
+        "source": "GDS5",
+        "component": 4
+      },
+      {
+        "net": "vssd1",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 3523532,
+        "y": 2336530,
+        "source": "GDS5",
+        "component": 12
+      },
+      {
+        "net": "vssd2",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 64467,
+        "y": 2241470,
+        "source": "GDS5",
+        "component": 14
+      },
+      {
+        "net": "vssio",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 2882530,
+        "y": 64467,
+        "source": "GDS5",
+        "component": 2
+      },
+      {
+        "net": "vssio_2",
+        "index": -1,
+        "terminal": "caravel",
+        "layer": 72,
+        "x": 1704470,
+        "y": 5123532,
+        "source": "GDS5",
+        "component": 2
+      }
+    ]
+  },
+  "limits": [
+    "Scope restricted to the specified terminals and layer stack of the fixed public archive.",
+    "No device conduction, lower metals, current capability, noise or ESD signoff."
+  ]
+}
